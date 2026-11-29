@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-25",
+  "mode": "backfill (scheduled run, Nov. 29, ~6:20 p.m. Boston time)",
+  "prepared_at": "2026-11-29T23:22:00Z",
+  "candidates_considered": 25,
+  "rationale": "The top-ranked cluster (Axios, CBS News, ABC News) is the Trump administration's proposal of new Section 301 tariffs on China, the EU and 12 other economies, a national economic story with direct effects on US prices. Set aside: the Army's detonation of lead azide in Iowa (major and visual, but the Nov. 24 entry already illustrates the same story the day before; a second Iowa picture in a row would repeat the subject), a judge's ruling that Trump and the FCC illegally sought to punish ABC (reported late in the evening), and Boston items (Brigham nurses' contract, Vermont measles outbreak, a new Fields Corner library). Facts come from CBS News (AP contributed) and ABC News, two independent newsrooms, both published on Nov. 25.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Trump administration proposes new tariffs on China, the EU and 12 other trading partners",
+      "facts": [
+        "The Office of the US Trade Representative, led by Jamieson Greer, proposed new tariffs on 14 economies, including China, the EU, Japan, South Korea, India, Vietnam and Taiwan, after Section 301 investigations into manufacturing excess capacity (CBS News, ABC News).",
+        "For China, it proposed an additional 20% tariff (CBS News, ABC News).",
+        "The tariffs are proposals, not in effect: a public comment period comes first, and Greer said none would take effect for at least a couple of months (CBS News, ABC News).",
+        "They come after the Supreme Court blocked the earlier sweeping emergency (IEEPA) tariffs in February; the new ones target specific products and largely replace earlier duties rather than stacking on them (CBS News, ABC News).",
+        "China's foreign ministry said trade wars serve no one; Democratic senators criticized the plan, and a small-business group warned of higher holiday prices (ABC News, CBS News)."
+      ],
+      "people": [],
+      "visual_notes": "A US container port at morning: a large container ship loaded with many colored containers approaches the quay under ship-to-shore cranes, with longshoremen on the dock watching. Across the harbor stands a huge symbolic barrier drawn only as a pencil sketch and dashed construction lines, being drawn by a giant pencil: clearly illustrative of a tariff wall that is proposed, not yet built. No flags, no text, no named officials, no invented protests or price tags.",
+      "confidence": "high for the proposal, the 14 economies, Section 301, the 20% China figure and the proposal status (CBS News and ABC News agree). Details where they differ (China's total rate, stacking for China) are not drawn or captioned.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "title": "Trump administration to introduce new tariffs on China, EU and 12 other major trading partners",
+          "url": "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
+          "published_at": "2026-11-25T17:26:56Z",
+          "checked_at": "2026-11-29T23:20:00Z",
+          "checked": "full article (Mary Cunningham, CBS MoneyWatch; AP contributed)"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "title": "Trump admin proposes new tariffs on China, EU and 12 other trading partners",
+          "url": "https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698",
+          "published_at": "2026-11-25T20:23:09Z",
+          "checked_at": "2026-11-29T23:20:00Z",
+          "checked": "full article (Emily Chang)"
+        }
+      ]
+    }
+  ]
+}

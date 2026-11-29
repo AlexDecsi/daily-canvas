@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-24",
+  "mode": "backfill (scheduled run, Nov. 29, ~6:15 p.m. Boston time)",
+  "prepared_at": "2026-11-29T23:40:00Z",
+  "candidates_considered": 25,
+  "rationale": "An earlier attempt today failed because the feed candidates for Nov. 24 were thin (the top cluster was more Nvidia analysis, already drawn for Nov. 23). This retry used web searches limited to as-of-date coverage. The leading US national story that day, covered by ABC News, Fox News, NBC and others, was the Iowa Army Ammunition Plant: after the 8th Circuit lifted its pause and despite President Trump's Monday post ordering a hold, the Army confirmed it would destroy about five tons of degraded lead azide in place on Wednesday morning, and Middletown residents were advised to evacuate. Set aside: Rep. Jimmy Gomez's resignation announcement and a reported CIA system breach (not verified in two outlets within this run's limits), a reported hush-money appeals ruling (searches only found the Nov. 2025 ruling, so it was dropped), and Boston items (Baystate gender care, NH flu deaths, the Mass. HUD lawsuit, which was filed Nov. 23). The detonation itself happened after this date and is not drawn. Facts come from ABC News and Fox News, two independent newsrooms, both published on Nov. 24 (Boston time).",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Army confirms Iowa lead azide detonation will go ahead; Middletown told to evacuate",
+      "facts": [
+        "The Army confirmed it would destroy 68 barrels (about five tons) of degraded, unstable lead azide at the Iowa Army Ammunition Plant near Middletown on Wednesday morning, Nov. 25 (Fox News, ABC News).",
+        "The 8th U.S. Circuit Court of Appeals had lifted its temporary pause on Monday and denied the emergency request from the Iowa Environmental Council and the Sierra Club (Fox News, ABC News).",
+        "On Monday, President Trump posted that he had ordered the military to hold off unless the appeals court and Gov.-elect Rob Sand signed off; Sand declined to approve or reject it and deferred to the experts (Fox News, ABC News).",
+        "Acting Army Secretary Adam Telle called it a consensus decision (Fox News, ABC News).",
+        "The Army said the material would be destroyed in place because moving it risked an accidental explosion (ABC News).",
+        "On Nov. 24 the Army advised Middletown residents and nearby areas in a roughly 5-mile zone southwest of the plant to start evacuating, with up to 100 Iowa National Guard soldiers helping (ABC News).",
+        "The Army expected a dust plume containing lead; the EPA had a team sampling the air before, during and after (ABC News)."
+      ],
+      "people": [],
+      "visual_notes": "Draw the plant's earth-covered ammunition storage bunkers (igloos) in flat, harvested late-November Iowa farmland at dusk, behind a perimeter fence, still and intact: nothing has exploded yet. In the foreground, generic unrecognizable Middletown residents loading a car to leave; a generic Iowa National Guard soldier in uniform directing traffic on a two-lane road. Symbolic layer: faint concentric caution rings radiating from the bunker across the sky, clearly illustrative. No explosion, no plume, no injuries, no text or signs, no named people.",
+      "confidence": "high for the Army decision, the court ruling, Trump's post, the amount and the Wednesday date (ABC News and Fox News independently). The Nov. 24 evacuation advisory and National Guard help come from ABC News only; earlier evacuation advisories for nearby homes were widely reported (KTTC, AP via MPR), so a generic evacuation scene is drawn, without any count of people or cars.",
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "title": "Army says Iowa lead explosives detonation will proceed after appeals court denies bid to stop it",
+          "url": "https://abcnews.com/Politics/trump-ordered-military-hold-off-iowa-explosives-detonation/story?id=138384845",
+          "published_at": "2026-11-24T13:08:39Z",
+          "checked_at": "2026-11-29T23:25:00Z",
+          "checked": "full article (Meredith Deliso)"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "title": "Iowa detonation timeline: What led up to controlled explosion of degraded lead azide",
+          "url": "https://abcnews.com/US/iowa-detonation-timeline-led-controlled-explosion-degraded-lead/story?id=138419343",
+          "published_at": "2026-11-24T23:49:00Z",
+          "checked_at": "2026-11-29T23:25:00Z",
+          "checked": "full article (Meredith Deliso)"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "title": "US Army to proceed with Iowa detonation of degraded bomb materials: 'A consensus decision'",
+          "url": "https://www.foxnews.com/politics/us-army-proceed-iowa-detonation-degraded-bomb-materials-consensus-decision",
+          "published_at": "2026-11-24T11:59:00Z",
+          "checked_at": "2026-11-29T23:30:00Z",
+          "checked": "article text (Stephen Sorace); page shows Nov. 24, 2026 6:59am EST"
+        }
+      ]
+    }
+  ]
+}

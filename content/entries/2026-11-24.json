@@ -1,6 +1,54 @@
 {
   "date": "2026-11-24",
-  "status": "pending",
-  "reason": "Backfill attempt on Nov 29: top cluster was reaction/analysis on the Nvidia-Huang story already drawn for Nov 23 (repeating it fails variety); the multi-state HUD lawsuit was filed Nov 23, not Nov 24, and other candidates had a single outlet. Left flagged for a later backfill with fresh as-of-date sources.",
-  "recorded_at": "2026-11-29T21:30:14.306641Z"
+  "published_at": "2026-11-29T23:18:07.854250Z",
+  "status": "backfilled",
+  "prelaunch": false,
+  "title": "Middletown packs up as the Army readies Iowa detonation",
+  "caption": "The Army confirmed it would destroy about five tons of degraded lead azide in place at the Iowa Army Ammunition Plant near Middletown on Wednesday morning, after a federal appeals court lifted its pause and despite President Trump's call for a hold. Residents were advised to evacuate, with National Guard help. The caution rings are symbolic; nothing had exploded yet.",
+  "stories": [
+    {
+      "name": "Army confirms Iowa lead azide detonation will go ahead; Middletown told to evacuate",
+      "role": "focal",
+      "facts": [
+        "The Army confirmed it would destroy 68 barrels (about five tons) of degraded, unstable lead azide at the Iowa Army Ammunition Plant near Middletown on Wednesday morning, Nov. 25 (Fox News, ABC News).",
+        "The 8th U.S. Circuit Court of Appeals had lifted its temporary pause on Monday and denied the emergency request from the Iowa Environmental Council and the Sierra Club (Fox News, ABC News).",
+        "On Monday, President Trump posted that he had ordered the military to hold off unless the appeals court and Gov.-elect Rob Sand signed off; Sand declined to approve or reject it and deferred to the experts (Fox News, ABC News).",
+        "Acting Army Secretary Adam Telle called it a consensus decision (Fox News, ABC News).",
+        "The Army said the material would be destroyed in place because moving it risked an accidental explosion (ABC News).",
+        "On Nov. 24 the Army advised Middletown residents and nearby areas in a roughly 5-mile zone southwest of the plant to start evacuating, with up to 100 Iowa National Guard soldiers helping (ABC News).",
+        "The Army expected a dust plume containing lead; the EPA had a team sampling the air before, during and after (ABC News)."
+      ],
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "Army says Iowa lead explosives detonation will proceed after appeals court denies bid to stop it",
+          "url": "https://abcnews.com/Politics/trump-ordered-military-hold-off-iowa-explosives-detonation/story?id=138384845",
+          "published_at": "2026-11-24T13:08:39Z"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Iowa detonation timeline: What led up to controlled explosion of degraded lead azide",
+          "url": "https://abcnews.com/US/iowa-detonation-timeline-led-controlled-explosion-degraded-lead/story?id=138419343",
+          "published_at": "2026-11-24T23:49:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "title": "US Army to proceed with Iowa detonation of degraded bomb materials: 'A consensus decision'",
+          "url": "https://www.foxnews.com/politics/us-army-proceed-iowa-detonation-degraded-bomb-materials-consensus-decision",
+          "published_at": "2026-11-24T11:59:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-11-24.svg",
+    "format": "svg",
+    "alt": "Dusk over flat, harvested Iowa farmland. A grass-covered ammunition bunker with a concrete front wall sits behind a chain-link fence, with smaller bunkers beside it, as the sun sets behind it and large pale caution rings ripple out from it across the sky as a symbol of the danger zone. Cars with red tail lights drive away down a road. In the foreground a family carries a box and a bag to a teal hatchback, and a National Guard soldier in a helmet and safety vest waves traffic on with a light wand.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": true,
+    "reason": "Missed on Nov. 24 (no scheduled run produced it); an earlier backfill attempt on Nov. 29 found the feed candidates too thin, so this retry used dated web sources."
+  }
 }

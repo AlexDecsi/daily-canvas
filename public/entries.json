@@ -48,6 +48,106 @@
       }
     },
     {
+      "date": "2026-11-25",
+      "published_at": "2026-11-29T23:21:28.432254Z",
+      "status": "backfilled",
+      "prelaunch": false,
+      "title": "A tariff wall, still in pencil",
+      "caption": "The US Trade Representative proposed new tariffs on China, the European Union and 12 other economies, including an added 20% on Chinese goods, after investigations into manufacturing overcapacity. They are proposals subject to public comment, not yet in effect, and follow the Supreme Court's February ruling against the earlier emergency tariffs. The sketched wall is symbolic.",
+      "stories": [
+        {
+          "name": "Trump administration proposes new tariffs on China, the EU and 12 other trading partners",
+          "role": "focal",
+          "facts": [
+            "The Office of the US Trade Representative, led by Jamieson Greer, proposed new tariffs on 14 economies, including China, the EU, Japan, South Korea, India, Vietnam and Taiwan, after Section 301 investigations into manufacturing excess capacity (CBS News, ABC News).",
+            "For China, it proposed an additional 20% tariff (CBS News, ABC News).",
+            "The tariffs are proposals, not in effect: a public comment period comes first, and Greer said none would take effect for at least a couple of months (CBS News, ABC News).",
+            "They come after the Supreme Court blocked the earlier sweeping emergency (IEEPA) tariffs in February; the new ones target specific products and largely replace earlier duties rather than stacking on them (CBS News, ABC News).",
+            "China's foreign ministry said trade wars serve no one; Democratic senators criticized the plan, and a small-business group warned of higher holiday prices (ABC News, CBS News)."
+          ],
+          "sources": [
+            {
+              "publisher": "CBS News",
+              "title": "Trump administration to introduce new tariffs on China, EU and 12 other major trading partners",
+              "url": "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
+              "published_at": "2026-11-25T17:26:56Z"
+            },
+            {
+              "publisher": "ABC News",
+              "title": "Trump admin proposes new tariffs on China, EU and 12 other trading partners",
+              "url": "https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698",
+              "published_at": "2026-11-25T20:23:09Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-11-25.svg",
+        "format": "svg",
+        "alt": "A container ship stacked with colorful containers crosses a blue harbor toward a quay with red cranes on a bright morning. A giant yellow pencil sketches a tall wall across the water in front of the ship's bow, firm white lines at the bottom and dashed outlines at the top, a symbol of proposed tariffs. Dock workers in hard hats and safety vests look up at it, one pointing, and a small tug sits in the foreground.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r3"
+      },
+      "backfill": {
+        "is_backfill": true,
+        "reason": "Missed on Nov. 25 (no scheduled run produced it); made in the Nov. 29 run's backfill step from as-of-date sources."
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "published_at": "2026-11-29T23:18:07.854250Z",
+      "status": "backfilled",
+      "prelaunch": false,
+      "title": "Middletown packs up as the Army readies Iowa detonation",
+      "caption": "The Army confirmed it would destroy about five tons of degraded lead azide in place at the Iowa Army Ammunition Plant near Middletown on Wednesday morning, after a federal appeals court lifted its pause and despite President Trump's call for a hold. Residents were advised to evacuate, with National Guard help. The caution rings are symbolic; nothing had exploded yet.",
+      "stories": [
+        {
+          "name": "Army confirms Iowa lead azide detonation will go ahead; Middletown told to evacuate",
+          "role": "focal",
+          "facts": [
+            "The Army confirmed it would destroy 68 barrels (about five tons) of degraded, unstable lead azide at the Iowa Army Ammunition Plant near Middletown on Wednesday morning, Nov. 25 (Fox News, ABC News).",
+            "The 8th U.S. Circuit Court of Appeals had lifted its temporary pause on Monday and denied the emergency request from the Iowa Environmental Council and the Sierra Club (Fox News, ABC News).",
+            "On Monday, President Trump posted that he had ordered the military to hold off unless the appeals court and Gov.-elect Rob Sand signed off; Sand declined to approve or reject it and deferred to the experts (Fox News, ABC News).",
+            "Acting Army Secretary Adam Telle called it a consensus decision (Fox News, ABC News).",
+            "The Army said the material would be destroyed in place because moving it risked an accidental explosion (ABC News).",
+            "On Nov. 24 the Army advised Middletown residents and nearby areas in a roughly 5-mile zone southwest of the plant to start evacuating, with up to 100 Iowa National Guard soldiers helping (ABC News).",
+            "The Army expected a dust plume containing lead; the EPA had a team sampling the air before, during and after (ABC News)."
+          ],
+          "sources": [
+            {
+              "publisher": "ABC News",
+              "title": "Army says Iowa lead explosives detonation will proceed after appeals court denies bid to stop it",
+              "url": "https://abcnews.com/Politics/trump-ordered-military-hold-off-iowa-explosives-detonation/story?id=138384845",
+              "published_at": "2026-11-24T13:08:39Z"
+            },
+            {
+              "publisher": "ABC News",
+              "title": "Iowa detonation timeline: What led up to controlled explosion of degraded lead azide",
+              "url": "https://abcnews.com/US/iowa-detonation-timeline-led-controlled-explosion-degraded-lead/story?id=138419343",
+              "published_at": "2026-11-24T23:49:00Z"
+            },
+            {
+              "publisher": "Fox News",
+              "title": "US Army to proceed with Iowa detonation of degraded bomb materials: 'A consensus decision'",
+              "url": "https://www.foxnews.com/politics/us-army-proceed-iowa-detonation-degraded-bomb-materials-consensus-decision",
+              "published_at": "2026-11-24T11:59:00Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-11-24.svg",
+        "format": "svg",
+        "alt": "Dusk over flat, harvested Iowa farmland. A grass-covered ammunition bunker with a concrete front wall sits behind a chain-link fence, with smaller bunkers beside it, as the sun sets behind it and large pale caution rings ripple out from it across the sky as a symbol of the danger zone. Cars with red tail lights drive away down a road. In the foreground a family carries a box and a bag to a teal hatchback, and a National Guard soldier in a helmet and safety vest waves traffic on with a light wand.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r3"
+      },
+      "backfill": {
+        "is_backfill": true,
+        "reason": "Missed on Nov. 24 (no scheduled run produced it); an earlier backfill attempt on Nov. 29 found the feed candidates too thin, so this retry used dated web sources."
+      }
+    },
+    {
       "date": "2026-11-23",
       "published_at": "2026-11-29T21:29:19.355929Z",
       "status": "backfilled",

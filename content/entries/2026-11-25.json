@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-25",
+  "published_at": "2026-11-29T23:21:28.432254Z",
+  "status": "backfilled",
+  "prelaunch": false,
+  "title": "A tariff wall, still in pencil",
+  "caption": "The US Trade Representative proposed new tariffs on China, the European Union and 12 other economies, including an added 20% on Chinese goods, after investigations into manufacturing overcapacity. They are proposals subject to public comment, not yet in effect, and follow the Supreme Court's February ruling against the earlier emergency tariffs. The sketched wall is symbolic.",
+  "stories": [
+    {
+      "name": "Trump administration proposes new tariffs on China, the EU and 12 other trading partners",
+      "role": "focal",
+      "facts": [
+        "The Office of the US Trade Representative, led by Jamieson Greer, proposed new tariffs on 14 economies, including China, the EU, Japan, South Korea, India, Vietnam and Taiwan, after Section 301 investigations into manufacturing excess capacity (CBS News, ABC News).",
+        "For China, it proposed an additional 20% tariff (CBS News, ABC News).",
+        "The tariffs are proposals, not in effect: a public comment period comes first, and Greer said none would take effect for at least a couple of months (CBS News, ABC News).",
+        "They come after the Supreme Court blocked the earlier sweeping emergency (IEEPA) tariffs in February; the new ones target specific products and largely replace earlier duties rather than stacking on them (CBS News, ABC News).",
+        "China's foreign ministry said trade wars serve no one; Democratic senators criticized the plan, and a small-business group warned of higher holiday prices (ABC News, CBS News)."
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Trump administration to introduce new tariffs on China, EU and 12 other major trading partners",
+          "url": "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
+          "published_at": "2026-11-25T17:26:56Z"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Trump admin proposes new tariffs on China, EU and 12 other trading partners",
+          "url": "https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698",
+          "published_at": "2026-11-25T20:23:09Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-11-25.svg",
+    "format": "svg",
+    "alt": "A container ship stacked with colorful containers crosses a blue harbor toward a quay with red cranes on a bright morning. A giant yellow pencil sketches a tall wall across the water in front of the ship's bow, firm white lines at the bottom and dashed outlines at the top, a symbol of proposed tariffs. Dock workers in hard hats and safety vests look up at it, one pointing, and a small tug sits in the foreground.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": true,
+    "reason": "Missed on Nov. 25 (no scheduled run produced it); made in the Nov. 29 run's backfill step from as-of-date sources."
+  }
+}

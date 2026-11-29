@@ -31,6 +31,63 @@
       "prelaunch": false,
       "finished_at": "2026-11-29T21:30:14.307134Z",
       "reason": "Backfill attempt on Nov 29: top cluster was reaction/analysis on the Nvidia-Huang story already drawn for Nov 23 (repeating it fails variety); the multi-state HUD lawsuit was filed Nov 23, not Nov 24, and other candidates had a single outlet. Left flagged for a later backfill with fresh as-of-date sources."
+    },
+    {
+      "started_at": "2026-11-29T23:13:03.826136Z",
+      "outcome": "backfilled",
+      "steps": [
+        {
+          "at": "2026-11-29T23:13:03.826139Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-29T23:13:08.765833Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-29T23:13:08.814302Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-29T23:13:09.060579Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        },
+        {
+          "at": "2026-11-29T23:18:09.156078Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "backfill",
+      "prelaunch": false,
+      "finished_at": "2026-11-29T23:18:09.155963Z",
+      "link_checks": [
+        {
+          "url": "https://abcnews.com/Politics/trump-ordered-military-hold-off-iowa-explosives-detonation/story?id=138384845",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://abcnews.com/US/iowa-detonation-timeline-led-controlled-explosion-degraded-lead/story?id=138419343",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.foxnews.com/politics/us-army-proceed-iowa-detonation-degraded-bomb-materials-consensus-decision",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Army confirms Iowa lead azide detonation will go ahead; Middletown told to evacuate"
+      ],
+      "usage": {
+        "article_reads": 3,
+        "web_searches": 5,
+        "render_rounds": 3,
+        "minutes": 6
+      }
     }
   ]
 }

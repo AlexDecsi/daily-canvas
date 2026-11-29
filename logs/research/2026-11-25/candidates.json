@@ -1,0 +1,714 @@
+{
+  "date": "2026-11-25",
+  "fetched_at": "2026-11-29T23:18:23.834494Z",
+  "items_considered": 75,
+  "candidates": [
+    {
+      "headline": "Trump prepares new round of tariffs on China, other U.S. trading partners",
+      "score": 39,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "CBS News"
+      ],
+      "first_seen": "2026-11-25T13:41:15Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump prepares new round of tariffs on China, other U.S. trading partners",
+          "url": "https://www.axios.com/2026/11/25/trump-tariffs-china",
+          "published_at": "2026-11-25T13:41:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration to issue new tariffs on China, EU and others",
+          "url": "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
+          "published_at": "2026-11-25T17:26:56Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump admin proposes new tariffs on China, EU and 12 other trading partners",
+          "url": "https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698",
+          "published_at": "2026-11-25T20:23:09Z"
+        }
+      ]
+    },
+    {
+      "headline": "Wu weighs in on parking minimums, e-bike rules",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "michelle wu"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T11:51:05Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Wu weighs in on parking minimums, e-bike rules",
+          "url": "https://www.wbur.org/news/2026/11/25/wu-parking-hyde-park-west-roxbury",
+          "published_at": "2026-11-25T11:51:05Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Mayor Wu weighs in on Boston City Council's move to eliminate parking minimums for new housing",
+          "url": "https://www.wbur.org/news/2026/11/25/mayor-wu-boston-city-council-minimum-parking",
+          "published_at": "2026-11-25T12:18:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "Army detonates Iowa explosives amid toxic lead fears",
+      "score": 33,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "The Guardian",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T16:16:41Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Army detonates Iowa explosives amid toxic lead fears",
+          "url": "https://www.axios.com/2026/11/25/iowa-army-lead-detonation",
+          "published_at": "2026-11-25T16:16:41Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Iowa residents told to evacuate ahead of Army explosives detonation",
+          "url": "https://www.wbur.org/hereandnow/2026/11/25/iowa-army-explosives-evacuate",
+          "published_at": "2026-11-25T16:58:43Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What an Iowa scientist is watching after Army detonates toxic materials",
+          "url": "https://www.wbur.org/hereandnow/2026/11/25/iowa-army-detonation",
+          "published_at": "2026-11-25T17:06:31Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Cloud of smoke seen after US army detonates bomb-making chemicals in Iowa \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/nov/25/cloud-of-smoke-seen-after-us-army-detonates-bomb-making-chemicals-in-iowa-video",
+          "published_at": "2026-11-25T18:30:56Z"
+        }
+      ]
+    },
+    {
+      "headline": "Convicted of fraud, she was stripped of her public pension and made a \u2018pauper.\u2019 Does that mean she should get it back?",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-25T10:30:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Convicted of fraud, she was stripped of her public pension and made a \u2018pauper.\u2019 Does that mean she should get it back?",
+          "url": "https://www.bostonglobe.com/2026/11/25/metro/massachusetts-sjc-public-pensions-convictions-destitution/",
+          "published_at": "2026-11-25T10:30:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Wu's hopes for the next Congress",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "michelle wu"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T11:51:20Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Wu's hopes for the next Congress",
+          "url": "https://www.wbur.org/news/2026/11/25/wu-beacon-hill-congress-thanksgiving",
+          "published_at": "2026-11-25T11:51:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Brigham nurses ratify contract, ending monthslong labor fight",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T14:34:26Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Brigham nurses ratify contract, ending monthslong labor fight",
+          "url": "https://www.wbur.org/news/2026/11/25/brigham-nurses-ratify-contract-labor-fight",
+          "published_at": "2026-11-25T14:34:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Vermont is experiencing its first measles outbreak in decades",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "vermont"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T14:58:45Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Vermont is experiencing its first measles outbreak in decades",
+          "url": "https://www.wbur.org/news/2026/11/25/vermont-measles-outbreak-unvaccinated-travel",
+          "published_at": "2026-11-25T14:58:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston to open new all-electric public library in Fields Corner",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T19:06:50Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston to open new all-electric public library in Fields Corner",
+          "url": "https://www.wbur.org/news/2026/11/25/dorchester-fields-corner-all-eletric-boston-public-library-branch",
+          "published_at": "2026-11-25T19:06:50Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump, FCC illegally sought to punish ABC in free speech case, judge rules",
+      "score": 28,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-26T01:28:12Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump, FCC illegally sought to punish ABC in free speech case, judge rules",
+          "url": "https://www.latimes.com/entertainment-arts/business/story/2026-11-25/trump-fcc-illegally-sought-to-punish-abc-in-free-speech-case-judge-rules",
+          "published_at": "2026-11-26T01:28:12Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge temporarily blocks FCC from reviewing ABC's licenses",
+          "url": "https://www.cbsnews.com/news/judge-temporarily-blocks-fcc-from-reviewing-abc-licenses/",
+          "published_at": "2026-11-26T03:00:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "5 things to do during Thanksgiving weekend",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T10:00:03Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "5 things to do during Thanksgiving weekend",
+          "url": "https://www.wbur.org/news/2026/11/25/thanksgiving-weekend-boston-wampanoag-nation-singers-dancers",
+          "published_at": "2026-11-25T10:00:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "At Montserrat College of Art, a paid job comes with admission",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T10:00:36Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "At Montserrat College of Art, a paid job comes with admission",
+          "url": "https://www.wbur.org/news/2026/11/25/montserrat-college-of-art-creative-employment-initiative",
+          "published_at": "2026-11-25T10:00:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "When pie went from wicked to beloved in America",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T10:00:42Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "When pie went from wicked to beloved in America",
+          "url": "https://www.wbur.org/news/2026/11/25/pie-history-boston-susan-benjamin",
+          "published_at": "2026-11-25T10:00:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "I never met Fiona, but I loved her so",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T10:03:09Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "I never met Fiona, but I loved her so",
+          "url": "https://www.wbur.org/cognoscenti/2026/11/25/fiona-the-hippo-cincinnati-zoo-theresa-okokon",
+          "published_at": "2026-11-25T10:03:09Z"
+        }
+      ]
+    },
+    {
+      "headline": "MassHealth opts into 6-month grace period on Medicaid work rules",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T11:27:13Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "MassHealth opts into 6-month grace period on Medicaid work rules",
+          "url": "https://www.wbur.org/news/2026/11/25/masshealth-medicaid-work-requirements-hold-harmless",
+          "published_at": "2026-11-25T11:27:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "How are you affording the holidays?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC News"
+      ],
+      "first_seen": "2026-11-25T12:00:00Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "How are you affording the holidays?",
+          "url": "https://www.nbcnews.com/news/us-news/holidays-affording-presents-spending-rcna610963",
+          "published_at": "2026-11-25T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "State Rep. Gaskey going to court to halt certification of election results",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T12:12:44Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "State Rep. Gaskey going to court to halt certification of election results",
+          "url": "https://www.wbur.org/news/2026/11/25/gaskey-hewins-plymouth-second-district-house-election",
+          "published_at": "2026-11-25T12:12:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "Treasury's financial crimes agency says it's investigating 'cybersecurity incident'",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News"
+      ],
+      "first_seen": "2026-11-25T12:29:17Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Treasury's financial crimes agency says it's investigating 'cybersecurity incident'",
+          "url": "https://abcnews.com/US/treasurys-fincen-cybersecurity-incident-includes-unauthorized-access-systems/story?id=138432822",
+          "published_at": "2026-11-25T12:29:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "Melania Trump reunites seventh group of Ukrainian and Russian children with families",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News"
+      ],
+      "first_seen": "2026-11-25T14:25:45Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Melania Trump reunites seventh group of Ukrainian and Russian children with families",
+          "url": "https://abcnews.com/US/wireStory/melania-trump-reunites-seventh-group-ukrainian-russian-children-138435802",
+          "published_at": "2026-11-25T14:25:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "LIVE: ABC News Live",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News"
+      ],
+      "first_seen": "2026-11-25T15:00:01Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "LIVE: ABC News Live",
+          "url": "https://abcnews.com/video/41463246/",
+          "published_at": "2026-11-25T15:00:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "'The threat is finally real': Judge rips White House 'weaponization'",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News"
+      ],
+      "first_seen": "2026-11-25T15:17:13Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "'The threat is finally real': Judge rips White House 'weaponization'",
+          "url": "https://abcnews.com/US/threat-finally-real-judge-rips-white-house-weaponization/story?id=138417990",
+          "published_at": "2026-11-25T15:17:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "Understanding measles immunity as cases rise in U.S.",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T16:14:43Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Understanding measles immunity as cases rise in U.S.",
+          "url": "https://www.wbur.org/news/2026/11/25/measles-travel-vaccine-immunity-birth-year",
+          "published_at": "2026-11-25T16:14:43Z"
+        }
+      ]
+    },
+    {
+      "headline": "Does Jensen Huang's return to Nvidia signal the end of corporate governance?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T16:59:34Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Does Jensen Huang's return to Nvidia signal the end of corporate governance?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/25/nvidia-corporate-governance",
+          "published_at": "2026-11-25T16:59:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Long listens for your Thanksgiving weekend, suggested by our podcast team",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T17:00:24Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Long listens for your Thanksgiving weekend, suggested by our podcast team",
+          "url": "https://www.wbur.org/news/2026/11/25/podcast-recommendations-kids-local-news-mystery-joy",
+          "published_at": "2026-11-25T17:00:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Palestinian poet reflects on daily life in Gaza",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T17:00:42Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Palestinian poet reflects on daily life in Gaza",
+          "url": "https://www.wbur.org/hereandnow/2026/11/25/palestinian-poet",
+          "published_at": "2026-11-25T17:00:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "Turkey fryer? More like turkey fire. Safety tips for a flame free holiday",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T17:01:19Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Turkey fryer? More like turkey fire. Safety tips for a flame free holiday",
+          "url": "https://www.wbur.org/hereandnow/2026/11/25/thanksgiving-safety-tips",
+          "published_at": "2026-11-25T17:01:19Z"
+        }
+      ]
+    }
+  ]
+}

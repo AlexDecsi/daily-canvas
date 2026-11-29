@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-25",
+  "runs": [
+    {
+      "started_at": "2026-11-29T23:18:19.315000Z",
+      "outcome": "backfilled",
+      "steps": [
+        {
+          "at": "2026-11-29T23:18:19.315003Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-29T23:18:23.856871Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-29T23:18:23.905745Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-29T23:18:24.177955Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        },
+        {
+          "at": "2026-11-29T23:21:28.721169Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "backfill",
+      "prelaunch": false,
+      "finished_at": "2026-11-29T23:21:28.720998Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Trump administration proposes new tariffs on China, the EU and 12 other trading partners"
+      ],
+      "usage": {
+        "article_reads": 2,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 6
+      }
+    }
+  ]
+}
