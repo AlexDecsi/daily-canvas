@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-23",
+  "published_at": "2026-11-29T21:29:19.355929Z",
+  "status": "backfilled",
+  "prelaunch": false,
+  "title": "Nvidia's board brings back Jensen Huang",
+  "caption": "On Monday, Nvidia's board unanimously reinstated Jensen Huang as CEO, less than two weeks after he resigned amid reports of an affair with a woman U.S. intelligence agencies suspected of spying for China, which China denies. The board said input from senior U.S. government officials informed its decision. President Trump said he spoke with the board. Huang said he was honored to return; shares jumped, CBS News reported.",
+  "stories": [
+    {
+      "name": "Nvidia's board reinstates Jensen Huang as CEO",
+      "role": "focal",
+      "facts": [
+        "On Monday, Nov. 23, Nvidia's board voted unanimously to reinstate Jensen Huang as president, CEO and board director, effective immediately (Nvidia release; CBS News).",
+        "Huang had resigned less than two weeks earlier, on Nov. 12, amid reports of an affair with a woman U.S. intelligence agencies suspected of spying for China; China denies this (CBS News). CFO Colette Kress served as interim CEO and stays CFO (Nvidia release).",
+        "The board said input from senior levels of the U.S. government was part of its decision and that it is confident the reinstatement poses no national security risk (Nvidia release; CBS News).",
+        "President Trump praised the decision on Truth Social and told CNBC he had spoken directly with the board (CBS News, reporting Trump's own statements).",
+        "Huang said in a written statement that he was honored to return (Nvidia release; CBS News).",
+        "Nvidia shares rose sharply on the news; CBS reported a gain of more than 30% (CBS News only; drawn only as a generic rising line, no number)."
+      ],
+      "sources": [
+        {
+          "publisher": "NVIDIA (company newsroom)",
+          "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "published_at": "2026-11-23"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Nvidia reinstates Jensen Huang as CEO",
+          "url": "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/",
+          "published_at": "2026-11-23T14:09:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-11-23.svg",
+    "format": "svg",
+    "alt": "Graphic poster illustration of a dim, generic boardroom seen from the foot of a long polished table. Directors in suits on both sides all raise a hand. At the head of the table a spotlight falls on an empty high-backed chair with a black leather jacket draped over it, a symbolic stand-in for Jensen Huang, who is not shown. Through a tall window at dusk behind it, a glowing green line climbs steeply off the top of the frame. It represents Nvidia's board unanimously reinstating Huang as CEO on Nov. 23.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": true,
+    "reason": "Missed: the scheduled task runs on the owner's Mac and no run happened for Nov. 23-26 (no log was written, most likely the Mac was off or asleep over the Thanksgiving week). Made on Nov. 29 from sources published on Nov. 23."
+  }
+}

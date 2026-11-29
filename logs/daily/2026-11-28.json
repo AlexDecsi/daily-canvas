@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-28",
+  "runs": [
+    {
+      "started_at": "2026-11-29T04:13:28.318381Z",
+      "outcome": "in_progress",
+      "steps": [
+        {
+          "at": "2026-11-29T04:13:28.318385Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-11-29T04:13:37.527938Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-29T04:13:37.630879Z",
+          "step": "prepare: ran src/news/cluster.py"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false
+    },
+    {
+      "started_at": "2026-11-29T08:34:44.815470Z",
+      "outcome": "in_progress",
+      "steps": [
+        {
+          "at": "2026-11-29T08:34:44.815477Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-29T09:08:22.305565Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-29T09:08:22.407962Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-29T09:08:22.672166Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        }
+      ],
+      "mode": "backfill",
+      "prelaunch": false
+    },
+    {
+      "started_at": "2026-11-29T21:21:08.309957Z",
+      "outcome": "backfilled",
+      "steps": [
+        {
+          "at": "2026-11-29T21:21:08.309961Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-29T21:21:23.708073Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-29T21:21:23.782176Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-29T21:21:24.058951Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        },
+        {
+          "at": "2026-11-29T21:24:47.528041Z",
+          "step": "finalize blocked: 1 problem(s)"
+        },
+        {
+          "at": "2026-11-29T21:24:53.957098Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "mode": "backfill",
+      "prelaunch": false,
+      "problems": [
+        "alt text longer than 600 characters"
+      ],
+      "finished_at": "2026-11-29T21:24:53.956967Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Macy's 100th Thanksgiving Day Parade held on Saturday after first-ever postponement"
+      ],
+      "usage": {
+        "article_reads": 2,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,1013 @@
+{
+  "date": "2026-11-28",
+  "fetched_at": "2026-11-29T21:21:23.683348Z",
+  "items_considered": 163,
+  "candidates": [
+    {
+      "headline": "Supreme Court at a crossroads over gun rights and assault weapons",
+      "score": 71,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "connecticut"
+        ]
+      },
+      "independent_outlets": [
+        "CNBC",
+        "Los Angeles Times",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-11-28T11:00:00Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court at a crossroads over gun rights and assault weapons",
+          "url": "https://www.latimes.com/politics/story/2026-11-28/supreme-court-at-crossroads-over-gun-rights-assault-weapons",
+          "published_at": "2026-11-28T11:00:00Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+          "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
+          "published_at": "2026-11-28T16:25:40Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+          "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+          "published_at": "2026-11-28T22:57:54Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Supreme Court will decide whether assault weapon bans violate the Second Amendment",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-assault-weapons-bans-violate-second-amendment/4055884/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-11-28T16:07:23Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+          "url": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+          "published_at": "2026-11-28T16:07:23Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T21:24:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Officials say no lead found in Iowa water near site of military's controlled explosion",
+          "url": "https://www.cbsnews.com/video/officials-say-no-lead-found-in-iowa-water-near-site-of-militarys-controlled-explosion/",
+          "published_at": "2026-11-29T01:57:35Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Iowa detonation did not increase levels of lead in water, EPA says",
+          "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/",
+          "published_at": "2026-11-29T02:06:48Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+          "url": "https://www.nbcboston.com/news/national-international/epa-no-rise-contamination-army-detonation-lead-azide-stockpile-iowa/4055861/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Army deems Iowa lead azide detonation a success but criticism lingers",
+          "url": "https://www.nbcboston.com/news/national-international/army-lead-azide-detonation-iowa-questions/4055659/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+      "score": 60,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-11-28T17:21:30Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+          "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+          "published_at": "2026-11-28T17:21:30Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T19:54:16Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Postponed Macy's 100th Thanksgiving Day Parade gets a do-over",
+          "url": "https://www.nbcboston.com/news/national-international/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over/4055924/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "2026 Macy's Thanksgiving Day Parade: How to watch, who's performing, weather and more",
+          "url": "https://www.nbcboston.com/news/local/2026-macys-thanksgiving-day-parade-watch-time-streaming/4055804/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Thousands Remain Without Power After Thanksgiving Day Storm",
+      "score": 55,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-29T00:04:40Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Thousands Remain Without Power After Thanksgiving Day Storm",
+          "url": "https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html",
+          "published_at": "2026-11-29T00:04:40Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Thousands still without power after Thanksgiving storms",
+          "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
+          "published_at": "2026-11-29T02:09:43Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Thanksgiving travelers could face weather delays as over 150,000 remain without power",
+          "url": "https://www.nbcboston.com/news/national-international/thanksgiving-travelers-weather-delays-without-power/4055899/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Thanksgiving storm moves out but some could still see rain on Black Friday",
+          "url": "https://www.nbcboston.com/news/local/weather-boston-black-friday-rain-radar/4055517/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Princess Catherine\u2019s Cancer Documentary \u2018Heal\u2019: 3 Takeaways",
+      "score": 43,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-28T11:26:45Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Princess Catherine\u2019s Cancer Documentary \u2018Heal\u2019: 3 Takeaways",
+          "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
+          "published_at": "2026-11-28T11:26:45Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Princess Kate wants people to learn from her cancer journey in vulnerable new documentary",
+          "url": "https://www.nbcboston.com/entertainment/entertainment-news/princess-kate-cancer-journey-new-documentary-heal/4055754/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+      "score": 43,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC Boston",
+        "NBC News"
+      ],
+      "first_seen": "2026-11-28T18:20:25Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+          "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+          "published_at": "2026-11-28T18:20:25Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T02:00:28Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "A 5 magnitude earthquake hits California, USGS says",
+          "url": "https://www.nbcboston.com/news/national-international/earthquake-rattles-manhattan-beach/4055892/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "What to expect from the weather during the busiest travel day of the Thanksgiving holiday",
+      "score": 43,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T01:53:56Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to expect from the weather during the busiest travel day of the Thanksgiving holiday",
+          "url": "https://www.cbsnews.com/video/what-to-expect-from-the-weather-during-the-busiest-travel-day-of-the-thanksgiving-holiday/",
+          "published_at": "2026-11-29T01:53:56Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South",
+          "url": "https://www.nbcboston.com/news/national-international/severe-weather-could-snarl-busiest-day-thanksgiving-travel-midwest-south/4056092/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Celtics-Hawks recap: C's blow another lead, Atlanta wins NBA Cup group",
+      "score": 43,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics-Hawks recap: C's blow another lead, Atlanta wins NBA Cup group",
+          "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-hawks-nba-cup-group-winner/4055753/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Here\u2019s why Brad Stevens wants Celtics to reach NBA Cup Finals in \u2018basketball capital of the world\u2019 Indiana",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/11/28/celtics-brad-stevens-2026-nba-cup/",
+          "published_at": "2026-11-29T03:42:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "score": 42,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-28T10:34:58Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T10:34:58Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Two M\u00e9decins Sans Fronti\u00e8res staff killed by Israeli strike in Gaza, charity says",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "published_at": "2026-11-28T12:14:49Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+          "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
+          "published_at": "2026-11-28T15:53:36Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "published_at": "2026-11-28T17:58:43Z"
+        }
+      ]
+    },
+    {
+      "headline": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+      "score": 39,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "NBC News"
+      ],
+      "first_seen": "2026-11-28T22:06:55Z",
+      "reports": [
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+          "url": "https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html",
+          "published_at": "2026-11-28T22:06:55Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Magnitude 5 earthquake rattles Southern California",
+          "url": "https://www.nbcnews.com/nightly-news/video/magnitude-5-earthquake-rattles-southern-california-274304581878",
+          "published_at": "2026-11-28T23:57:45Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Southern California rattled by magnitude 5 earthquake",
+          "url": "https://www.cbsnews.com/video/southern-california-rattled-by-magnitude-5-earthquake/",
+          "published_at": "2026-11-29T01:51:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-11-28T14:53:09Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
+          "published_at": "2026-11-28T14:53:09Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+          "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+          "published_at": "2026-11-28T18:47:18Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T02:17:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. shoppers spent billions online on Black Friday as fewer people visited stores",
+      "score": 35,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. shoppers spent billions online on Black Friday as fewer people visited stores",
+          "url": "https://www.nbcboston.com/news/national-international/us-shoppers-spent-billions-online-black-friday/4055937/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Black Friday shoppers head to brick-and-mortar stores across the U.S.",
+          "url": "https://www.nbcboston.com/news/national-international/black-friday-shoppers-brick-and-mortar-stores/4055636/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "SUV slams into Boston clothing store early on Black Friday",
+          "url": "https://www.nbcboston.com/news/local/black-friday-car-into-store-jamaica-plain-boston/4055597/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Despite early deals online, Black Friday shoppers head to stores across Mass.",
+          "url": "https://www.nbcboston.com/news/local/black-friday-deals-2026-best-sales/4055531/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Beach Boys singer and co-founder Mike Love dies at 85",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "NBC News"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Beach Boys singer and co-founder Mike Love dies at 85",
+          "url": "https://www.nbcboston.com/entertainment/entertainment-news/beach-boys-mike-love-dies/4055981/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love, Beach Boys co-founder, dies at 85",
+          "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
+          "published_at": "2026-11-29T04:36:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+          "url": "https://www.nbcboston.com/news/national-international/hackers-air-force-cloud-computing-system-critical-parts-not-impacted/4055916/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Hackers attack and penetrate Air Force's computing platform",
+          "url": "https://www.nbcboston.com/news/national-international/hackers-attack-penetrate-air-force-computing-platform/4055609/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Are we seeing the comeback of in-person shopping this Black Friday?",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Are we seeing the comeback of in-person shopping this Black Friday?",
+          "url": "https://www.nbcboston.com/news/local/black-friday-shopping-trends-malls/4055778/",
+          "published_at": "2026-11-29T02:44:04Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Not every company wants your money this Black Friday. Some are choosing causes over consumerism",
+          "url": "https://www.nbcboston.com/news/national-international/black-friday-companies-close-mission-consumerism/4055185/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Live updates: Tommy DeVito makes first start for Patriots against Chargers",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: Tommy DeVito makes first start for Patriots against Chargers",
+          "url": "https://www.nbcboston.com/news/local/live-updates-tommy-devito-chargers-highlights-score/4056102/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Four-car crash with possible wrong-way driver in Fall River",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Four-car crash with possible wrong-way driver in Fall River",
+          "url": "https://www.nbcboston.com/news/local/four-car-crash-wrong-way-driver-shuts-down-fall-river-highway-for-hours/4056048/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Enjoy Sunday's sunshine before storm moves in tomorrow with heavy rain and strong winds",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Enjoy Sunday's sunshine before storm moves in tomorrow with heavy rain and strong winds",
+          "url": "https://www.nbcboston.com/news/local/sunshine-weather-forecast-storm-rain-tomorrow/4056000/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Resident hurt in basement fire in Worcester",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "worcester"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Resident hurt in basement fire in Worcester",
+          "url": "https://www.nbcboston.com/news/local/resident-hurt-basement-fire-worcester/4056096/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fatal early-morning crash in Norton",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fatal early-morning crash in Norton",
+          "url": "https://www.nbcboston.com/news/local/fatal-early-morning-crash-in-norton/4056071/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man swept off Gloucester breakwater by ocean wave is rescued by police officer",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Man swept off Gloucester breakwater by ocean wave is rescued by police officer",
+          "url": "https://www.nbcboston.com/news/local/gloucester-breakwater-ocean-wave-rescued-police-officer/4056088/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Vigil held for 29-year-old killed in shooting at Chelsea High School football game",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Vigil held for 29-year-old killed in shooting at Chelsea High School football game",
+          "url": "https://www.nbcboston.com/news/local/chelsea-ma-vigil-robert-acosta/4055959/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Suspect in random Providence attack on mother and child found incompetent to stand trial",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspect in random Providence attack on mother and child found incompetent to stand trial",
+          "url": "https://www.nbcboston.com/news/local/providence-attack-mother-child-incompetent-stand-trial/4056017/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Lawrence Hospital patients, including infants and new mothers, evacuated due to fire",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawrence Hospital patients, including infants and new mothers, evacuated due to fire",
+          "url": "https://www.nbcboston.com/news/local/lawrence-hospital-evacuation-fire/4055902/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Woman dies after being hit by car in Weymouth",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T02:44:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman dies after being hit by car in Weymouth",
+          "url": "https://www.nbcboston.com/news/local/weymouth-ma-pedestrian-crash-woman-killed/4055938/",
+          "published_at": "2026-11-29T02:44:04Z"
+        }
+      ]
+    }
+  ]
+}

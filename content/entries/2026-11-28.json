@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-28",
+  "published_at": "2026-11-29T21:24:53.597039Z",
+  "status": "backfilled",
+  "prelaunch": false,
+  "title": "Macy's 100th parade, two days late",
+  "caption": "After a powerful Thanksgiving storm forced the first postponement in its history, the 100th Macy's Thanksgiving Day Parade stepped off on Saturday morning in New York. The giant balloons, floats, clowns and marching bands followed the usual route to Herald Square under dry skies and light winds, and the balloons flew without problems. Some out-of-town bands raised money to stay for the new date.",
+  "stories": [
+    {
+      "name": "Macy's 100th Thanksgiving Day Parade held on Saturday after first-ever postponement",
+      "role": "focal",
+      "facts": [
+        "A powerful Thursday storm forced the first postponement in the Macy's Thanksgiving Day Parade's history; organizers announced the postponement on Wednesday, with winds forecast well above the 34 mph threshold for flying the giant balloons (CBS News, AP).",
+        "The 100th parade instead stepped off Saturday, Nov. 28, at 8:30 a.m. and wrapped up around noon, along the traditional roughly 2.5-mile route from the Upper West Side to Macy's flagship store at Herald Square (CBS News, AP).",
+        "It kept the same giant character balloons and floats; CBS listed 28 floats, 31 clown crews and nine marching bands, and AP reported about 1,000 clowns (CBS News, AP).",
+        "Saturday was dry, with light wind below the balloon-grounding threshold, and the balloons flew without problems (AP: crisp, dry fall day; CBS: cloudy but dry, low 50s).",
+        "Several out-of-town marching bands had to raise money to stay in New York for the rescheduled date (CBS News, AP).",
+        "Santa Claus closed the parade, as usual (CBS News)."
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
+          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
+          "published_at": "2026-11-29T01:38:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+          "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+          "published_at": "2026-11-28T17:21:30Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-11-28.svg",
+    "format": "svg",
+    "alt": "Graphic poster illustration from the curb looking up a Manhattan avenue of brick and stone prewar buildings. A grey storm cloud bank slides away at the upper left as light breaks through on the right. A huge invented yellow star balloon with a smiling face floats between the buildings, held by handlers in red on long ropes. Clowns walk ahead, a marching band follows under a second invented balloon, and spectators behind blue barricades wave, one child on an adult's shoulders. It represents the Macy's parade held Saturday, Nov. 28, after its first-ever postponement.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": true,
+    "reason": "The scheduled 9:07 p.m. and 11:07 p.m. runs on Nov. 28 wrote the research brief but stopped before drawing; the entry was finished by the afternoon run on Nov. 29 from the same as-of-Nov. 28 sources."
+  }
+}

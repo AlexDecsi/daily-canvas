@@ -1,0 +1,673 @@
+{
+  "date": "2026-11-23",
+  "fetched_at": "2026-11-29T21:25:03.259483Z",
+  "items_considered": 28,
+  "candidates": [
+    {
+      "headline": "Recounts find four incoming N.H. state lawmakers won their races by a single vote",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-23T16:46:23Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Recounts find four incoming N.H. state lawmakers won their races by a single vote",
+          "url": "https://www.bostonglobe.com/2026/11/23/metro/new-hampshire-house-elections-decided-by-single-vote/",
+          "published_at": "2026-11-23T16:46:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "Massachusetts homeowners brace for record-high heating oil costs",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T17:05:51Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Massachusetts homeowners brace for record-high heating oil costs",
+          "url": "https://www.wbur.org/hereandnow/2026/11/23/heating-oil-costs",
+          "published_at": "2026-11-23T17:05:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mass. sues ICE over immigration arrests in state courts",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T17:19:08Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. sues ICE over immigration arrests in state courts",
+          "url": "https://www.wbur.org/news/2026/11/23/massachusetts-ice-lawsuit-courtroom-arrests",
+          "published_at": "2026-11-23T17:19:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "EPA reaches agreements with DCR, other parties to move forward on $78.6 million Neponset River cleanup",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T21:02:29Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "EPA reaches agreements with DCR, other parties to move forward on $78.6 million Neponset River cleanup",
+          "url": "https://www.wbur.org/news/2026/11/23/epa-dcr-neponset-river-cleanup-agreement",
+          "published_at": "2026-11-23T21:02:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "Harvard study: Data center climate emissions are worse than previously thought",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "harvard"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T21:28:47Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Harvard study: Data center climate emissions are worse than previously thought",
+          "url": "https://www.wbur.org/news/2026/11/23/harvard-study-data-centers-climate-emissions-energy",
+          "published_at": "2026-11-23T21:28:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia board reinstates Jensen Huang. 'It's wrong, and it's shocking,' California AG Bonta says",
+      "score": 23,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-23T14:36:02Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia board reinstates Jensen Huang. 'It's wrong, and it's shocking,' California AG Bonta says",
+          "url": "https://www.latimes.com/business/story/2026-11-23/nvidia-board-jensen-huang-ceo",
+          "published_at": "2026-11-23T14:36:02Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "\"Too big to fail\": The economic fear behind Jensen Huang's Nvidia comeback",
+          "url": "https://www.axios.com/2026/11/23/trump-vance-jensen-huang-nvidia-ceo-return",
+          "published_at": "2026-11-23T19:41:50Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang's return to Nvidia sparks bipartisan backlash on Capitol Hill",
+          "url": "https://www.axios.com/2026/11/23/jensen-huang-nvidia-congress-dc-reaction",
+          "published_at": "2026-11-23T19:54:48Z"
+        }
+      ]
+    },
+    {
+      "headline": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
+      "score": 22,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-23T18:03:32Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
+          "url": "https://www.axios.com/2026/11/23/schumer-trump-nvidia-huang-reinstated",
+          "published_at": "2026-11-23T18:03:32Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang's reinstatement, at Trump's urging, prompts national security concerns, outcry from lawmakers",
+          "url": "https://www.latimes.com/politics/story/2026-11-23/jensen-huang-is-reinstated-at-nvidia-after-trump-intervenes",
+          "published_at": "2026-11-23T21:47:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "New blood test could help detect CTE in living patients",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T17:06:45Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "New blood test could help detect CTE in living patients",
+          "url": "https://www.wbur.org/hereandnow/2026/11/23/cte-blood-test",
+          "published_at": "2026-11-23T17:06:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "How to enjoy the holidays without breaking the bank",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T17:07:50Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "How to enjoy the holidays without breaking the bank",
+          "url": "https://www.wbur.org/hereandnow/2026/11/23/holidays-save-money",
+          "published_at": "2026-11-23T17:07:50Z"
+        }
+      ]
+    },
+    {
+      "headline": "Gary Shteyngart explores the pursuit of pleasure in 'The Sensualist'",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T17:09:11Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Gary Shteyngart explores the pursuit of pleasure in 'The Sensualist'",
+          "url": "https://www.wbur.org/hereandnow/2026/11/23/gary-shteyngart-the-sensualist",
+          "published_at": "2026-11-23T17:09:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "A mayor, a 19-year-old and a 'Bachelorette' alum: Meet Beacon Hill\u2019s incoming class",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T19:51:26Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "A mayor, a 19-year-old and a 'Bachelorette' alum: Meet Beacon Hill\u2019s incoming class",
+          "url": "https://www.wbur.org/news/2026/11/23/massachusetts-beacon-hill-incoming-class-senate-house",
+          "published_at": "2026-11-23T19:51:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Jen Hamilton\u2019s push for divorce reform",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-23T21:00:01Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Jen Hamilton\u2019s push for divorce reform",
+          "url": "https://www.wbur.org/onpoint/2026/11/23/jen-hamilton-push-for-divorce-reform",
+          "published_at": "2026-11-23T21:00:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "DNC limits 2028 primary candidates' ties to big-money groups",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T10:00:11Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "DNC limits 2028 primary candidates' ties to big-money groups",
+          "url": "https://www.axios.com/2026/11/23/dnc-super-pacs-limits-2028-primary",
+          "published_at": "2026-11-23T10:00:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "UN climate meltdown raises new doubts about talks",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T10:15:07Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "UN climate meltdown raises new doubts about talks",
+          "url": "https://www.axios.com/2026/11/23/un-climate-talks-meltdown-aftermath",
+          "published_at": "2026-11-23T10:15:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "Doctors who disagree with AI could face legal jeopardy",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T10:25:06Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Doctors who disagree with AI could face legal jeopardy",
+          "url": "https://www.axios.com/2026/11/23/doctors-malpractice-ai-liability-danger",
+          "published_at": "2026-11-23T10:25:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "Gavin Newsom\u2019s 2028 audition",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Politico"
+      ],
+      "first_seen": "2026-11-23T10:45:00Z",
+      "reports": [
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "Gavin Newsom\u2019s 2028 audition",
+          "url": "https://www.politico.com/video/2026/11/23/gavin-newsoms-2028-audition-2236370",
+          "published_at": "2026-11-23T10:45:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump slams Newsom's move to commute death sentences as showing mercy to 'the most evil monsters'",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-23T17:07:34Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump slams Newsom's move to commute death sentences as showing mercy to 'the most evil monsters'",
+          "url": "https://www.latimes.com/world-nation/story/2026-11-23/trump-will-address-justice-department-transformed-by-his-pursuit-of-political-adversaries",
+          "published_at": "2026-11-23T17:07:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "A red bra, an Nvidia flag and Trump's iconic rally pose: \"Sex sells\"",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T17:46:41Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "A red bra, an Nvidia flag and Trump's iconic rally pose: \"Sex sells\"",
+          "url": "https://www.axios.com/2026/11/23/trump-jensen-huang-nvidia-sex-sells-meme",
+          "published_at": "2026-11-23T17:46:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump presses pause on Army's Iowa lead detonation",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T19:22:03Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump presses pause on Army's Iowa lead detonation",
+          "url": "https://www.axios.com/2026/11/23/iowa-lead-detonation-delayed-trump",
+          "published_at": "2026-11-23T19:22:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "\"Troubling and problematic\": Gov. Moore rips Trump's Nvidia actions on \"The Axios Show\"",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T20:00:05Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "\"Troubling and problematic\": Gov. Moore rips Trump's Nvidia actions on \"The Axios Show\"",
+          "url": "https://www.axios.com/2026/11/23/axios-show-moore-trump-nvidia",
+          "published_at": "2026-11-23T20:00:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "L.A. Rep. Jimmy Gomez quitting after ethics panel finds evidence of sexual misconduct",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-23T20:23:18Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "L.A. Rep. Jimmy Gomez quitting after ethics panel finds evidence of sexual misconduct",
+          "url": "https://www.latimes.com/politics/story/2026-11-23/rep-jimmy-gomez-quitting-after-ethics-panel-finds-evidence-of-sexual-misconduct",
+          "published_at": "2026-11-23T20:23:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mississippi's election fights didn't end with Scott Colom's historic Senate win",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-23T20:42:06Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Mississippi's election fights didn't end with Scott Colom's historic Senate win",
+          "url": "https://www.axios.com/2026/11/23/scott-colom-mississippi-election-voting-rights-fallout",
+          "published_at": "2026-11-23T20:42:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "American vs. Chinese Mahjong: Why the Rivalry Is Stirring Controversy",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-23T21:46:34Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "American vs. Chinese Mahjong: Why the Rivalry Is Stirring Controversy",
+          "url": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
+          "published_at": "2026-11-23T21:46:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "2028 Democrats say Nvidia news is another example of corruption in government",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Politico"
+      ],
+      "first_seen": "2026-11-23T23:45:51Z",
+      "reports": [
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "2028 Democrats say Nvidia news is another example of corruption in government",
+          "url": "https://www.politico.com/news/2026/11/23/democrats-2028-nvidia-trump-corruption-message-01181056",
+          "published_at": "2026-11-23T23:45:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Scoop: Thanksgiving air travel expected to hit 16-year high",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-24T01:01:38Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Scoop: Thanksgiving air travel expected to hit 16-year high",
+          "url": "https://www.axios.com/2026/11/24/thanksgiving-air-travel-record-expected",
+          "published_at": "2026-11-24T01:01:38Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "date": "2026-11-24",
+  "fetched_at": "2026-11-29T21:29:30.320619Z",
+  "items_considered": 51,
+  "candidates": [
+    {
+      "headline": "Nvidia's one-man board: How Trump inherited Jensen Huang's scandal",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "Los Angeles Times",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T10:10:06Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's one-man board: How Trump inherited Jensen Huang's scandal",
+          "url": "https://www.axios.com/2026/11/24/nvidias-one-man-board-how-trump-inherited-jensen-huangs-scandal",
+          "published_at": "2026-11-24T10:10:06Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's stunning U-turn: Why Jensen Huang is back and why critics are alarmed",
+          "url": "https://www.latimes.com/business/story/2026-11-24/jensen-huang-is-back-at-nvidia-but-his-startling-return-causes-more-scrutiny",
+          "published_at": "2026-11-24T11:00:00Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "With Jensen Huang back at Nvidia's helm, what's next for export controls?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/nvidia-jensen-huang",
+          "published_at": "2026-11-24T16:55:29Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What Jensen Huang's return to Nvidia says about the company's role in the global economy",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/huang-nvidia-economy",
+          "published_at": "2026-11-24T17:01:14Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia scandal widens rift between Trump and GOP as Congress unites in alarm",
+          "url": "https://www.latimes.com/politics/story/2026-11-24/nvidia-scandal-widens-rift-between-trump-gop-as-congress-unites-in-alarm",
+          "published_at": "2026-11-24T22:28:41Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's rescue of Nvidia's Huang brings political risks",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-25T01:03:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "11 holiday productions to see this season",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T10:00:30Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "11 holiday productions to see this season",
+          "url": "https://www.wbur.org/news/2026/11/24/11-holiday-productions-to-see-this-season",
+          "published_at": "2026-11-24T10:00:30Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "5 new family games to enjoy this holiday season",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/new-family-games-holidays",
+          "published_at": "2026-11-24T16:59:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "She failed an autism test \u2014 and launched a comedy career",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T10:00:26Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "She failed an autism test \u2014 and launched a comedy career",
+          "url": "https://www.wbur.org/news/2026/11/24/comedian-janet-mcnamara",
+          "published_at": "2026-11-24T10:00:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Baystate resumes gender care for youth, after shutting it down amid government threats",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T11:30:18Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Baystate resumes gender care for youth, after shutting it down amid government threats",
+          "url": "https://www.wbur.org/news/2026/11/24/baystate-resumes-gender-affirming-care-trans-youth-trump",
+          "published_at": "2026-11-24T11:30:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots coach Mike Vrabel says team has full confidence in Tommy DeVito as starter",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T11:42:07Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots coach Mike Vrabel says team has full confidence in Tommy DeVito as starter",
+          "url": "https://www.wbur.org/news/2026/11/24/patriots-tommy-devito-starter-quarterback-drake-maye-injury",
+          "published_at": "2026-11-24T11:42:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "New England utility providers warn of holiday season scams. Here are some red flags",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T12:05:45Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "New England utility providers warn of holiday season scams. Here are some red flags",
+          "url": "https://www.wbur.org/news/2026/11/24/new-england-utility-scams-eversource",
+          "published_at": "2026-11-24T12:05:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "An early start to flu season linked to four deaths in New Hampshire",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-24T15:29:15Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "An early start to flu season linked to four deaths in New Hampshire",
+          "url": "https://www.bostonglobe.com/2026/11/24/metro/nh-flu-season-deaths/",
+          "published_at": "2026-11-24T15:29:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mass. joins 20 states in suing HUD over a rule that could cut off housing aid for mixed-status families",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T19:08:26Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. joins 20 states in suing HUD over a rule that could cut off housing aid for mixed-status families",
+          "url": "https://www.wbur.org/news/2026/11/24/states-sue-hud-housing-aid-immigrants-mixed-status",
+          "published_at": "2026-11-24T19:08:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mass. should accelerate driverless car oversight, former transportation chief says",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T22:44:30Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. should accelerate driverless car oversight, former transportation chief says",
+          "url": "https://www.wbur.org/news/2026/11/24/mass-should-accelerate-driverless-car-oversight-former-transportation-chief-says",
+          "published_at": "2026-11-24T22:44:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nova Scotia's tree arrival serves as goodwill reminder",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-25T00:25:46Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Nova Scotia's tree arrival serves as goodwill reminder",
+          "url": "https://www.wbur.org/news/2026/11/24/nova-scotia-christmas-tree-holiday-boston",
+          "published_at": "2026-11-25T00:25:46Z"
+        }
+      ]
+    },
+    {
+      "headline": "'Elsinore' is a salute to the perseverance of actor Ian Charleson",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T10:00:06Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "'Elsinore' is a salute to the perseverance of actor Ian Charleson",
+          "url": "https://www.wbur.org/news/2026/11/24/andrew-scott-elsinore-simon-stone-film-review",
+          "published_at": "2026-11-24T10:00:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "The mahjong I grew up with",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T10:00:32Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "The mahjong I grew up with",
+          "url": "https://www.wbur.org/cognoscenti/2026/11/24/mahjong-clubs-family-and-social-media-felix-poon",
+          "published_at": "2026-11-24T10:00:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "Would your recycling bin get an \u2018Oops!\u2019 or a \u2018Yay!\u2019?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-24T10:55:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Would your recycling bin get an \u2018Oops!\u2019 or a \u2018Yay!\u2019?",
+          "url": "https://www.bostonglobe.com/2026/11/24/metro/education-program-boosts-providence-recycling-rates-ri/",
+          "published_at": "2026-11-24T10:55:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Spate of reported owl attacks strikes Brookline",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T13:03:52Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Spate of reported owl attacks strikes Brookline",
+          "url": "https://www.wbur.org/news/2026/11/24/owl-brookline-barred-animal-attack",
+          "published_at": "2026-11-24T13:03:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "How are you reflecting on 2026?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T15:35:24Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "How are you reflecting on 2026?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/gratitude-2026-reflection",
+          "published_at": "2026-11-24T15:35:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "What's open and closed on Thanksgiving 2026",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T15:40:04Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What's open and closed on Thanksgiving 2026",
+          "url": "https://www.wbur.org/news/2026/11/24/thanksgiving-open-closed-2026-massachusetts",
+          "published_at": "2026-11-24T15:40:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "How Trump's renovation projects could reshape Washington, D.C.",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T16:56:52Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "How Trump's renovation projects could reshape Washington, D.C.",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/trump-renovations-dc",
+          "published_at": "2026-11-24T16:56:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Farmers are working harder to bring Thanksgiving staples to your table",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T16:57:30Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Farmers are working harder to bring Thanksgiving staples to your table",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/farmers-thanksgiving-foods",
+          "published_at": "2026-11-24T16:57:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Forensic scientist says autopsy photos show Epstein's death was not suicide",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:00:17Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Forensic scientist says autopsy photos show Epstein's death was not suicide",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/epstein-death-forensics",
+          "published_at": "2026-11-24T17:00:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "Moderna co-founder on science, leaps of faith and changing the world",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:00:28Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Moderna co-founder on science, leaps of faith and changing the world",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/moderna-cofounder-vaccines",
+          "published_at": "2026-11-24T17:00:28Z"
+        }
+      ]
+    },
+    {
+      "headline": "Proposed historic preservation changes put tribal ancestral lands at risk",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:01:10Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Proposed historic preservation changes put tribal ancestral lands at risk",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/historic-preservation-ancestral-lands",
+          "published_at": "2026-11-24T17:01:10Z"
+        }
+      ]
+    },
+    {
+      "headline": "Democratic wins renew push to end Electoral College",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:01:53Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Democratic wins renew push to end Electoral College",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/democrats-electoral-college",
+          "published_at": "2026-11-24T17:01:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "Why the arrest of a Mexican cartel leader could lead to more violence",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:02:17Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Why the arrest of a Mexican cartel leader could lead to more violence",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/cartel-leader-arrest",
+          "published_at": "2026-11-24T17:02:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "What do the world's loudest birds sound like?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:02:55Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What do the world's loudest birds sound like?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/worlds-loudest-birds",
+          "published_at": "2026-11-24T17:02:55Z"
+        }
+      ]
+    },
+    {
+      "headline": "How Stephen Miller will shape Trump's final two years in office",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-24T17:03:17Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "How Stephen Miller will shape Trump's final two years in office",
+          "url": "https://www.wbur.org/hereandnow/2026/11/24/chief-of-staff-stephen-miller",
+          "published_at": "2026-11-24T17:03:17Z"
+        }
+      ]
+    }
+  ]
+}

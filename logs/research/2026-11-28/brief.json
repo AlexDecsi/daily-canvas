@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-28",
+  "mode": "live (scheduled backup run, ~11:07 p.m. Boston time on Nov. 28)",
+  "prepared_at": "2026-11-29T04:25:00Z",
+  "candidates_considered": 25,
+  "rationale": "The top-scored cluster by a wide margin (7 US outlets, 2 international, 7 front pages, carried by the Boston Globe and NBC Boston) is the Macy's Thanksgiving Day Parade, held on Saturday after a storm forced the first postponement in its 100-year history. It is a national story with a clear, visual, people-centred event, and it breaks a run of dark, night-time and politics/travel entries. Set aside: Black Friday online spending (less visual, less coverage), the Supreme Court agreeing to hear an assault-weapons-ban case (important, but a docket announcement), a magnitude-5 earthquake near Los Angeles with no reported major damage, and a fire that forced the evacuation of mothers and newborns at Lawrence General Hospital (significant locally, but it would not fit the same scene). Facts come from CBS News (CBS New York newsroom) and the Associated Press (as published by PBS NewsHour), two independent newsrooms.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Macy's 100th Thanksgiving Day Parade held on Saturday after first-ever postponement",
+      "facts": [
+        "A powerful Thursday storm forced the first postponement in the Macy's Thanksgiving Day Parade's history; organizers announced the postponement on Wednesday, with winds forecast well above the 34 mph threshold for flying the giant balloons (CBS News, AP).",
+        "The 100th parade instead stepped off Saturday, Nov. 28, at 8:30 a.m. and wrapped up around noon, along the traditional roughly 2.5-mile route from the Upper West Side to Macy's flagship store at Herald Square (CBS News, AP).",
+        "It kept the same giant character balloons and floats; CBS listed 28 floats, 31 clown crews and nine marching bands, and AP reported about 1,000 clowns (CBS News, AP).",
+        "Saturday was dry, with light wind below the balloon-grounding threshold, and the balloons flew without problems (AP: crisp, dry fall day; CBS: cloudy but dry, low 50s).",
+        "Several out-of-town marching bands had to raise money to stay in New York for the rescheduled date (CBS News, AP).",
+        "Santa Claus closed the parade, as usual (CBS News)."
+      ],
+      "people": [],
+      "visual_notes": "Low-angle view up a Manhattan avenue canyon of brownstone and prewar facades. Huge generic, invented character-style balloons (no copyrighted characters, no logos) float between the buildings, held by teams of handlers in matching outfits on ropes. A marching band and clowns in the street, spectators behind police barricades along the curb, some on shoulders. Sky: the last grey storm cloud bank pulling away on one side, pale autumn light opening up on the other (illustrative of the storm having passed; Saturday itself was dry and partly cloudy). No text, no store sign wording, no celebrity performers, no invented incidents.",
+      "confidence": "high: postponement, the Saturday date and time, the route and dry weather are reported independently by CBS News and the AP; the clown count differs in wording (AP: 1,000 clowns; CBS: 31 clown crews) and neither number is drawn.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "title": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
+          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
+          "published_at": "2026-11-29T01:38:31Z",
+          "checked_at": "2026-11-29T04:20:00Z",
+          "checked": "full article (Alexa Herrera, Kristie Keleshian, CBS New York)"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "wire": "AP",
+          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+          "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+          "published_at": "2026-11-28T17:21:30Z",
+          "checked_at": "2026-11-29T04:20:00Z",
+          "checked": "full article (Jennifer Peltz, Mark Kennedy, Patrick Whittle, Associated Press)"
+        }
+      ]
+    }
+  ]
+}

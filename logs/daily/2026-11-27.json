@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-27",
+  "runs": [
+    {
+      "started_at": "2026-11-28T16:27:32.793592Z",
+      "outcome": "in_progress",
+      "steps": [
+        {
+          "at": "2026-11-28T16:27:32.793597Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-28T16:28:00.745709Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-28T16:28:00.828815Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-28T16:28:01.250538Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        }
+      ],
+      "_new_run": true,
+      "mode": "backfill",
+      "prelaunch": false
+    }
+  ]
+}

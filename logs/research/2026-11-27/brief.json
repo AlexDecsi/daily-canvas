@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-27",
+  "mode": "late run (scheduled job on the owner's Mac did not run Nov 23-27; this run made Nov 27 on the morning of Nov 28 from the live Nov 27 feed snapshot)",
+  "prepared_at": "2026-11-28T16:55:00Z",
+  "candidates_considered": 25,
+  "rationale": "The aftermath of the Thanksgiving Day nor'easter is the broadest US national story of Nov. 27: it appears in seven clusters across CBS, PBS NewsHour, NBC, NYT, NPR, WBUR, the Guardian and the BBC, and it touched the Northeast, including Boston's forecast. The top-scored cluster, Zelenskyy's BBC interview criticizing Trump's description of Putin as a friend, is an international interview with little to show beyond a speaker and would rely on quoting; it was set aside. Black Friday was considered as a supporting story, but the readable sources were mostly shopping listicles and spending forecasts that could not be checked (Axios and NPR pages were unreadable), so it was dropped. Allstate's tech outage, tariff politics, the death of NY Senate leader Andrea Stewart-Cousins and Puerto Rico protests were lower in coverage. Facts come from CBS News (which credits AP) and PBS NewsHour, two independent newsrooms.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Crews restore power after the Thanksgiving nor'easter",
+      "facts": [
+        "A day after a Thanksgiving Day storm, crews were still working on Friday, Nov. 27, to restore power to hundreds of thousands of homes; the storm forced some on the East Coast to eat Thanksgiving dinner in the dark (PBS NewsHour, CBS News/AP).",
+        "More than 440,000 customers across the Midwest and Northeast were without power Friday afternoon, per PowerOutage.us, including more than 109,000 in Pennsylvania; the count had peaked above 800,000 Thursday night (CBS News/AP).",
+        "PBS NewsHour reported that most lingering outages Friday evening were in Pennsylvania and Missouri, where the nor'easter brought high winds and snow that toppled trees; St. Louis recorded 7.3 inches of snow (PBS NewsHour, CBS News/AP).",
+        "The storm flooded streets and coastal towns, including Avalon, Ocean City and Margate City in New Jersey, where Gov. Mikie Sherrill had declared a statewide emergency; in Delaware, trucks drove through flooded streets on Friday (CBS News/AP, PBS NewsHour).",
+        "The storm delayed thousands of flights, and the Macy's Thanksgiving Day Parade in New York was postponed to Saturday (CBS News/AP, PBS NewsHour)."
+      ],
+      "people": [],
+      "visual_notes": "Low-angle night scene on a residential street after the storm: a utility bucket truck raises a lineworker to a power pole, a work light throwing a bright cone; a second crew member on the ground steadies the boom near cones. A tree toppled by wet snow leans against downed lines; snow on branches and roofs, puddles and floodwater on the street reflecting the light. Houses are dark, with one window glowing faintly with candlelight where a generic family sits at a table (dinner in the dark). Breaking storm clouds above. No utility logos, no text, no injuries, no named people.",
+      "confidence": "high: outage scale, location and crews restoring power are reported independently by CBS News (with AP) and PBS NewsHour; the specific street is a generic composite, not a claimed location.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "wire": "AP",
+          "title": "Powerful Thanksgiving storm causes flooding, power outages",
+          "url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/",
+          "published_at": "2026-11-27T19:57:00Z",
+          "checked_at": "2026-11-28T16:40:00Z",
+          "checked": "full article (credited CBS/AP)"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "title": "News Wrap: Crews work to restore power for thousands after Thanksgiving storm",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-crews-work-to-restore-power-for-thousands-after-thanksgiving-storm",
+          "published_at": "2026-11-27T23:55:12Z",
+          "checked_at": "2026-11-28T16:45:00Z",
+          "checked": "full transcript (Nick Schifrin, news wrap)"
+        }
+      ]
+    }
+  ]
+}
