@@ -24,6 +24,10 @@
         {
           "at": "2026-11-30T21:18:21.130183Z",
           "step": "finalize: published to local site"
+        },
+        {
+          "at": "2026-11-30T21:22:59Z",
+          "step": "publish: Pages deploy failed first ('Fetching artifact metadata failed', GitHub-side); re-ran the failed job once; succeeded; live entries.json shows 37 entries incl. 2026-11-26 and 2026-11-27 (verified)"
         }
       ],
       "_new_run": true,
