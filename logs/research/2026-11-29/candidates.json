@@ -1,0 +1,1580 @@
+{
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-30T09:34:11.566964Z",
+  "items_considered": 403,
+  "candidates": [
+    {
+      "headline": "Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South",
+      "score": 120,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 0,
+        "front_pages": 6,
+        "boston_local": [
+          "boston",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South",
+          "url": "https://www.nbcboston.com/news/national-international/severe-weather-could-snarl-busiest-day-thanksgiving-travel-midwest-south/4056092/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
+          "url": "https://www.pbs.org/newshour/nation/thanksgiving-travel-weekend-ends-with-foul-weather-in-the-forecast-in-some-areas",
+          "published_at": "2026-11-29T17:21:01Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Severe weather snarls busiest day of Thanksgiving travel",
+          "url": "https://www.nbcnews.com/weather/storms/severe-weather-snarl-busiest-day-thanksgiving-travel-rcna611777",
+          "published_at": "2026-11-29T17:39:18Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+          "published_at": "2026-11-29T18:18:29Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "StormTeam 5 issues Weather Alert for heavy rain, gusty winds on Monday",
+          "url": "https://www.wcvb.com/article/weather-alert-heavy-rain-gusty-winds-monday-massachusetts/74555008",
+          "published_at": "2026-11-29T23:30:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. sees busiest travel day after Thanksgiving: \"I've never seen this many people at the airport\"",
+          "url": "https://www.cbsnews.com/video/us-sees-busiest-travel-day-after-thanksgiving-never-seen-people/",
+          "published_at": "2026-11-30T00:15:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
+          "url": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/",
+          "published_at": "2026-11-30T00:22:51Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Video: Monday morning rain and wind, then colder",
+          "url": "https://www.wcvb.com/article/video-monday-morning-rain-and-wind-then-colder/74559253",
+          "published_at": "2026-11-30T03:42:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Rainstorm, gusty winds to impact Monday morning commute",
+          "url": "https://www.bostonglobe.com/2026/11/29/metro/boston-rain-storm-monday-new-england/",
+          "published_at": "2026-11-30T03:57:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+      "score": 115,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "Fox News",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-29T10:50:34Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Beach Boys co-founder Mike Love dies aged 85",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T10:50:34Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Beach Boys singer and co-founder Mike Love dies at 85",
+          "url": "https://www.nbcboston.com/entertainment/entertainment-news/beach-boys-mike-love-dies/4055981/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love, co-founder of the Beach Boys, has died at 85",
+          "url": "https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85",
+          "published_at": "2026-11-29T16:15:15Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love, polarizing and litigious Beach Boys singer, dies at 85",
+          "url": "https://www.bostonglobe.com/2026/11/29/nation/beach-boys-mike-love-dies-at-85/",
+          "published_at": "2026-11-29T16:36:08Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love\u2019s 6 Essential Beach Boys Songs",
+          "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
+          "published_at": "2026-11-29T19:27:06Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love Hated (and Relished) Being the Beach Boys\u2019 \u2018Villain\u2019",
+          "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+          "published_at": "2026-11-29T19:30:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Remembering the life and legacy of Mike Love, Beach Boys founding member",
+          "url": "https://www.cbsnews.com/video/remembering-life-legacy-mike-love-beach-boys-founding-member/",
+          "published_at": "2026-11-30T00:33:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
+          "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+          "published_at": "2026-11-30T00:34:11Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
+          "url": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-cardiac-arrest-death-85",
+          "published_at": "2026-11-30T01:53:43Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Love, a Founding Beach Boy Who Turned Litigious, Dies at 85",
+          "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
+          "published_at": "2026-11-30T04:07:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "Israel\u2019s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues",
+      "score": 108,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-29T11:34:05Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues",
+          "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+          "published_at": "2026-11-29T11:34:05Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+          "published_at": "2026-11-29T11:46:08Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Netanyahu, Eisenkot meet to discuss forming unity government",
+          "url": "https://www.bostonglobe.com/2026/11/29/world/israel-netanyahu-eisenkot-unity-government/",
+          "published_at": "2026-11-29T12:23:04Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "published_at": "2026-11-29T13:33:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's Netanyahu meets opposition leader to discuss unity government",
+          "url": "https://www.cbsnews.com/news/israel-netanyahu-meets-opposition-leader-discuss-forming-unity-government/",
+          "published_at": "2026-11-29T14:41:48Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot appears to reject Netanyahu\u2019s push for unity government deal",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "published_at": "2026-11-29T14:58:55Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+          "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+          "published_at": "2026-11-29T17:12:09Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+          "published_at": "2026-11-29T18:03:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "No sign of unity deal in Israel as Netanyahu-Eisenkot talks end",
+          "url": "https://www.bostonglobe.com/2026/11/29/world/israel-government-talks-power-sharing/",
+          "published_at": "2026-11-29T18:31:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Spaniards vote in contentious election that could see far-right gains",
+      "score": 91,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "Bloomberg",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-29T09:38:16Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "published_at": "2026-11-29T09:38:16Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+          "url": "https://www.bostonglobe.com/2026/11/29/world/spain-election-housing-issues-potential-far-right-gains/",
+          "published_at": "2026-11-29T11:56:02Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Conservative and far-right parties win Spain's national election, defeating Pedro S\u00e1nchez",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+          "published_at": "2026-11-29T18:00:48Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain\u2019s Election Could Oust S\u00e1nchez, a Left-Wing Hero Abroad",
+          "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+          "published_at": "2026-11-29T18:41:42Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain\u2019s rightwing parties win majority, ending S\u00e1nchez era",
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+          "published_at": "2026-11-29T21:49:11Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain's conservative party wins, but will need far-right to govern",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+          "published_at": "2026-11-29T22:23:49Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain ousts Europe's leading left-wing voice",
+          "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
+          "published_at": "2026-11-29T22:24:13Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+          "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+          "published_at": "2026-11-29T22:57:23Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Spanish Conservatives Win, Look to Govern With Far-Right Vox",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox",
+          "published_at": "2026-11-29T23:18:27Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "S\u00e1nchez says it is a \u2018sad night\u2019 for Spain as he concedes defeat to rightwing parties \u2013 as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+          "published_at": "2026-11-29T23:47:35Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez",
+          "url": "https://www.bostonglobe.com/2026/11/29/world/conservative-far-right-parties-win-spains-national-election-defeating-snchez/",
+          "published_at": "2026-11-30T00:24:02Z"
+        }
+      ]
+    },
+    {
+      "headline": "Recap: Stevenson, DeVito lead Patriots to blowout win over Chargers",
+      "score": 89,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "celtics",
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Recap: Stevenson, DeVito lead Patriots to blowout win over Chargers",
+          "url": "https://www.nbcboston.com/news/local/live-updates-tommy-devito-chargers-highlights-score/4056102/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics-Hawks recap: C's blow another lead, Atlanta wins NBA Cup group",
+          "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-hawks-nba-cup-group-winner/4055753/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Rhamondre Stevenson has career day in Patriots\u2019 blowout win vs. Chargers",
+          "url": "https://www.masslive.com/patriots/2026/11/live-coverage-patriots-face-chargers-in-battle-of-the-backup-qbs.html",
+          "published_at": "2026-11-29T19:32:47Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots Pregame: Can Tommy DeVito lead New England to win vs. lowly Chargers?",
+          "url": "https://www.masslive.com/patriots/2026/11/patriots-pregame-can-tommy-devito-lead-patriots-to-win-vs-lowly-chargers.html",
+          "published_at": "2026-11-29T19:58:18Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots lose another veteran wide receiver in blowout win over Chargers",
+          "url": "https://www.masslive.com/patriots/2026/11/patriots-lose-another-veteran-wide-receiver-in-chargers-blowout.html",
+          "published_at": "2026-11-29T23:58:33Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Tommy DeVito sizzles after tough start to lead Patriots to much-needed win",
+          "url": "https://www.masslive.com/patriots/2026/11/tommy-devito-nearly-perfect-after-a-tough-start-to-lead-patriots-to-much-needed-win.html",
+          "published_at": "2026-11-30T00:08:04Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "6 takeaways as Rhamondre Stevenson leads Patriots to dominant win",
+          "url": "https://www.masslive.com/patriots/2026/11/6-takeaways-as-rhamondre-stevenson-ties-patriots-record-in-dominant-win-over-chargers.html",
+          "published_at": "2026-11-30T00:08:05Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Rhamondre Stevenson lights up Chargers with fourth four-TD game in Patriots\u2019 history",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/nfl-patriots-chargers-rhamondre-stevenson/",
+          "published_at": "2026-11-30T00:25:43Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots dominate Chargers in DeVito's first start as QB",
+          "url": "https://www.wcvb.com/article/patriots-dominate-chargers-in-devito-s-first-start-as-qb/74557961",
+          "published_at": "2026-11-30T00:29:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Hapless Chargers were exactly what Tommy DeVito and the Patriots needed, and other observations from a good-vibes afternoon",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/patriots-chargers-instant-analysis/",
+          "published_at": "2026-11-30T00:32:26Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "7 takeaways from Patriots\u2019 bounce-back win over Chargers",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/11/29/patriots-chargers-takeaways-recap-highlights-win-tommy-devito-nfl-football-rhamondre-stevenson/",
+          "published_at": "2026-11-30T00:42:45Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots QB compares Rhamondre Stevenson to NFC star after record-tying day: \u2018Trust him no matter what\u2019",
+          "url": "https://www.masslive.com/patriots/2026/11/patriots-qb-compares-rhamondre-stevenson-to-nfc-star-after-record-tying-day-trust-him-no-matter-what.html",
+          "published_at": "2026-11-30T01:07:21Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots Postgame: Rhamondre Stevenson the difference-maker in dominant win vs. Chargers",
+          "url": "https://www.masslive.com/patriots/2026/11/patriots-postgame-rhamondre-stevenson-the-difference-maker-in-dominant-win-vs-chargers.html",
+          "published_at": "2026-11-30T01:08:14Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Rhamondre Stevenson\u2019s monster four-touchdown game powers Patriots to a much-needed win",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/patriots-chargers-live-score-updates/",
+          "published_at": "2026-11-30T01:30:14Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots share the love for game hero Rhamondre Stevenson, who stole the show in Los Angeles",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/patriots-chargers-rhamondre-stevenson-running-back/",
+          "published_at": "2026-11-30T02:29:05Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tommy DeVito passes first test while taking over for Drake Maye as Patriots quarterback",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/11/29/tommy-devito-new-england-patriots-qb-drake-maye-nfl-football-chargers/",
+          "published_at": "2026-11-30T02:31:06Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A statement win Sunday? Hardly, but there was no Patriots playoff path without beating the Chargers.",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/patriots-chargers-christpher-l-gasper/",
+          "published_at": "2026-11-30T03:23:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "White House downplays security risk of Jensen Huang affair as he heads to Capitol Hill",
+      "score": 80,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "NBC Boston",
+        "PBS NewsHour",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "White House downplays security risk of Jensen Huang affair as he heads to Capitol Hill",
+          "url": "https://www.nbcboston.com/news/national-international/white-house-security-risk-jensen-huang-affair-nvidia-ceo-capitol-hill/4056122/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+          "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+          "published_at": "2026-11-29T21:40:21Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+          "url": "https://www.wcvb.com/article/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/74558218",
+          "published_at": "2026-11-29T23:25:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang back at Nvidia and set to testify before Congress | 60 Minutes",
+          "url": "https://www.cbsnews.com/video/jensen-huang-return-60-minutes-video-2026-11-29/",
+          "published_at": "2026-11-30T00:00:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Bipartisan concern over national security ahead of Jensen Huang's testimony",
+          "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
+          "published_at": "2026-11-30T00:27:00Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
+          "published_at": "2026-11-30T02:51:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "A 5 magnitude earthquake hits California, USGS says",
+      "score": 80,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NBC Boston",
+        "NBC News",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "A 5 magnitude earthquake hits California, USGS says",
+          "url": "https://www.nbcboston.com/news/national-international/earthquake-rattles-manhattan-beach/4055892/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Earthquake hits Los Angeles",
+          "url": "https://abcnews.com/video/138512097/",
+          "published_at": "2026-11-29T15:17:32Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Dozens of Aftershocks Strike After Earthquake Offshore Near Los Angeles",
+          "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+          "published_at": "2026-11-29T15:29:16Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 100 aftershocks rattle California after earthquake",
+          "url": "https://www.nbcnews.com/nightly-news/video/more-than-100-aftershocks-rattle-california-after-earthquake-274324037721",
+          "published_at": "2026-11-29T23:43:09Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Videos and pictures capture Southern California's 5.0-magnitude earthquake",
+          "url": "https://www.cbsnews.com/video/videos-pictures-capture-southern-californias-5-magnitude-earthquake/",
+          "published_at": "2026-11-30T00:24:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say",
+          "url": "https://www.wcvb.com/article/southern-california-earthquake-aftershocks-expected-to-continue/74558573",
+          "published_at": "2026-11-30T00:36:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. shoppers spent billions online on Black Friday as fewer people visited stores",
+      "score": 70,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. shoppers spent billions online on Black Friday as fewer people visited stores",
+          "url": "https://www.nbcboston.com/news/national-international/us-shoppers-spent-billions-online-black-friday/4055937/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Black Friday shoppers head to brick-and-mortar stores across the U.S.",
+          "url": "https://www.nbcboston.com/news/national-international/black-friday-shoppers-brick-and-mortar-stores/4055636/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "SUV slams into Boston clothing store early on Black Friday",
+          "url": "https://www.nbcboston.com/news/local/black-friday-car-into-store-jamaica-plain-boston/4055597/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+          "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
+          "published_at": "2026-11-29T16:25:33Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Walmart\u2019s best Black Friday TV deal ends tonight \u2014 75-inch 4K QLED for under $350",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/walmarts-best-black-friday-tv-deal-ends-tonight-75-inch-4k-qled-for-under-350.html",
+          "published_at": "2026-11-29T23:11:20Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Shopping for a gamer this holiday? Walmart has controllers on sale for Black Friday",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/shopping-for-a-gamer-this-holiday-walmart-has-controllers-on-sale-for-black-friday.html",
+          "published_at": "2026-11-30T00:41:03Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Nectar extended its Black Friday mattress sale \u2014 up to 50% off with prices starting at $349",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/nectar-extended-its-black-friday-mattress-sale-up-to-50-off-with-prices-starting-at-349.html",
+          "published_at": "2026-11-30T02:20:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-29T09:03:26Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.bostonglobe.com/2026/11/29/world/pakistan-troops-to-saudi-arabia-defenses/",
+          "published_at": "2026-11-29T09:03:26Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "published_at": "2026-11-29T11:29:44Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+          "published_at": "2026-11-29T12:02:04Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+          "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+          "published_at": "2026-11-29T17:40:16Z"
+        }
+      ]
+    },
+    {
+      "headline": "More than 5,000 shoppers already bought this Walmart 85-inch Cyber Monday TV deal for only $498",
+      "score": 51,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T20:37:38Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 5,000 shoppers already bought this Walmart 85-inch Cyber Monday TV deal for only $498",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/more-than-5000-shoppers-already-bought-this-walmart-85-inch-cyber-monday-tv-deal-for-only-498.html",
+          "published_at": "2026-11-29T20:37:38Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "10,000+ pet owners have bought this Shark vacuum while it\u2019s on sale for 50% off",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/10000-pet-owners-have-bought-this-shark-vacuum-while-its-on-sale-for-50-off.html",
+          "published_at": "2026-11-29T21:39:28Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Target is the only place my go-to nonstick pans are on sale for Cyber Monday and they\u2019re just $40",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/target-is-the-only-place-my-go-to-nonstick-pans-are-on-sale-for-cyber-monday-and-theyre-just-40.html",
+          "published_at": "2026-11-29T22:15:48Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Cyber Monday sales are starting up. Here's what you need to know",
+          "url": "https://www.wcvb.com/article/black-friday-2026-deals-guide/74541635",
+          "published_at": "2026-11-29T22:53:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Lawrence Hospital patients, including infants and new mothers, evacuated due to fire",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawrence Hospital patients, including infants and new mothers, evacuated due to fire",
+          "url": "https://www.nbcboston.com/news/local/lawrence-hospital-evacuation-fire/4055902/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawrence General Hospital fire leads to relocation of 30 people, including 15 newborns, fire chief says",
+          "url": "https://www.bostonglobe.com/2026/11/28/metro/lawrence-general-hospital-fire/",
+          "published_at": "2026-11-29T21:08:27Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Dozens evacuated, including 15 newborns, due to fire at Lawrence hospital",
+          "url": "https://www.boston.com/news/local-news/2026/11/29/dozens-evacuated-including-15-newborns-due-to-fire-at-lawrence-hospital/",
+          "published_at": "2026-11-30T01:54:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Morgan Geekie\u2019s overtime goal helps Bruins beat Canucks, but Elias Lindholm leaves injured",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "bruins"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T01:09:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Morgan Geekie\u2019s overtime goal helps Bruins beat Canucks, but Elias Lindholm leaves injured",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/bruins-canucks-game-score-morgan-geekie/",
+          "published_at": "2026-11-30T01:09:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Marco Sturm shares latest on injured Elias Lindholm after Bruins' win",
+          "url": "https://www.masslive.com/bruins/2026/11/elias-lindholm-injury-bruins-coach-shares-latest-on-center.html",
+          "published_at": "2026-11-30T02:10:43Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Morgan Geekie scores in OT, lifting Bruins past Canucks 4-3",
+          "url": "https://www.boston.com/sports/boston-bruins/2026/11/29/morgan-geekie-scores-in-ot-lifting-bruins-past-canucks-4-3/",
+          "published_at": "2026-11-30T03:50:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "Why Spain's election is so important",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-29T08:41:47Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Why Spain's election is so important",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T08:41:47Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+          "published_at": "2026-11-30T00:35:26Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Conservatives, far-right victorious in Spain's election",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+          "published_at": "2026-11-30T03:35:48Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump, Meloni hail S\u00e1nchez defeat as Spain's conservative party wins election",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+          "published_at": "2026-11-30T04:12:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Four-car crash with possible wrong-way driver in Fall River",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Four-car crash with possible wrong-way driver in Fall River",
+          "url": "https://www.nbcboston.com/news/local/four-car-crash-wrong-way-driver-shuts-down-fall-river-highway-for-hours/4056048/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Driver flees scene after four-car crash on Route 24 in Fall River, State Police say",
+          "url": "https://www.bostonglobe.com/2026/11/29/metro/fall-river-crash-route-24/",
+          "published_at": "2026-11-29T21:02:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "Enjoy Sunday's sunshine before storm moves in tomorrow with heavy rain and strong winds",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Enjoy Sunday's sunshine before storm moves in tomorrow with heavy rain and strong winds",
+          "url": "https://www.nbcboston.com/news/local/sunshine-weather-forecast-storm-rain-tomorrow/4056000/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Wind advisories issued for Massachusetts ahead of storm arriving Sunday night",
+          "url": "https://www.masslive.com/capecod/2026/11/wind-advisories-issued-for-massachusetts-ahead-of-storm-arriving-sunday-night.html",
+          "published_at": "2026-11-29T22:31:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "Suspect in random Providence attack on mother and child found incompetent to stand trial",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "rhode island"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspect in random Providence attack on mother and child found incompetent to stand trial",
+          "url": "https://www.nbcboston.com/news/local/providence-attack-mother-child-incompetent-stand-trial/4056017/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Man accused of stabbing woman, toddler incompetent to stand trial",
+          "url": "https://www.wcvb.com/article/mother-child-stabbed-providence-rhode-island-1795985525/74557918",
+          "published_at": "2026-11-29T23:12:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "One person hurt in home invasion and shooting at Taunton apartment",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "One person hurt in home invasion and shooting at Taunton apartment",
+          "url": "https://www.nbcboston.com/news/local/taunton-ma-home-invasion-shooting/4055866/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "1 shot, suspect arrested after home invasion in Taunton",
+          "url": "https://www.masslive.com/news/2026/11/suspect-arrested-after-person-shot-during-home-invasion-in-taunton.html",
+          "published_at": "2026-11-29T18:49:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "Are we seeing the comeback of in-person shopping this Black Friday?",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-11-29T11:31:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Are we seeing the comeback of in-person shopping this Black Friday?",
+          "url": "https://www.nbcboston.com/news/local/black-friday-shopping-trends-malls/4055778/",
+          "published_at": "2026-11-29T11:31:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Parents are calling this audio player a bedtime game changer \u2014 and it\u2019s $50 off for Black Friday",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/parents-are-calling-this-audio-player-a-bedtime-game-changer-and-its-50-off-for-black-friday.html",
+          "published_at": "2026-11-29T23:59:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "University of New Hampshire student killed in Thanksgiving car crash in Vermont",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "new hampshire",
+          "vermont"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-29T22:22:27Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "University of New Hampshire student killed in Thanksgiving car crash in Vermont",
+          "url": "https://www.bostonglobe.com/2026/11/29/metro/st-albans-vt-car-crash-unh/",
+          "published_at": "2026-11-29T22:22:27Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
+          "url": "https://www.foxnews.com/us/suspect-fatal-thanksgiving-crash-killed-florida-detective-received-green-card-during-obama-dhs-says",
+          "published_at": "2026-11-30T01:44:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "Little plays make big difference in UMass men's basketball victory",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-29T22:39:32Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Little plays make big difference in UMass men's basketball victory",
+          "url": "https://www.masslive.com/umassbasketball/2026/11/little-plays-add-up-as-umass-mens-basketball-holds-off-loyola-chicago.html",
+          "published_at": "2026-11-29T22:39:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Jordan Clayton scores 22 to help UMass men\u2019s basketball defeat Loyola Chicago",
+          "url": "https://www.bostonglobe.com/2026/11/29/sports/umass-loyola-basketball-jordan-clayton/",
+          "published_at": "2026-11-30T03:10:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boat burns at Constitution Marina in Boston\u2019s Inner Harbor",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-11-29T23:21:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Boat burns at Constitution Marina in Boston\u2019s Inner Harbor",
+          "url": "https://www.wcvb.com/article/charlestown-boat-fire-boston-inner-harbor/74558288",
+          "published_at": "2026-11-29T23:21:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston marina boat fire under investigation, authorities say",
+          "url": "https://www.bostonglobe.com/2026/11/29/metro/boston-marina-boat-fire-charleston/",
+          "published_at": "2026-11-30T00:35:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Bruins lose another top-six player to injury",
+      "score": 43,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "bruins"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive"
+      ],
+      "first_seen": "2026-11-29T23:07:49Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Bruins lose another top-six player to injury",
+          "url": "https://www.masslive.com/bruins/2026/11/bruins-lose-another-top-six-player-to-injury.html",
+          "published_at": "2026-11-29T23:07:49Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "The hits keep on coming for Bruins as another veteran suffers injury",
+          "url": "https://www.boston.com/sports/boston-bruins/2026/11/29/boston-bruins-elias-lindholm-injury-nhl-hockey-david-pastrnak-marco-sturm/",
+          "published_at": "2026-11-30T03:38:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "4 takeaways as Celtics lose to Spurs as familiar problem resurfaces",
+      "score": 43,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive"
+      ],
+      "first_seen": "2026-11-29T23:33:35Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "4 takeaways as Celtics lose to Spurs as familiar problem resurfaces",
+          "url": "https://www.masslive.com/celtics/2026/11/4-takeaways-as-celtics-lose-to-spurs-as-familiar-problem-resurfaces.html",
+          "published_at": "2026-11-29T23:33:35Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics struggles continue as Victor Wembanyama\u2019s huge night lifts Spurs to blowout: 8 takeaways",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/11/29/celtics-takeaways-victor-wembanyamas-huge-night-lifts-spurs/",
+          "published_at": "2026-11-30T02:14:57Z"
+        }
+      ]
+    },
+    {
+      "headline": "SpaceX labels report of Iran using Starlink to attack US 'patently false'",
+      "score": 39,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "The Hill"
+      ],
+      "first_seen": "2026-11-29T20:28:46Z",
+      "reports": [
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "SpaceX labels report of Iran using Starlink to attack US 'patently false'",
+          "url": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+          "published_at": "2026-11-29T20:28:46Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "published_at": "2026-11-29T23:43:42Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+          "published_at": "2026-11-30T02:30:16Z"
+        }
+      ]
+    },
+    {
+      "headline": "Juszczyk says Emmanwori threatened \u2018to spit on my wife\u2019 before 49ers-Seahawks scuffle",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "NBC News",
+        "The Guardian"
+      ],
+      "first_seen": "2026-11-30T03:37:26Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Juszczyk says Emmanwori threatened \u2018to spit on my wife\u2019 before 49ers-Seahawks scuffle",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/kyle-juszczyk-nick-emmanwori-comments-49ers-seahawks-nfl",
+          "published_at": "2026-11-30T03:37:26Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "49ers fullback Kyle Juszczyk details vulgarity Seahawks players directed at wife that caused postgame argument",
+          "url": "https://www.foxnews.com/outkick-sports/49ers-fullback-kyle-juszczyk-details-vulgarity-seahawks-players-directed-wife-caused-postgame-argument",
+          "published_at": "2026-11-30T03:40:28Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "49ers\u2019 Kyle Juszczyk says Nick Emmanwori \u2018crossed the line\u2019 in comments about wife",
+          "url": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911",
+          "published_at": "2026-11-30T03:46:11Z"
+        }
+      ]
+    }
+  ]
+}

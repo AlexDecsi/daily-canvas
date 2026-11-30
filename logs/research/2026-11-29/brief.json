@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-29",
+  "mode": "live (scheduled backup run, ~4:20 a.m. Boston time on Nov. 30; the 9:07 p.m. and 11:07 p.m. runs did not produce the entry)",
+  "prepared_at": "2026-11-30T09:40:00Z",
+  "candidates_considered": 25,
+  "rationale": "Two clusters led the day almost equally: post-Thanksgiving travel weather (score 120, mostly forecasts of possible disruption) and the death of Beach Boys co-founder Mike Love (score 115, 7 front pages including the Boston Globe, NYT, CBS, PBS and BBC). The travel story is largely a forecast, and travel/airport scenes ran recently (Nov. 22 Delta outage, Nov. 28 parade postponement). Love's death is a confirmed, nationally led cultural story with a clear people-centred image (a frontman on stage). Set aside: Israel unity-government talks (no agreement; international), Spain's election (international), the Patriots' win over the Chargers (local sports), and a magnitude-5 California quake with no major damage reported. Facts come from the Associated Press (via PBS NewsHour) and NBC's own reporting (NBC Los Angeles, via NBC Boston), two independent newsrooms; CBS News (CBS/AP) also confirmed the death with a representative.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Beach Boys co-founder Mike Love dies at 85",
+      "facts": [
+        "Mike Love, a co-founder and longtime frontman of the Beach Boys, died on the evening of Saturday, Nov. 28, at 85, surrounded by family, according to a statement from his publicist (AP, NBC).",
+        "No cause of death was given (AP, CBS).",
+        "He formed the band in the early 1960s in Hawthorne, California, with his cousins Brian, Carl and Dennis Wilson; Al Jardine joined later and is now the sole surviving founding member (AP, NBC).",
+        "On stage he was the band's extroverted frontman and unofficial master of ceremonies; he sang lead on upbeat songs such as \"Surfin' USA\" and \"Be True to Your School\" (AP).",
+        "He co-wrote hits including \"California Girls\", \"I Get Around\" and \"Kokomo\", and won co-writing credit on dozens of songs in a 1994 lawsuit (AP, NBC).",
+        "The Beach Boys were inducted into the Rock and Roll Hall of Fame in 1988 and have sold more than 100 million records (AP, NBC)."
+      ],
+      "people": [
+        {
+          "name": "Mike Love",
+          "public_figure": true,
+          "verified_action": "Drawn only as a generic backlit silhouette of a frontman at a microphone, arm raised to the crowd, representing his decades-long, reported role as the Beach Boys' lead singer on upbeat songs and on-stage master of ceremonies (AP). No face, no likeness, no specific concert, date or venue; presented as a tribute illustration."
+        }
+      ],
+      "visual_notes": "Tribute, not a news event scene: a low view from within a silhouetted crowd toward a beachfront stage at sunset. A huge setting sun behind the stage; its light falls in stripes across the sea. The frontman silhouette at the centre mic, arm up; generic silhouetted bandmates (guitar, bass, drums) behind him, deliberately unidentifiable. Surf waves, palms. No text, no band name, no song titles, no faces.",
+      "confidence": "high: death, age, date and publicist statement reported independently by AP and NBC Los Angeles; CBS also confirmed with a representative. Fox reported cardiac arrest, but AP and CBS say no cause was given, so no cause is stated.",
+      "sources": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "wire": "AP",
+          "title": "Mike Love, co-founder of the Beach Boys, has died at 85",
+          "url": "https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85",
+          "published_at": "2026-11-29T16:15:15Z",
+          "checked_at": "2026-11-30T09:30:00Z",
+          "checked": "full article (Hillel Italie, Associated Press); page shows Nov 29, 2026 11:15 AM EST"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "title": "Beach Boys singer and co-founder Mike Love dies at 85",
+          "url": "https://www.nbcboston.com/entertainment/entertainment-news/beach-boys-mike-love-dies/4055981/",
+          "published_at": "2026-11-29T11:31:50Z",
+          "checked_at": "2026-11-30T09:35:00Z",
+          "checked": "full article (Danielle Smith, Dennis Broad, Bill Feather; originally NBCLosAngeles.com; page shows published Nov. 28, updated Nov. 29 12:50 a.m.; feed timestamp used)"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "wire": "AP",
+          "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
+          "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+          "published_at": "2026-11-30T00:34:11Z",
+          "checked_at": "2026-11-30T09:38:00Z",
+          "checked": "full article (CBS/AP; a representative confirmed the death to CBS News)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "runs": [
+    {
+      "started_at": "2026-11-30T09:34:06.257254Z",
+      "outcome": "backfilled",
+      "steps": [
+        {
+          "at": "2026-11-30T09:34:06.257258Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-30T09:34:11.580673Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-30T09:34:11.664975Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-30T09:34:11.907686Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        },
+        {
+          "at": "2026-11-30T11:25:31.780239Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "backfill",
+      "prelaunch": false,
+      "finished_at": "2026-11-30T11:25:31.780122Z",
+      "link_checks": [
+        {
+          "url": "https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.nbcboston.com/entertainment/entertainment-news/beach-boys-mike-love-dies/4055981/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Beach Boys co-founder Mike Love dies at 85"
+      ],
+      "usage": {
+        "article_reads": 4,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 30
+      },
+      "notes": [
+        "Made by the ~4:20 a.m. Nov. 30 run; the 9:07 p.m. and 11:07 p.m. Nov. 29 runs left no trace, so the date counted as late (finalize marked it backfilled).",
+        "usage.minutes in the entry (30) understates it: wall-clock time from prepare to finalize was about 111 minutes (slow tool checks and article fetches), over the 45-minute max_run_minutes.",
+        "Because of the overrun, the 2026-11-26 and 2026-11-27 backfills were skipped this run and are left for the next run.",
+        "BBC article could not be fetched; facts come from AP (via PBS), NBC Los Angeles (via NBC Boston) and CBS/AP. Fox reported a cause (cardiac arrest) that AP and CBS did not confirm, so no cause was stated."
+      ]
+    }
+  ]
+}
