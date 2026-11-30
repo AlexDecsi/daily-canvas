@@ -101,6 +101,98 @@
       }
     },
     {
+      "date": "2026-11-27",
+      "published_at": "2026-11-30T21:21:14.439779Z",
+      "status": "backfilled",
+      "prelaunch": false,
+      "title": "Back up the pole after the Thanksgiving storm",
+      "caption": "A day after a Thanksgiving Day nor'easter, utility crews worked to restore power across the Midwest and Northeast. More than 440,000 customers were still without power Friday afternoon, down from a peak above 800,000 Thursday night; most lingering outages were in Pennsylvania and Missouri, where wind and heavy snow toppled trees. The storm also flooded streets and coastal towns and delayed thousands of flights.",
+      "stories": [
+        {
+          "name": "Crews restore power after the Thanksgiving nor'easter",
+          "role": "focal",
+          "facts": [
+            "A day after a Thanksgiving Day storm, crews were still working on Friday, Nov. 27, to restore power to hundreds of thousands of homes; the storm forced some on the East Coast to eat Thanksgiving dinner in the dark (PBS NewsHour, CBS News/AP).",
+            "More than 440,000 customers across the Midwest and Northeast were without power Friday afternoon, per PowerOutage.us, including more than 109,000 in Pennsylvania; the count had peaked above 800,000 Thursday night (CBS News/AP).",
+            "PBS NewsHour reported that most lingering outages Friday evening were in Pennsylvania and Missouri, where the nor'easter brought high winds and snow that toppled trees; St. Louis recorded 7.3 inches of snow (PBS NewsHour, CBS News/AP).",
+            "The storm flooded streets and coastal towns, including Avalon, Ocean City and Margate City in New Jersey, where Gov. Mikie Sherrill had declared a statewide emergency; in Delaware, trucks drove through flooded streets on Friday (CBS News/AP, PBS NewsHour).",
+            "The storm delayed thousands of flights, and the Macy's Thanksgiving Day Parade in New York was postponed to Saturday (CBS News/AP, PBS NewsHour)."
+          ],
+          "sources": [
+            {
+              "publisher": "CBS News",
+              "title": "Powerful Thanksgiving storm causes flooding, power outages",
+              "url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/",
+              "published_at": "2026-11-27T19:57:00Z"
+            },
+            {
+              "publisher": "PBS NewsHour",
+              "title": "News Wrap: Crews work to restore power for thousands after Thanksgiving storm",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-crews-work-to-restore-power-for-thousands-after-thanksgiving-storm",
+              "published_at": "2026-11-27T23:55:12Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-11-27.svg",
+        "format": "svg",
+        "alt": "Graphic poster illustration seen from a slushy street looking up. A lineworker in hi-vis orange stands in the yellow bucket of a bucket truck's boom and reaches up to a broken power line beside a tall wooden utility pole, under a slate storm sky with a shaft of pale light breaking through. A snow-covered tree toppled by the storm leans across sagging lines, and the houses are dark. Below, ground crew in hi-vis look on beside cones and a flood puddle, with a second crew truck down the street. It represents crews restoring power after the Thanksgiving nor'easter.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r4"
+      },
+      "backfill": {
+        "is_backfill": true,
+        "reason": "The scheduled job on the owner's Mac did not run Nov. 23-27; the brief was researched on Nov. 28 from the Nov. 27 feed snapshot, but that run stopped before drawing. The artwork and entry were finished on Nov. 30."
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "published_at": "2026-11-30T21:18:20.819022Z",
+      "status": "backfilled",
+      "prelaunch": false,
+      "title": "Two shares per child: Musk doubles his SpaceX pledge",
+      "caption": "Elon Musk pledged two SpaceX shares for every child in the US, one from the company and one from him, to be deposited in the children's new Trump Accounts. The gift, valued at about $18 billion, doubles the one-share pledge he made in October. About 70 million children are eligible, though parents must claim the accounts. Reported on Thanksgiving Day.",
+      "stories": [
+        {
+          "name": "Musk and SpaceX pledge two SpaceX shares for every US child's Trump Account",
+          "role": "focal",
+          "facts": [
+            "Elon Musk pledged two SpaceX shares for every child in America, one from the company and one from him personally, doubling the one-share pledge he made in October (Axios, CBS News).",
+            "SpaceX said the gift is two newly issued Class A shares per child, deposited into the children's Trump Accounts, the tax-advantaged investment accounts created by the Trump administration (CBS News).",
+            "The gift is valued at roughly $18 billion based on SpaceX's latest share price (Axios: '$18 billion-plus'; CBS News: about $18 billion).",
+            "About 70 million US children are eligible; children under 18 with a valid Social Security number are enrolled automatically, but parents or guardians must claim the account (CBS News).",
+            "Axios said Musk announced it in a post on X; CBS linked a SpaceX investor-relations statement. Both say it was announced Wednesday, Nov. 25, and it was reported on Thanksgiving Day, Nov. 26."
+          ],
+          "sources": [
+            {
+              "publisher": "Axios",
+              "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
+              "url": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
+              "published_at": "2026-11-26T15:54:15Z"
+            },
+            {
+              "publisher": "CBS News",
+              "title": "Elon Musk doubles SpaceX share pledge for U.S. children",
+              "url": "https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/",
+              "published_at": "2026-11-26T18:22:00Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-11-26.svg",
+        "format": "svg",
+        "alt": "Graphic poster illustration of a suburban street on Thanksgiving night. A white rocket, a symbol of SpaceX, climbs a violet starry sky; its exhaust plume loops across the sky and becomes a ribbon of blank mint-green share certificates that drift down in pairs. Smiling children and a parent on the front lawn reach up toward them, and two parents watch from a lit porch. It represents the reported pledge of two SpaceX shares for every US child's Trump Account.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r4"
+      },
+      "backfill": {
+        "is_backfill": true,
+        "reason": "The scheduled job on the owner's Mac did not produce Nov. 26; made on Nov. 30 from the archived Nov. 26 feed snapshot and Nov. 26 reports."
+      }
+    },
+    {
       "date": "2026-11-25",
       "published_at": "2026-11-29T23:21:28.432254Z",
       "status": "backfilled",

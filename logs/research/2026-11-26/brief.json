@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-26",
+  "mode": "backfill (the scheduled job on the owner's Mac did not produce Nov 26; made on Nov 30 from the archived Nov 26 feed snapshot)",
+  "prepared_at": "2026-11-30T21:45:00Z",
+  "candidates_considered": 25,
+  "rationale": "Thanksgiving Day was a thin news day in the feeds (34 items). The Thanksgiving nor'easter hit that day, but nearly all reporting on it came out on Nov. 27 and is the subject of the Nov. 27 entry, while the parade postponement is covered by Nov. 28; no two independent Nov. 26 reports on the storm were found. The highest-ranked national story with two independent outlets on Nov. 26 was Elon Musk's doubled SpaceX share pledge to children's Trump Accounts (Axios and CBS MoneyWatch, both original reporting, not wire). Boston feature stories (a meal giveaway, a Vermont snow-geese trip) were seasonal features rather than news. China's response to tariffs repeats the Nov. 25 tariff entry. The FCC 'Starmind' satellite approval in Wikipedia's Nov. 26 list could not be confirmed by a search, so it was left out.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Musk and SpaceX pledge two SpaceX shares for every US child's Trump Account",
+      "facts": [
+        "Elon Musk pledged two SpaceX shares for every child in America, one from the company and one from him personally, doubling the one-share pledge he made in October (Axios, CBS News).",
+        "SpaceX said the gift is two newly issued Class A shares per child, deposited into the children's Trump Accounts, the tax-advantaged investment accounts created by the Trump administration (CBS News).",
+        "The gift is valued at roughly $18 billion based on SpaceX's latest share price (Axios: '$18 billion-plus'; CBS News: about $18 billion).",
+        "About 70 million US children are eligible; children under 18 with a valid Social Security number are enrolled automatically, but parents or guardians must claim the account (CBS News).",
+        "Axios said Musk announced it in a post on X; CBS linked a SpaceX investor-relations statement. Both say it was announced Wednesday, Nov. 25, and it was reported on Thanksgiving Day, Nov. 26."
+      ],
+      "people": [],
+      "visual_notes": "Symbolic-but-literal: a giant share certificate / paper ticket shape with no readable text unfurling like a launch trail from a rocket rising behind a Thanksgiving-evening American neighborhood; generic children (unrecognizable) on a front lawn and porch looking up at the launch light, one pair of kids holding two glowing ticket-shaped shares. No logos, no numbers, no invented text; Musk is not depicted.",
+      "confidence": "medium-high: the core facts (two shares per child, one from SpaceX and one from Musk, about $18 billion, doubling October's pledge) are reported independently by Axios (read from Axios's own published RSS summary; the article page returned 403 and robots.txt disallows fetching) and CBS News (full article read). The exact announcement day differs within CBS's text (Wednesday vs Thursday statement), so the caption avoids naming the day.",
+      "sources": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
+          "url": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
+          "published_at": "2026-11-26T15:54:15Z",
+          "checked_at": "2026-11-30T21:20:00Z",
+          "checked": "publisher RSS title and summary only (article page 403; robots.txt disallows fetching); timestamp from the RSS feed"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "title": "Elon Musk doubles SpaceX share pledge for U.S. children",
+          "url": "https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/",
+          "published_at": "2026-11-26T18:22:00Z",
+          "checked_at": "2026-11-30T21:20:00Z",
+          "checked": "full article (CBS MoneyWatch, no wire credit); timestamp confirmed by article_meta.py"
+        }
+      ]
+    }
+  ]
+}

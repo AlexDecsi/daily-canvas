@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-26",
+  "runs": [
+    {
+      "started_at": "2026-11-30T21:13:07.194577Z",
+      "outcome": "backfilled",
+      "steps": [
+        {
+          "at": "2026-11-30T21:13:07.194580Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-11-30T21:13:14.101902Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-11-30T21:13:14.143690Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-11-30T21:13:14.401617Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        },
+        {
+          "at": "2026-11-30T21:18:21.130183Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "backfill",
+      "prelaunch": false,
+      "finished_at": "2026-11-30T21:18:21.130085Z",
+      "link_checks": [
+        {
+          "url": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
+          "ok": true,
+          "note": "HTTP 403 (blocks automated checks; not verifiable here)"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Musk and SpaceX pledge two SpaceX shares for every US child's Trump Account"
+      ],
+      "usage": {
+        "article_reads": 2,
+        "web_searches": 4,
+        "render_rounds": 4,
+        "minutes": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "date": "2026-11-26",
+  "fetched_at": "2026-11-30T21:13:14.080219Z",
+  "items_considered": 34,
+  "candidates": [
+    {
+      "headline": "Thanksgiving meal giveaway turns into Boston community reunion",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:51:12Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Thanksgiving meal giveaway turns into Boston community reunion",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/thanksgiving-meal-community",
+          "published_at": "2026-11-26T16:51:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Revisiting Robin Young's trip with her uncle to see snow geese in Vermont",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "vermont"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T17:00:57Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Revisiting Robin Young's trip with her uncle to see snow geese in Vermont",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/robin-young-snow-geese-vermont",
+          "published_at": "2026-11-26T17:00:57Z"
+        }
+      ]
+    },
+    {
+      "headline": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
+      "score": 22,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "CBS News"
+      ],
+      "first_seen": "2026-11-26T15:54:15Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
+          "url": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
+          "published_at": "2026-11-26T15:54:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Elon Musk doubles SpaceX share pledge for U.S. children",
+          "url": "https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/",
+          "published_at": "2026-11-26T18:22:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "The Kraft Group\u2019s proposed data center is a \u2018Herculean task,\u2019 energy experts say. Here\u2019s how it could impact energy bills.",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-26T05:01:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "The Kraft Group\u2019s proposed data center is a \u2018Herculean task,\u2019 energy experts say. Here\u2019s how it could impact energy bills.",
+          "url": "https://www.bostonglobe.com/2026/11/26/business/sutton-data-center-electric-energy-bills/",
+          "published_at": "2026-11-26T05:01:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Necessities join gifts in Black Friday shopping carts as AI and higher costs steer spending",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-26T05:09:07Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Necessities join gifts in Black Friday shopping carts as AI and higher costs steer spending",
+          "url": "https://www.bostonglobe.com/2026/11/26/business/black-friday-shopping/",
+          "published_at": "2026-11-26T05:09:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "China and other US trading partners hit back at Trump\u2019s new tariff plans",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-26T10:08:22Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "China and other US trading partners hit back at Trump\u2019s new tariff plans",
+          "url": "https://www.bostonglobe.com/2026/11/26/nation/us-tariffs-reaction/",
+          "published_at": "2026-11-26T10:08:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "Chef and restaurateur on reclaiming Indigenous foods and traditions",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T13:34:35Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Chef and restaurateur on reclaiming Indigenous foods and traditions",
+          "url": "https://www.wbur.org/news/2026/11/26/sean-sherman-james-beard-native-american-lakota",
+          "published_at": "2026-11-26T13:34:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "This Thanksgiving comes with a side of rain in many parts of the country",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:48:09Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "This Thanksgiving comes with a side of rain in many parts of the country",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/thanksgiving-weather",
+          "published_at": "2026-11-26T16:48:09Z"
+        }
+      ]
+    },
+    {
+      "headline": "Will Congress finally tackle government corruption?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:49:00Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Will Congress finally tackle government corruption?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/congress-government-corruption",
+          "published_at": "2026-11-26T16:49:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Native American chef Sean Sherman on creating modern Indigenous cuisine",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:50:32Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Native American chef Sean Sherman on creating modern Indigenous cuisine",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/indigenous-cuisine",
+          "published_at": "2026-11-26T16:50:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "Holiday gratitude often includes tipping. Is it acceptable to give a card or a box of cookies instead?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:55:44Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Holiday gratitude often includes tipping. Is it acceptable to give a card or a box of cookies instead?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/holiday-tipping",
+          "published_at": "2026-11-26T16:55:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "Meet Kentucky's first middle-school mariachi band",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:56:49Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Meet Kentucky's first middle-school mariachi band",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/kentucky-mariachi-band",
+          "published_at": "2026-11-26T16:56:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "The controversial drug supersizing America's cattle",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:58:31Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "The controversial drug supersizing America's cattle",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/experior-cattle-drug",
+          "published_at": "2026-11-26T16:58:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "Will AI chatbots help more men seek mental healthcare?",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T16:59:41Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Will AI chatbots help more men seek mental healthcare?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/ai-chatbots-men-therapy",
+          "published_at": "2026-11-26T16:59:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "How wild turkeys almost went extinct",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T17:02:14Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "How wild turkeys almost went extinct",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/wild-turkeys",
+          "published_at": "2026-11-26T17:02:14Z"
+        }
+      ]
+    },
+    {
+      "headline": "Practicing gratitude can improve mental health and increase longevity, psychiatrists say",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T17:03:07Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Practicing gratitude can improve mental health and increase longevity, psychiatrists say",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/gratitude-health-longevity",
+          "published_at": "2026-11-26T17:03:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "Why pie was once America's most-hated dessert",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T17:04:23Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Why pie was once America's most-hated dessert",
+          "url": "https://www.wbur.org/hereandnow/2026/11/26/pie-history",
+          "published_at": "2026-11-26T17:04:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "When thinking \u2018inside the box\u2019 is better",
+      "score": 17,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-11-26T21:00:24Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "When thinking \u2018inside the box\u2019 is better",
+          "url": "https://www.wbur.org/onpoint/2026/11/26/thinking-inside-the-box-david-epstein-constraints",
+          "published_at": "2026-11-26T21:00:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Californians pay taxes for the rest of the country. You're welcome",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-26T11:00:00Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Californians pay taxes for the rest of the country. You're welcome",
+          "url": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
+          "published_at": "2026-11-26T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Walmart delivery drones are set to touch down in Los Angeles",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Los Angeles Times"
+      ],
+      "first_seen": "2026-11-26T11:00:00Z",
+      "reports": [
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Walmart delivery drones are set to touch down in Los Angeles",
+          "url": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
+          "published_at": "2026-11-26T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-26T11:00:04Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
+          "url": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
+          "published_at": "2026-11-26T11:00:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "The pros and cons of Medicare for All",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-26T12:00:05Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "The pros and cons of Medicare for All",
+          "url": "https://www.axios.com/2026/11/26/medicare-for-all-pros-and-cons",
+          "published_at": "2026-11-26T12:00:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump demands investigation into GDP data revisions",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios"
+      ],
+      "first_seen": "2026-11-26T16:29:25Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump demands investigation into GDP data revisions",
+          "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+          "published_at": "2026-11-26T16:29:25Z"
+        }
+      ]
+    },
+    {
+      "headline": "Cenk Uygur goes all in on Ro Khanna for 2028",
+      "score": 11,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Politico"
+      ],
+      "first_seen": "2026-11-27T00:00:00Z",
+      "reports": [
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "Cenk Uygur goes all in on Ro Khanna for 2028",
+          "url": "https://www.politico.com/news/2026/11/26/cenk-uygur-goes-all-in-on-ro-khanna-for-2028-01184321",
+          "published_at": "2026-11-27T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Alaskan flying team airdrops Thanksgiving turkeys to remote communities",
+      "score": 4,
+      "signals": {
+        "us_outlets": 0,
+        "intl_outlets": 1,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News"
+      ],
+      "first_seen": "2026-11-26T09:22:34Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaskan flying team airdrops Thanksgiving turkeys to remote communities",
+          "url": "https://www.bbc.co.uk/news/videos/cvze7yk7dy5lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-26T09:22:34Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "published_at": "2026-11-30T21:18:20.819022Z",
+  "status": "backfilled",
+  "prelaunch": false,
+  "title": "Two shares per child: Musk doubles his SpaceX pledge",
+  "caption": "Elon Musk pledged two SpaceX shares for every child in the US, one from the company and one from him, to be deposited in the children's new Trump Accounts. The gift, valued at about $18 billion, doubles the one-share pledge he made in October. About 70 million children are eligible, though parents must claim the accounts. Reported on Thanksgiving Day.",
+  "stories": [
+    {
+      "name": "Musk and SpaceX pledge two SpaceX shares for every US child's Trump Account",
+      "role": "focal",
+      "facts": [
+        "Elon Musk pledged two SpaceX shares for every child in America, one from the company and one from him personally, doubling the one-share pledge he made in October (Axios, CBS News).",
+        "SpaceX said the gift is two newly issued Class A shares per child, deposited into the children's Trump Accounts, the tax-advantaged investment accounts created by the Trump administration (CBS News).",
+        "The gift is valued at roughly $18 billion based on SpaceX's latest share price (Axios: '$18 billion-plus'; CBS News: about $18 billion).",
+        "About 70 million US children are eligible; children under 18 with a valid Social Security number are enrolled automatically, but parents or guardians must claim the account (CBS News).",
+        "Axios said Musk announced it in a post on X; CBS linked a SpaceX investor-relations statement. Both say it was announced Wednesday, Nov. 25, and it was reported on Thanksgiving Day, Nov. 26."
+      ],
+      "sources": [
+        {
+          "publisher": "Axios",
+          "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
+          "url": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
+          "published_at": "2026-11-26T15:54:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Elon Musk doubles SpaceX share pledge for U.S. children",
+          "url": "https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/",
+          "published_at": "2026-11-26T18:22:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-11-26.svg",
+    "format": "svg",
+    "alt": "Graphic poster illustration of a suburban street on Thanksgiving night. A white rocket, a symbol of SpaceX, climbs a violet starry sky; its exhaust plume loops across the sky and becomes a ribbon of blank mint-green share certificates that drift down in pairs. Smiling children and a parent on the front lawn reach up toward them, and two parents watch from a lit porch. It represents the reported pledge of two SpaceX shares for every US child's Trump Account.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": true,
+    "reason": "The scheduled job on the owner's Mac did not produce Nov. 26; made on Nov. 30 from the archived Nov. 26 feed snapshot and Nov. 26 reports."
+  }
+}
