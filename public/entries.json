@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "published_at": "2026-12-01T11:24:07.010704Z",
+      "status": "backfilled",
+      "prelaunch": false,
+      "title": "A pause, ordered: Fort Hood gunman's execution halted",
+      "caption": "On Monday a federal judge in Kansas halted the scheduled firing-squad execution of Nidal Hasan, who killed 13 people at Fort Hood in 2009. Hasan, in a wheelchair and guarded by military police, was given until June 2027 to file a habeas petition; the Justice Department has appealed. The execution, set for Thursday, would have been the first by the U.S. military since 1961.",
+      "stories": [
+        {
+          "name": "Federal judge halts firing-squad execution of Fort Hood gunman Nidal Hasan",
+          "role": "focal",
+          "facts": [
+            "On Monday, Nov. 30, U.S. District Judge Anthony Mattivi granted Nidal Hasan's request to pause his execution after a hearing in federal court in Kansas (CBS; Reuters says the hearing was in Kansas City).",
+            "The execution by military firing squad at Fort Hood, approved by President Trump, had been set for Thursday; it would have been the first U.S. military execution since 1961 (CBS, Reuters).",
+            "The judge gave Hasan until June 1, 2027, to file a habeas corpus petition; Attorney General Todd Blanche said the Justice Department had already appealed (CBS).",
+            "Hasan, a former Army psychiatrist who killed 13 people at Fort Hood in 2009, is held at the military prison at Fort Leavenworth, Kansas, and is paralyzed from the chest down (CBS, Reuters).",
+            "He was wheeled into court in a wheelchair, wearing a gray knit cap, fingerless gloves and a protective vest, seated with ACLU attorneys, while about 10 military police stood guard around the courtroom (CBS).",
+            "The government opposed the stay, arguing the filing came too late and would harm victims' families (CBS, Reuters)."
+          ],
+          "sources": [
+            {
+              "publisher": "CBS News",
+              "title": "Judge temporarily halts Fort Hood gunman's firing squad execution",
+              "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+              "published_at": "2026-12-01T00:23:39Z"
+            },
+            {
+              "publisher": "CNBC",
+              "title": "U.S. judge delays execution of Fort Hood shooter Nidal Hasan",
+              "url": "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+              "published_at": "2026-11-30T22:30:31Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-11-30.svg",
+        "format": "svg",
+        "alt": "Editorial illustration of a cold teal federal courtroom seen from low behind the rail. A robed judge at a towering wooden bench, beneath a huge wall clock, holds up a single glowing sheet of paper. At the defense table, attorneys sit beside a small figure in a wheelchair wearing a gray cap and dark vest; a government lawyer stands at another table, and about ten military police stand guard. Represents a judge pausing Nidal Hasan's execution.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r4"
+      },
+      "backfill": {
+        "is_backfill": true,
+        "reason": "Created after its news date"
+      }
+    },
+    {
       "date": "2026-11-29",
       "published_at": "2026-11-30T11:25:30.990089Z",
       "status": "backfilled",

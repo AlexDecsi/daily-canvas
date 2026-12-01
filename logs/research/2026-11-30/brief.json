@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "mode": "live (scheduled backup run, ~6:20 a.m. Boston time on Dec. 1; the 9:07 p.m. and 11:07 p.m. runs did not produce the entry)",
+  "prepared_at": "2026-12-01T11:20:00Z",
+  "candidates_considered": 25,
+  "rationale": "The top-ranked cluster (score 77; CBS, CNBC/Reuters, NBC, NYT, Boston Globe, Guardian; 3 front pages) was a federal judge halting the scheduled firing-squad execution of Fort Hood gunman Nidal Hasan, which would have been the first U.S. military execution since 1961. It is a confirmed court ruling with a clear people-centred scene (a hearing in a guarded federal courtroom). Set aside: the death of Ravens great Haloti Ngata (score 72, but first reported after 9:40 p.m. and no cause given; a tribute ran yesterday for Mike Love), RFK Jr. naming an acting FDA head (a personnel move, weaker image), Spain's election aftermath (international), and the Supreme Court assault-weapons review (only three outlets, partly previews). Facts come from CBS News's own reporting and Reuters (via CNBC), two independent newsrooms. The execution is drawn nowhere; only the hearing.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Federal judge halts firing-squad execution of Fort Hood gunman Nidal Hasan",
+      "facts": [
+        "On Monday, Nov. 30, U.S. District Judge Anthony Mattivi granted Nidal Hasan's request to pause his execution after a hearing in federal court in Kansas (CBS; Reuters says the hearing was in Kansas City).",
+        "The execution by military firing squad at Fort Hood, approved by President Trump, had been set for Thursday; it would have been the first U.S. military execution since 1961 (CBS, Reuters).",
+        "The judge gave Hasan until June 1, 2027, to file a habeas corpus petition; Attorney General Todd Blanche said the Justice Department had already appealed (CBS).",
+        "Hasan, a former Army psychiatrist who killed 13 people at Fort Hood in 2009, is held at the military prison at Fort Leavenworth, Kansas, and is paralyzed from the chest down (CBS, Reuters).",
+        "He was wheeled into court in a wheelchair, wearing a gray knit cap, fingerless gloves and a protective vest, seated with ACLU attorneys, while about 10 military police stood guard around the courtroom (CBS).",
+        "The government opposed the stay, arguing the filing came too late and would harm victims' families (CBS, Reuters)."
+      ],
+      "people": [
+        {
+          "name": "Nidal Hasan",
+          "public_figure": true,
+          "verified_action": "Seated in a wheelchair at the defense table with his ACLU attorneys during the Nov. 30 hearing, wearing a gray knit cap and a protective vest (CBS). Drawn small, in profile, faceless; no likeness."
+        },
+        {
+          "name": "Anthony Mattivi",
+          "public_figure": true,
+          "verified_action": "Presiding at the bench and granting the stay of execution at the hearing (CBS, Reuters). Drawn as a generic, faceless robed judge holding a sheet of paper (the order); no likeness, no text on the paper."
+        }
+      ],
+      "visual_notes": "A generic federal courtroom (the actual room's architecture is not verified): high bench, wood panelling, tall windows, a large wall clock as an illustrative 'paused time' motif. About 10 military police standing guard along the walls, generic and faceless. Attorneys at the two tables generic and faceless. No firing squad, no weapons, no victims, no text, no flags or seals.",
+      "confidence": "high: ruling, date, judge, scheduled method and timing, and courtroom details reported by CBS's own reporters; core ruling and context independently reported by Reuters (via CNBC).",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "title": "Judge temporarily halts Fort Hood gunman's firing squad execution",
+          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+          "published_at": "2026-12-01T00:23:39Z",
+          "checked_at": "2026-12-01T11:12:00Z",
+          "checked": "full article (CBS News); page datePublished 2026-11-30T17:29:00-05:00, feed timestamp used"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "wire": "Reuters",
+          "title": "U.S. judge delays execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+          "published_at": "2026-11-30T22:30:31Z",
+          "checked_at": "2026-12-01T11:10:00Z",
+          "checked": "full article (Reuters via CNBC)"
+        }
+      ]
+    }
+  ]
+}

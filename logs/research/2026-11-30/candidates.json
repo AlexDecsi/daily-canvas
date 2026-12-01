@@ -1,0 +1,1302 @@
+{
+  "date": "2026-11-30",
+  "fetched_at": "2026-12-01T11:19:57.380911Z",
+  "items_considered": 377,
+  "candidates": [
+    {
+      "headline": "U.S. judge delays execution of Fort Hood shooter Nidal Hasan",
+      "score": 77,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-30T22:30:31Z",
+      "reports": [
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. judge delays execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+          "published_at": "2026-11-30T22:30:31Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge pauses Nidal Hasan\u2019s execution this week for killing 13 at Fort Hood in Texas in 2009",
+          "url": "https://www.bostonglobe.com/2026/11/30/nation/fort-hood-gunman-execution-court/",
+          "published_at": "2026-11-30T22:37:32Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+          "published_at": "2026-11-30T23:34:17Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge temporarily halts Fort Hood gunman's firing squad execution",
+          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+          "published_at": "2026-12-01T00:23:39Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge halts execution of Fort Hood shooter days before firing squad",
+          "url": "https://www.nbcnews.com/nightly-news/video/judge-halts-execution-of-fort-hood-shooter-days-before-firing-squad-274392133996",
+          "published_at": "2026-12-01T00:31:06Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge Delays Execution of Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+          "published_at": "2026-12-01T01:41:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
+      "score": 72,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "MassLive",
+        "The Guardian",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T02:43:50Z",
+      "reports": [
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
+          "url": "https://www.foxnews.com/outkick-sports/haloti-ngata-nfl-legend-baltimore-ravens-super-bowl-xlvii-champion-dead-age-42",
+          "published_at": "2026-12-01T02:43:50Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Haloti Ngata: Super Bowl champion and \u2018gentle\u2019 Ravens legend dies at age of 42",
+          "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
+          "published_at": "2026-12-01T02:50:49Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Ravens legend, Super Bowl champion dies at 42",
+          "url": "https://www.masslive.com/sports/2026/12/ravens-legend-super-bowl-champion-dies-at-42.html",
+          "published_at": "2026-12-01T03:04:25Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Baltimore Ravens legend Haloti Ngata dies at 42",
+          "url": "https://www.wcvb.com/article/haloti-ngata-ravens-super-bowl-champion-dies/74571026",
+          "published_at": "2026-12-01T03:20:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Baltimore Ravens legend Haloti Ngata dies at 42",
+          "url": "https://www.cbsnews.com/news/former-baltimore-ravens-defensive-lineman-haloti-ngata-dies-at-42/",
+          "published_at": "2026-12-01T04:20:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+      "score": 66,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-01T00:31:49Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+          "url": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda",
+          "published_at": "2026-12-01T00:31:49Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "RFK Jr names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda",
+          "url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda",
+          "published_at": "2026-12-01T01:41:25Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration names an RFK Jr. ally as temporary FDA head",
+          "url": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
+          "published_at": "2026-12-01T02:01:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration names self-described \u2018MAHA Mom\u2019 as acting FDA chief",
+          "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
+          "published_at": "2026-12-01T02:26:53Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+          "published_at": "2026-12-01T02:39:19Z"
+        }
+      ]
+    },
+    {
+      "headline": "Spain's far right eyeing role in power for first time in 51 years",
+      "score": 61,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-30T06:03:19Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain's far right eyeing role in power for first time in 51 years",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T06:03:19Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain\u2019s Far Right Makes an Electoral Breakthrough: What to Know",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "published_at": "2026-11-30T09:16:14Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Far-right Vox vows to be \u2018decisive force\u2019 in Spain\u2019s future as S\u00e1nchez stands down",
+          "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+          "published_at": "2026-11-30T17:28:42Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Far-right leaders across Europe cheer results of Spain's election and look ahead to 2027 elections",
+          "url": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections",
+          "published_at": "2026-11-30T21:24:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain's election results reflect Europe's growing shift to the right",
+          "url": "https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right",
+          "published_at": "2026-11-30T23:55:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Breaking down the far-right wins in Spain's elections",
+          "url": "https://www.cbsnews.com/video/breaking-down-the-far-right-wins-in-spains-elections/",
+          "published_at": "2026-12-01T01:43:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain\u2019s Far Right Weighs Joining Coalition, and S\u00e1nchez Quits as Socialist Chief",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+          "published_at": "2026-12-01T02:55:10Z"
+        }
+      ]
+    },
+    {
+      "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "connecticut",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "Axios",
+        "CBS News",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-30T12:05:46Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+          "url": "https://www.wbur.org/news/2026/11/30/scotus-assault-weapons-ban-hearing-second-amendment-connecticut-massachusetts",
+          "published_at": "2026-11-30T12:05:46Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+          "published_at": "2026-11-30T21:28:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to consider whether some immigrants remain eligible for green cards",
+          "url": "https://www.cbsnews.com/video/supreme-court-consider-some-immigrants-eligible-green-cards/",
+          "published_at": "2026-12-01T02:03:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+      "score": 57,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "Los Angeles Times",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-30T10:15:04Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+          "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+          "published_at": "2026-11-30T10:15:04Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What a top congressional Democrat wants to hear from Nvidia CEO Jensen Huang",
+          "url": "https://www.wbur.org/hereandnow/2026/11/30/jensen-huang-congress-interview",
+          "published_at": "2026-11-30T17:00:50Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+          "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+          "published_at": "2026-11-30T18:55:21Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns",
+          "url": "https://abcnews.com/video/138542894/",
+          "published_at": "2026-11-30T21:02:09Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang heads to Capitol Hill with Trump in his corner amid scandal",
+          "url": "https://www.latimes.com/politics/story/2026-11-30/huang-heads-to-capitol-hill-with-trump-in-his-corner-amid-scandal",
+          "published_at": "2026-11-30T21:08:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "score": 53,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "NPR",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-30T09:12:54Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T09:12:54Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+          "published_at": "2026-11-30T15:10:33Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "North Korean Leader Kim Jong Un to Visit China",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+          "published_at": "2026-11-30T22:42:27Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "China\u2019s Xi Welcomes North Korea\u2019s Kim Jong Un on State Visit",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
+          "published_at": "2026-11-30T22:55:34Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "published_at": "2026-12-01T01:47:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Alleging \u2018anticompetitive schemes,\u2019 Boston sues fire truck manufacturers",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "michelle wu"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-30T19:49:04Z",
+      "reports": [
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Alleging \u2018anticompetitive schemes,\u2019 Boston sues fire truck manufacturers",
+          "url": "https://www.boston.com/news/local-news/2026/11/30/alleging-anticompetitive-schemes-boston-sues-fire-truck-manufacturers/",
+          "published_at": "2026-11-30T19:49:04Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston sues private equity firm over \u2018skyrocketing\u2019 fire truck costs",
+          "url": "https://www.wbur.org/news/2026/11/30/boston-fire-truck-cost-lawsuit",
+          "published_at": "2026-11-30T20:50:49Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fire trucks have skyrocketed in price, and Boston has filed a lawsuit",
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/boston-antitrust-lawsuit-fire-truck-manufacturers/",
+          "published_at": "2026-11-30T21:44:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Suspect arrested after rocket explosion triggers shelter-in-place at Mass. high school",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T23:34:23Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspect arrested after rocket explosion triggers shelter-in-place at Mass. high school",
+          "url": "https://www.masslive.com/news/2026/11/suspect-arrested-after-rocket-explosion-triggers-shelter-in-place-at-marblehead-high-school.html",
+          "published_at": "2026-11-30T23:34:23Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Person arrested after projectile explodes on fields outside Marblehead High School",
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/person-arrested-after-projectile-explodes-near-marblehead-high/",
+          "published_at": "2026-12-01T01:49:40Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Person arrested after explosion at Marblehead school field",
+          "url": "https://www.boston.com/news/local-news/2026/11/30/person-arrested-after-explosion-at-marblehead-school-field/",
+          "published_at": "2026-12-01T02:50:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots QB Tommy DeVito burnishes his credentials as a super sub with win over Chargers",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-30T11:12:33Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots QB Tommy DeVito burnishes his credentials as a super sub with win over Chargers",
+          "url": "https://www.wbur.org/news/2026/11/30/patriots-chargers-tommy-devito-backup",
+          "published_at": "2026-11-30T11:12:33Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Four things to know about Patriots quarterback Tommy DeVito",
+          "url": "https://www.bostonglobe.com/2026/11/30/sports/tommy-devito-things-to-know/",
+          "published_at": "2026-11-30T22:52:33Z"
+        }
+      ]
+    },
+    {
+      "headline": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NPR",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-30T12:20:11Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+          "published_at": "2026-11-30T12:20:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress returns with short timeline to avoid government shutdown",
+          "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/",
+          "published_at": "2026-11-30T14:33:18Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What's next for Spain after conservatives sweep parliamentary elections?",
+          "url": "https://www.wbur.org/hereandnow/2026/11/30/spain-elections-conservative",
+          "published_at": "2026-11-30T17:03:50Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What Spain's election means for Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T19:23:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "NBC News",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-11-30T19:00:01Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
+          "published_at": "2026-11-30T19:00:01Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "EPA says no detectable lead found in air samples after Iowa detonation",
+          "url": "https://www.nbcnews.com/news/us-news/epa-no-lead-air-samples-iowa-detonation-rcna611957",
+          "published_at": "2026-11-30T19:03:05Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears",
+          "url": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
+          "published_at": "2026-12-01T01:47:12Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "First EPA soil update after Iowa Army detonation shows no elevated lead levels",
+          "url": "https://thehill.com/policy/energy-environment/6250136-first-epa-soil-update-after-iowa-army-detonation-shows-no-elevated-lead-levels/",
+          "published_at": "2026-12-01T03:30:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump administration issues new warning to U.S. companies about risks in China",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-11-30T21:07:46Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration issues new warning to U.S. companies about risks in China",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+          "published_at": "2026-11-30T21:07:46Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+          "published_at": "2026-11-30T21:23:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration issues new warning to US companies about risks in China",
+          "url": "https://www.bostonglobe.com/2026/11/30/business/trump-warning-us-companies-risks-china/",
+          "published_at": "2026-11-30T23:12:43Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration warns of new 'significant' risks to US businesses in China",
+          "url": "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/",
+          "published_at": "2026-11-30T23:56:10Z"
+        }
+      ]
+    },
+    {
+      "headline": "Road rage crash in N.H. leads to discovery of skeletal remains, authorities say",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "NBC News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T21:20:15Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Road rage crash in N.H. leads to discovery of skeletal remains, authorities say",
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/lebanon-nh-human-remains-crash/",
+          "published_at": "2026-11-30T21:20:15Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "After New Hampshire road rage crash, officials find skeletal remains in vehicle",
+          "url": "https://www.nbcnews.com/news/us-news/new-hampshire-road-rage-crash-officials-find-skeletal-remains-vehicle-rcna612110",
+          "published_at": "2026-12-01T02:07:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Massachusetts is rolling out a redesigned driver\u2019s license this week. Here\u2019s a peek",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "healey",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-11-30T21:30:53Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Massachusetts is rolling out a redesigned driver\u2019s license this week. Here\u2019s a peek",
+          "url": "https://www.wbur.org/news/2026/11/30/massachusetts-new-drivers-license",
+          "published_at": "2026-11-30T21:30:53Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Massachusetts is giving driver\u2019s licenses and state IDs a new look. Here\u2019s what it will look like.",
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
+          "published_at": "2026-12-01T00:48:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Thomas Noguchi, Hollywood\u2019s \u2018Coroner to the Stars,\u2019 Dies at 99",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-30T21:24:27Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Noguchi, Hollywood\u2019s \u2018Coroner to the Stars,\u2019 Dies at 99",
+          "url": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
+          "published_at": "2026-11-30T21:24:27Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99",
+          "url": "https://www.pbs.org/newshour/nation/thomas-noguchi-coroner-who-probed-deaths-of-marilyn-monroe-rfk-and-other-stars-dies-at-99",
+          "published_at": "2026-11-30T21:33:24Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Noguchi, Hollywood\u2019s \u2018coroner to the stars,\u2019 dies at 99",
+          "url": "https://www.bostonglobe.com/2026/11/30/nation/thomas-noguchi-hollywoods-coroner-stars-dies-99/",
+          "published_at": "2026-11-30T22:48:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Rodrigo Duterte trial begins at ICC over killings during Philippine \u2018war on drugs\u2019",
+      "score": 42,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-30T12:03:53Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine \u2018war on drugs\u2019",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+          "published_at": "2026-11-30T12:03:53Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+          "published_at": "2026-11-30T17:42:57Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+          "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T20:30:14Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Philippines president Duterte pleads not guilty to crimes against humanity at ICC",
+          "url": "https://www.bostonglobe.com/2026/11/30/world/former-philippines-president-duterte-pleads-not-guilty-crimes-against-humanity-icc/",
+          "published_at": "2026-11-30T20:52:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Live updates: 319+ best Cyber Monday deals from Walmart, Apple, Amazon and more",
+      "score": 40,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC News"
+      ],
+      "first_seen": "2026-11-30T08:06:53Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: 319+ best Cyber Monday deals from Walmart, Apple, Amazon and more",
+          "url": "https://www.nbcnews.com/select/shopping/best-cyber-monday-deals-11-30-2026-rcna611892",
+          "published_at": "2026-11-30T08:06:53Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Cyber Monday Apple deals: Save on AirPods, iPads, smartwatches and more",
+          "url": "https://www.nbcnews.com/select/shopping/apple-cyber-monday-deals-2026-rcna611900",
+          "published_at": "2026-11-30T08:15:13Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "I\u2019m tracking the best Amazon Cyber Monday deals actually worth buying",
+          "url": "https://www.nbcnews.com/select/shopping/amazon-cyber-monday-deals-2026-rcna611856",
+          "published_at": "2026-11-30T08:29:25Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Get all the best deals from Walmart\u2019s Cyber Monday sale before it ends",
+          "url": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
+          "published_at": "2026-11-30T08:37:06Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "64+ Cyber Monday Target deals to shop: bedding, kitchen, decor and more",
+          "url": "https://www.nbcnews.com/select/shopping/target-cyber-monday-deals-2026-rcna611940",
+          "published_at": "2026-11-30T12:45:10Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Owala water bottles are 20% off during Cyber Monday \u2014 but the sale ends tonight",
+          "url": "https://www.masslive.com/shopping-deals/2026/11/owala-water-bottles-are-20-off-during-cyber-monday-but-the-sale-ends-tonight.html",
+          "published_at": "2026-11-30T23:52:57Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "SlumberPod blackout tent drops from $200 to $130 with this can\u2019t-miss Cyber Monday deal at Amazon",
+          "url": "https://www.masslive.com/shopping-deals/2026/12/slumberpod-blackout-tent-drops-from-200-to-130-with-this-cant-miss-cyber-monday-deal-at-amazon.html",
+          "published_at": "2026-12-01T00:05:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Fenty Beauty is practically giving away its best products for Cyber Monday \u2014 up to 60% off",
+          "url": "https://www.masslive.com/shopping-deals/2026/12/fenty-beauty-is-practically-giving-away-its-best-products-for-cyber-monday-up-to-60-off.html",
+          "published_at": "2026-12-01T01:21:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NPR",
+        "The New York Times"
+      ],
+      "first_seen": "2026-11-30T19:37:09Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T19:37:09Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+          "published_at": "2026-11-30T20:46:16Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+          "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+          "published_at": "2026-11-30T21:00:58Z"
+        }
+      ]
+    },
+    {
+      "headline": "WATCH: Cyber Monday expected to be biggest online shopping day of the year",
+      "score": 35,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Boston.com",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T14:19:55Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Cyber Monday expected to be biggest online shopping day of the year",
+          "url": "https://abcnews.com/video/138529150/",
+          "published_at": "2026-11-30T14:19:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
+          "url": "https://www.bostonglobe.com/2026/11/30/business/cyber-monday/",
+          "published_at": "2026-11-30T20:49:26Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
+          "url": "https://www.boston.com/news/business/2026/11/30/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
+          "published_at": "2026-11-30T21:15:57Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nonprofit that runs the SAT says some of its student accounts were hacked",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T17:19:16Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nonprofit that runs the SAT says some of its student accounts were hacked",
+          "url": "https://www.bostonglobe.com/2026/11/30/business/college-board-student-accounts-hacked/",
+          "published_at": "2026-11-30T17:19:16Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nonprofit that runs SAT says some student accounts were hacked",
+          "url": "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked",
+          "published_at": "2026-11-30T19:50:57Z"
+        }
+      ]
+    },
+    {
+      "headline": "RFK Jr. raised vaccine concerns in Samoa, but that wasn't why he visited, former leader says",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T20:58:45Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "RFK Jr. raised vaccine concerns in Samoa, but that wasn't why he visited, former leader says",
+          "url": "https://www.pbs.org/newshour/politics/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasnt-why-he-visited-former-leader-says",
+          "published_at": "2026-11-30T20:58:45Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "RFK Jr. raised vaccine concerns in Samoa, but that wasn\u2019t why he visited, former leader says",
+          "url": "https://www.bostonglobe.com/2026/11/30/nation/rfk-jr-samoa-measles-vaccine/",
+          "published_at": "2026-11-30T21:04:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "Bruins\u2019 top center Elias Lindholm out \u2018long term\u2019 as he and David Pastrnak head to IR",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "bruins"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-11-30T20:11:46Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Bruins\u2019 top center Elias Lindholm out \u2018long term\u2019 as he and David Pastrnak head to IR",
+          "url": "https://www.bostonglobe.com/2026/11/30/sports/elias-lindholm-bruins-injured-hand/",
+          "published_at": "2026-11-30T20:11:46Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
+          "url": "https://www.boston.com/sports/boston-bruins/2026/11/30/boston-bruins-injury-update-nhl-hockey-james-hagens-pastrnak-david-elias-lindholm/",
+          "published_at": "2026-11-30T21:03:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "Kalshi renews $55 MNF promo code \u201cMASSLIVE1\u201d for Panthers-Buccaneers and Celtics-Mavericks on Cyber Monday",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive"
+      ],
+      "first_seen": "2026-12-01T00:45:00Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi renews $55 MNF promo code \u201cMASSLIVE1\u201d for Panthers-Buccaneers and Celtics-Mavericks on Cyber Monday",
+          "url": "https://www.masslive.com/betting/2026/12/kalshi-renews-55-mnf-promo-code-masslive1-for-panthers-buccaneers-and-celtics-mavericks-on-cyber-monday.html",
+          "published_at": "2026-12-01T00:45:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Polymarket renews $25 promo code \u201cMASS\u201d for Cyber Monday MNF and Celtics-Mavericks",
+          "url": "https://www.masslive.com/betting/2026/12/polymarket-renews-25-promo-code-mass-for-cyber-monday-mnf-and-celtics-mavericks.html",
+          "published_at": "2026-12-01T00:45:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "The Baylor Scheierman show carries Celtics to win over Mavericks (What we learned)",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive"
+      ],
+      "first_seen": "2026-12-01T04:33:52Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "The Baylor Scheierman show carries Celtics to win over Mavericks (What we learned)",
+          "url": "https://www.masslive.com/celtics/2026/12/the-baylor-scheierman-show-carries-celtics-to-win-over-mavericks-what-we-learned.html",
+          "published_at": "2026-12-01T04:33:52Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Baylor Scheierman is Celtics \u2018Name to Know\u2019 Player of the Game in win over Mavericks",
+          "url": "https://www.masslive.com/celtics/2026/12/baylor-scheierman-is-celtics-name-to-know-player-of-the-game-in-win-over-mavericks.html",
+          "published_at": "2026-12-01T04:48:26Z"
+        }
+      ]
+    }
+  ]
+}

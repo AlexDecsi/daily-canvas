@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-30",
+  "runs": [
+    {
+      "started_at": "2026-12-01T11:19:51.927700Z",
+      "outcome": "backfilled",
+      "steps": [
+        {
+          "at": "2026-12-01T11:19:51.927703Z",
+          "step": "prepare: lock acquired (backfill)"
+        },
+        {
+          "at": "2026-12-01T11:19:57.402023Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-01T11:19:57.489295Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-01T11:19:57.765295Z",
+          "step": "prepare: ran src/news/wiki_events.py"
+        },
+        {
+          "at": "2026-12-01T11:24:07.346003Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "backfill",
+      "prelaunch": false,
+      "finished_at": "2026-12-01T11:24:07.345877Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Federal judge halts firing-squad execution of Fort Hood gunman Nidal Hasan"
+      ],
+      "usage": {
+        "article_reads": 4,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 25
+      }
+    }
+  ]
+}
