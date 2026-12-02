@@ -20,6 +20,10 @@
         {
           "at": "2026-12-02T02:41:53.008831Z",
           "step": "finalize: published to local site"
+        },
+        {
+          "at": "2026-12-02T02:50:00Z",
+          "step": "publish: Pages deploy failed once ('No artifacts named github-pages', GitHub-side); re-ran the workflow; succeeded; live entries.json shows 39 entries incl. 2026-12-01 (verified)"
         }
       ],
       "_new_run": true,
