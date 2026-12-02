@@ -1,0 +1,2248 @@
+{
+  "date": "2026-12-01",
+  "fetched_at": "2026-12-02T02:36:16.535020Z",
+  "items_considered": 588,
+  "candidates": [
+    {
+      "headline": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+      "score": 212,
+      "signals": {
+        "us_outlets": 13,
+        "intl_outlets": 1,
+        "front_pages": 9,
+        "boston_local": [
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "Boston.com",
+        "CBS News",
+        "CNBC",
+        "Los Angeles Times",
+        "MassLive",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T23:05:09Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+          "published_at": "2026-12-01T23:05:09Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+          "url": "https://www.pbs.org/newshour/show/warren-buffett-legendary-investor-and-philanthropist-dies-at-96",
+          "published_at": "2026-12-01T23:15:16Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett dies at 96",
+          "url": "https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/",
+          "published_at": "2026-12-01T23:17:26Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Legendary investor Warren Buffett dies",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+          "published_at": "2026-12-01T23:20:45Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Billionaire philanthropist Warren Buffett has died",
+          "url": "https://www.masslive.com/news/2026/12/billionaire-philanthropist-warren-buffett-has-died.html",
+          "published_at": "2026-12-01T23:21:47Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, founder of Berkshire Hathaway, dies at 96",
+          "url": "https://www.nbcnews.com/video/warren-buffett-founder-of-berkshire-hathaway-dies-at-96-274458181806",
+          "published_at": "2026-12-01T23:22:03Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, stock market genius and one of the world's richest men, dies at 96",
+          "url": "https://www.latimes.com/business/story/2026-12-01/la-me-warren-buffett",
+          "published_at": "2026-12-01T23:23:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+          "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96",
+          "published_at": "2026-12-01T23:24:44Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, Berkshire Hathaway\u2019s \u2018Oracle of Omaha\u2019 and billionaire philanthropist, dies at 96",
+          "url": "https://www.boston.com/news/business/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
+          "published_at": "2026-12-01T23:35:23Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+          "published_at": "2026-12-02T00:06:02Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett dies at 96",
+          "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+          "published_at": "2026-12-02T00:06:03Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Who are the richest people in the world? See how Warren Buffett\u2019s net worth ranked",
+          "url": "https://www.masslive.com/news/2026/12/who-are-the-richest-people-in-the-world-see-how-warren-buffetts-net-worth-ranked.html",
+          "published_at": "2026-12-02T00:07:06Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, billionaire investor and philanthropist behind Berkshire Hathaway, has died",
+          "url": "https://www.bostonglobe.com/2026/12/01/business/warren-buffett-obit/",
+          "published_at": "2026-12-02T00:08:36Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett Wanted Most People Investing in Index Funds",
+          "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
+          "published_at": "2026-12-02T00:31:48Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, businessman and billionaire philanthropist known as the 'Oracle of Omaha,' has died",
+          "url": "https://www.wcvb.com/article/warren-buffett-bi-dies-at-96/74581698",
+          "published_at": "2026-12-02T00:56:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+          "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+          "published_at": "2026-12-02T01:03:43Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+          "published_at": "2026-12-02T01:04:04Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html",
+          "published_at": "2026-12-02T01:08:02Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "published_at": "2026-12-02T01:10:27Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett\u2019s death draws reactions from business and philanthropy worlds",
+          "url": "https://www.bostonglobe.com/2026/12/01/business/warren-buffett-death-reactions/",
+          "published_at": "2026-12-02T01:18:39Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Business titans, billionaires pay tribute to Warren Buffett\u2019s \u2018kindness and integrity\u2019",
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272",
+          "published_at": "2026-12-02T01:25:26Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett Remembered as Folksy \u2018Oracle\u2019 and Investing Trailblazer",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+          "published_at": "2026-12-02T01:29:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "From the archives: Warren Buffett",
+          "url": "https://www.cbsnews.com/video/from-the-archives-warren-buffett/",
+          "published_at": "2026-12-02T01:53:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Billionaire investor Warren Buffett dies at 96",
+          "url": "https://www.cbsnews.com/video/billionaire-investor-warren-buffett-dies-96/",
+          "published_at": "2026-12-02T01:53:28Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "From modest Omaha office, Warren Buffett built Berkshire Hathaway into a $22 trillion empire",
+          "url": "https://www.wcvb.com/article/warren-buffett-net-worth-money/74582481",
+          "published_at": "2026-12-02T02:18:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
+          "published_at": "2026-12-02T02:22:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Senate Dems' chaos caucus tests Schumer",
+      "score": 161,
+      "signals": {
+        "us_outlets": 10,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "Los Angeles Times",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T10:10:05Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Dems' chaos caucus tests Schumer",
+          "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen",
+          "published_at": "2026-12-01T10:10:05Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Democrats stick with Schumer, who vows to tackle 'cost, chaos and corruption'",
+          "url": "https://www.latimes.com/politics/story/2026-12-01/californias-senators-stay-strategically-silent-as-democrats-vote-on-senate-leadership",
+          "published_at": "2026-12-01T11:00:00Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer reelected as Senate Dem leader",
+          "url": "https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen",
+          "published_at": "2026-12-01T16:02:26Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer urges Democrats to \u2018unify\u2019 after defeating challenge from Van Hollen for Senate leader",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/chuck-schumer-chris-van-hollen-senate-democratic-leader/",
+          "published_at": "2026-12-01T17:09:51Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats select Chuck Schumer as US Senate majority leader",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T17:29:24Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer elected Senate majority leader",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
+          "published_at": "2026-12-01T18:10:07Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer wins Senate leadership vote \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
+          "published_at": "2026-12-01T19:09:06Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+          "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+          "published_at": "2026-12-01T19:28:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "How Ed Markey and Elizabeth Warren voted on the Van Hollen vs. Schumer Senate leadership race",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/",
+          "published_at": "2026-12-01T19:55:20Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Playing the Inside Game, Schumer Returns as Majority Leader",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html",
+          "published_at": "2026-12-01T20:21:16Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+          "published_at": "2026-12-01T20:55:23Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Democrats go with Schumer over Van Hollen for majority leader",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
+          "published_at": "2026-12-01T21:41:11Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+          "published_at": "2026-12-01T21:44:38Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer elected majority leader, defeating challenge from the left",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/schumer-elected-majority-leader-defeating-challenge-left/",
+          "published_at": "2026-12-01T22:54:18Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren keeps her vote on Schumer vs. Van Hollen secret",
+          "url": "https://thehill.com/homenews/senate/6252570-warren-schumer-van-hollen-vote/",
+          "published_at": "2026-12-01T23:16:55Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer elected Senate majority leader, staving off challenge from Van Hollen",
+          "url": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604",
+          "published_at": "2026-12-01T23:38:55Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
+          "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+          "published_at": "2026-12-01T23:51:08Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Young people furious after Democrats pick Schumer as majority leader: \u2018A vote for the status quo\u2019",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
+          "published_at": "2026-12-01T23:51:15Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+          "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+          "published_at": "2026-12-01T23:51:35Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+          "published_at": "2026-12-01T23:52:49Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes sweeping bill to speed up energy and infrastructure projects",
+          "url": "https://www.wcvb.com/article/house-bill-energy-infrastructure-permitting/74581669",
+          "published_at": "2026-12-01T23:56:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer elected Senate majority leader, beating Van Hollen",
+          "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+          "published_at": "2026-12-02T00:10:23Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "House sends BAAJA to Trump's desk",
+          "url": "https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk/",
+          "published_at": "2026-12-02T00:14:03Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US House votes to pass sweeping reforms of federal permitting rules",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+          "published_at": "2026-12-02T00:27:09Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A thoroughly impermissible federal permitting bill passes",
+          "url": "https://www.bostonglobe.com/2026/12/02/opinion/letters-federal-permitting-bill-decried/",
+          "published_at": "2026-12-02T00:43:30Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law \u2013 live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+          "published_at": "2026-12-02T02:07:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "India\u2019s lower house passes divisive bill to increase number of MPs and redraw political map",
+      "score": 139,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 1,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T13:26:17Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "India\u2019s lower house passes divisive bill to increase number of MPs and redraw political map",
+          "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+          "published_at": "2026-12-01T13:26:17Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes Landmark Permitting Bill, Sending It to Trump",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/house-passes-landmark-permitting-overhaul-sending-bill-to-trump",
+          "published_at": "2026-12-01T22:55:21Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+          "published_at": "2026-12-01T22:56:25Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes new bill to release Epstein files",
+          "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+          "published_at": "2026-12-01T23:02:22Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "New Epstein Disclosure Bill Passes House in Rebuke to DOJ",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/new-epstein-disclosure-bill-passes-house-in-rebuke-to-trump-doj",
+          "published_at": "2026-12-01T23:03:42Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes second Epstein files transparency bill",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
+          "published_at": "2026-12-01T23:04:05Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+          "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+          "published_at": "2026-12-01T23:04:20Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+          "published_at": "2026-12-01T23:06:41Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House votes to compel DOJ to release more Epstein files",
+          "url": "https://www.cbsnews.com/news/epstein-files-thomas-massie-house-vote-justice-department/",
+          "published_at": "2026-12-01T23:07:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes bill to compel release of more Epstein records from government",
+          "url": "https://www.wcvb.com/article/house-new-bill-release-more-epstein-files/74581639",
+          "published_at": "2026-12-01T23:07:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+          "published_at": "2026-12-01T23:14:12Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: House passes sweeping energy and permitting reform bill",
+          "url": "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects",
+          "published_at": "2026-12-01T23:15:42Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes permitting reform bill that divided Democrats",
+          "url": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
+          "published_at": "2026-12-01T23:23:29Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House overwhelmingly passes bill to compel the release of more Epstein records",
+          "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records",
+          "published_at": "2026-12-01T23:23:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes bill to compel the release of more Epstein records",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/house-voting-bill-release-epstein-records/",
+          "published_at": "2026-12-01T23:33:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "This is probably the last day of MLB labor peace. A lockout Tuesday night is all but inevitable.",
+      "score": 129,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 1,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ESPN",
+        "Fox News",
+        "MassLive",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T13:24:08Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "This is probably the last day of MLB labor peace. A lockout Tuesday night is all but inevitable.",
+          "url": "https://www.bostonglobe.com/2026/11/30/sports/mlb-labor-owners-lockout-players/",
+          "published_at": "2026-12-01T13:24:08Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB announces player lockout to begin at midnight after months of labor talks fail to produce a new deal",
+          "url": "https://www.foxnews.com/outkick-sports/mlb-announces-player-lockout-begin-midnight-after-months-labor-talks-fail-produce-new-deal",
+          "published_at": "2026-12-02T00:22:35Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB says it is locking out players, advancing labor fight that could risk 2027 season",
+          "url": "https://www.pbs.org/newshour/nation/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-could-risk-2027-season",
+          "published_at": "2026-12-02T00:22:42Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB owners to lock out players in move that could threaten 2027 season",
+          "url": "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906",
+          "published_at": "2026-12-02T00:24:14Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB says it is locking out players, advancing labor fight that could risk 2027 season",
+          "url": "https://www.masslive.com/news/2026/12/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-could-risk-2027-season.html",
+          "published_at": "2026-12-02T00:26:12Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Major League Baseball lockout to begin as owners and players hit impasse",
+          "url": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
+          "published_at": "2026-12-02T00:51:18Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB says lockout will begin at midnight",
+          "url": "https://thehill.com/policy/sports-gaming/6252891-mlb-lockout-confirmed-december/",
+          "published_at": "2026-12-02T01:05:37Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB says it's locking out players, advancing labor fight that could risk 2027 season",
+          "url": "https://www.wcvb.com/article/mlb-10th-work-stoppage-owners-players-fight-salary-cap/74579517",
+          "published_at": "2026-12-02T01:21:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Lockout begins: MLB commissioner Rob Manfred announces owners\u2019 move ahead of CBA expiration",
+          "url": "https://www.bostonglobe.com/2026/12/01/sports/mlb-lockout-begins/",
+          "published_at": "2026-12-02T01:51:45Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Everything you need to know about MLB lockout",
+          "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
+          "published_at": "2026-12-02T02:20:52Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB to lock out players as Manfred, union clash over salary cap",
+          "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
+          "published_at": "2026-12-02T02:28:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang\u2019s devices were \u2018left alone\u2019 with alleged Chinese asset, lawmakers say",
+      "score": 122,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T10:00:42Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang\u2019s devices were \u2018left alone\u2019 with alleged Chinese asset, lawmakers say",
+          "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+          "published_at": "2026-12-01T10:00:42Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+          "published_at": "2026-12-01T19:51:17Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's Huang Says HIs Affair Didn't Hurt US Security",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video-mx56am7f",
+          "published_at": "2026-12-01T20:52:09Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T21:10:26Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Huang Says Affair Didn\u2019t Compromise US Security",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-businessweek-daily-12-1-2026-video",
+          "published_at": "2026-12-01T21:55:32Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+          "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
+          "published_at": "2026-12-01T21:55:56Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia VP Said to Have Affair With CEO Jensen Huang Is on Leave",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-vp-said-to-have-affair-with-huang-is-on-leave-video",
+          "published_at": "2026-12-01T22:47:33Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang Testifies Behind Closed Doors",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/balance-of-power-late-edition-12-1-2026-video",
+          "published_at": "2026-12-01T23:43:48Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang tells Congress he didn't believe affair partner was Chinese spy",
+          "url": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy",
+          "published_at": "2026-12-01T23:55:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing/",
+          "published_at": "2026-12-02T00:04:03Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang faces full day of questioning behind closed doors",
+          "url": "https://www.cbsnews.com/video/jensen-huang-faces-full-day-questioning-behind-closed-doors/",
+          "published_at": "2026-12-02T00:46:17Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Read Jensen Huang's full opening statement from Tuesday's hearing",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/",
+          "published_at": "2026-12-02T00:49:50Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Rubio says he had no involvement with Huang's return to Nvidia",
+          "url": "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/",
+          "published_at": "2026-12-02T00:50:27Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+          "published_at": "2026-12-02T00:50:42Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "California attorney general planning aggressive probe into Nvidia CEO Jensen Huang",
+          "url": "https://www.cbsnews.com/video/california-attorney-general-planning-aggressive-probe-nvidia-ceo-jensen-huang/",
+          "published_at": "2026-12-02T01:19:49Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
+          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
+          "published_at": "2026-12-02T01:29:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang tells lawmakers he doesn\u2019t believe he shared secrets with alleged Chinese spy",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+          "published_at": "2026-12-02T01:35:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's Jensen Huang says he made \"serious mistakes\" in personal life",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+          "published_at": "2026-12-02T02:04:03Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+          "published_at": "2026-12-02T02:10:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+          "published_at": "2026-12-02T02:34:23Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+          "published_at": "2026-12-02T02:35:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "State agrees to move Christa Pike out of isolation as she recovers from failed execution, lawyer says",
+      "score": 101,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T17:14:27Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "State agrees to move Christa Pike out of isolation as she recovers from failed execution, lawyer says",
+          "url": "https://www.nbcnews.com/news/us-news/christa-pikes-attorneys-seek-end-isolation-recovers-failed-execution-rcna612165",
+          "published_at": "2026-12-01T17:14:27Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Christa Pike\u2019s attorneys say she is being kept in isolation after Tennessee failed to execute her",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/christa-pike-isolation-after-failed-execution/",
+          "published_at": "2026-12-01T18:06:52Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Christa Pike\u2019s attorneys say she is being kept in isolation after Tennessee failed to execute her",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/christa-pike-tennessee-failed-execution-prison-isolation/",
+          "published_at": "2026-12-01T18:07:24Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Christa Pike's attorneys say Tennessee will move her from prison infirmary after failed execution",
+          "url": "https://www.wcvb.com/article/christa-pike-moved-out-prison-infirmary-failed-execution/74581832",
+          "published_at": "2026-12-01T23:40:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Christa Pike could soon be moved out of prison infirmary",
+          "url": "https://www.cbsnews.com/news/christa-pike-isolation-botched-execution-tennessee/",
+          "published_at": "2026-12-01T23:56:53Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Christa Pike to leave prison infirmary two months after botched execution",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/christa-pike-prison-infirmary-execution-tennessee",
+          "published_at": "2026-12-02T00:23:33Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say",
+          "url": "https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html",
+          "published_at": "2026-12-02T01:18:23Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
+          "url": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution",
+          "published_at": "2026-12-02T01:33:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+      "score": 97,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 0,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T17:22:46Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+          "published_at": "2026-12-01T17:22:46Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, has died",
+          "url": "https://www.bostonglobe.com/2026/12/01/arts/michael-caine-obiturary/",
+          "published_at": "2026-12-01T19:37:04Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+          "url": "https://www.cnbc.com/2026/12/01/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93.html",
+          "published_at": "2026-12-01T19:38:49Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "As an actor, Michael Caine knew what it was all about",
+          "url": "https://www.bostonglobe.com/2026/12/01/arts/michael-caine-films/",
+          "published_at": "2026-12-01T20:09:33Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films",
+          "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+          "published_at": "2026-12-01T22:17:44Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Remembering cinema icon Michael Caine and his extraordinary career",
+          "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
+          "published_at": "2026-12-01T23:20:13Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+          "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+          "published_at": "2026-12-02T00:54:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Watch: Storm brings torrential rain and flash flooding to southern California",
+      "score": 80,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-01T20:00:58Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+          "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T20:00:58Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Southern California hit by heavy rains and flash flooding",
+          "url": "https://www.nbcnews.com/now/video/southern-california-hit-by-heavy-rains-and-flash-flooding-274447429675",
+          "published_at": "2026-12-01T20:28:45Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Flooding, water rescues and torrential rain as storm pummels California - in pictures",
+          "url": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
+          "published_at": "2026-12-01T22:51:19Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Storm pounding Southern California with extreme rains and causing water rescues",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/storm-southern-california-flash-flooding/",
+          "published_at": "2026-12-01T22:57:20Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Storm pounding Southern California with extreme rains and causing water rescues",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/storm-pounding-southern-california-with-extreme-rains-causing-water-rescues/",
+          "published_at": "2026-12-01T23:08:14Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Powerful storm brings flash floods to Southern California",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-storm-brings-flash-floods-to-southern-california",
+          "published_at": "2026-12-01T23:45:26Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Southern California hit with heavy flash flooding: \"I couldn't open the door\"",
+          "url": "https://www.cbsnews.com/video/southern-california-hit-floods-couldnt-open-door/",
+          "published_at": "2026-12-02T00:42:34Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Torrential rain brings major flash flooding to Southern California",
+          "url": "https://www.cbsnews.com/video/torrential-rain-brings-major-flash-flooding-to-southern-california/",
+          "published_at": "2026-12-02T01:07:56Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "One person missing and many others rescued as powerful storm hits southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+          "published_at": "2026-12-02T01:21:48Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead \u2013 live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+          "published_at": "2026-12-02T01:31:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "Red Sox trade Jarren Duran to Padres for three prospects",
+      "score": 80,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "connecticut",
+          "northeastern",
+          "red sox"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "ESPN",
+        "MassLive",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T00:54:08Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox trade Jarren Duran to Padres for three prospects",
+          "url": "https://www.masslive.com/redsox/2026/12/red-sox-trade-jarren-duran-to-padres-for-three-prospects.html",
+          "published_at": "2026-12-02T00:54:08Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox trade OF Jarren Duran to Padres for three prospects before MLB\u2019s lockout, ending years of rumors",
+          "url": "https://www.bostonglobe.com/2026/12/01/sports/baseball-red-sox-jarren-duran-trade-padres/",
+          "published_at": "2026-12-02T01:37:59Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox trade Jarren Duran to Padres before MLB work stoppage",
+          "url": "https://www.wcvb.com/article/red-sox-trade-jarren-duran-trade-padres/74582345",
+          "published_at": "2026-12-02T02:02:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "The Red Sox traded Jarren Duran for 3 prospects \u2014 here's why the return package was almost beside the point",
+          "url": "https://www.masslive.com/redsox/2026/12/jarren-durans-time-in-boston-was-up-on-tuesday-it-finally-came-to-an-end-sean-mcadam.html",
+          "published_at": "2026-12-02T02:11:20Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox trade Jarren Duran to Padres for 3 prospects",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/01/boston-red-sox-jarren-duran-trade-mlb-baseball-padres-prospects/",
+          "published_at": "2026-12-02T02:17:01Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox sign righthander Aaron Civale to one-year deal ahead of anticipated lockout",
+          "url": "https://www.bostonglobe.com/2026/12/01/sports/aaron-civale-red-sox/",
+          "published_at": "2026-12-02T02:22:44Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox cut ties with Duran, ship OF to Padres for trio of prospects",
+          "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
+          "published_at": "2026-12-02T02:28:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Officials vote to strip John Wayne\u2019s name from California airport over actor\u2019s racist comments",
+      "score": 68,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T21:37:33Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Officials vote to strip John Wayne\u2019s name from California airport over actor\u2019s racist comments",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/john-wayne-airport-racist-comments/",
+          "published_at": "2026-12-01T21:37:33Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Orange County officials vote to strip John Wayne's name from airport over actor's racist comments",
+          "url": "https://www.pbs.org/newshour/nation/orange-county-officials-vote-to-strip-john-waynes-name-from-airport-over-actors-racist-comments",
+          "published_at": "2026-12-01T21:55:06Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "John Wayne\u2019s name stripped from California airport over actor\u2019s racist comments",
+          "url": "https://abcnews.com/US/wireStory/officials-removing-john-waynes-california-airport-actors-racist-138555334",
+          "published_at": "2026-12-01T22:05:48Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "John Wayne\u2019s Name Will Be Removed From Orange County Airport Over Racist Comments",
+          "url": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
+          "published_at": "2026-12-02T00:45:48Z"
+        }
+      ]
+    },
+    {
+      "headline": "Bruins vs. Avalanche preview: Puck drop set for 8 p.m. after Patrice Bergeron\u2019s jersey retirement",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "bruins"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T16:19:36Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Bruins vs. Avalanche preview: Puck drop set for 8 p.m. after Patrice Bergeron\u2019s jersey retirement",
+          "url": "https://www.bostonglobe.com/2026/12/01/sports/bruins-avalanche-preview-bergeron-jersey-retirement/",
+          "published_at": "2026-12-01T16:19:36Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Bruins retire former captain, 2011 Stanley Cup Champion Patrice Bergeron's No. 37",
+          "url": "https://www.wcvb.com/article/boston-bruins-to-retire-patrice-bergerons-number-37/74574644",
+          "published_at": "2026-12-02T00:46:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Best moments from Patrice Bergeron\u2019s number retirement ceremony",
+          "url": "https://www.masslive.com/bruins/2026/12/best-moments-from-patrice-bergerons-number-retirement-ceremony.html",
+          "published_at": "2026-12-02T01:50:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Sandy Hook Families React to Supreme Court\u2019s Review of AR-15 Ban",
+      "score": 61,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "connecticut"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T18:10:57Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Sandy Hook Families React to Supreme Court\u2019s Review of AR-15 Ban",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
+          "published_at": "2026-12-01T18:10:57Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional",
+          "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-weighs-arguments-on-whether-ar-15-bans-are-constitutional",
+          "published_at": "2026-12-01T23:05:06Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
+          "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
+          "published_at": "2026-12-01T23:25:32Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs Alaska plane seizure over pilot's beer purchase",
+          "url": "https://www.cbsnews.com/video/supreme-court-weighs-alaska-plane-seizure-pilots-beer-purchase/",
+          "published_at": "2026-12-02T01:22:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T06:12:20Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T06:12:20Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T13:46:27Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank churches",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+          "published_at": "2026-12-01T14:14:49Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli Extremists Attack 2 Churches in West Bank",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+          "published_at": "2026-12-01T19:04:24Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
+          "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
+          "published_at": "2026-12-01T23:35:45Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+          "url": "https://www.wcvb.com/article/west-bank-church-attacks-settler-violence/74582495",
+          "published_at": "2026-12-02T02:09:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "UN group accuses Israel of crimes against humanity in Lebanon",
+      "score": 59,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T11:33:37Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+          "published_at": "2026-12-01T11:33:37Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+          "published_at": "2026-12-01T14:33:04Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T17:47:29Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.bostonglobe.com/2026/12/01/world/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-lebanon/",
+          "published_at": "2026-12-01T20:56:36Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "United Nations accuses Israel of committing war crimes in Lebanon",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+          "published_at": "2026-12-02T01:16:33Z"
+        }
+      ]
+    },
+    {
+      "headline": "North Korean Leaders Usually Travel Abroad by Train \u2014 and in Style",
+      "score": 53,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T06:04:05Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "North Korean Leaders Usually Travel Abroad by Train \u2014 and in Style",
+          "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+          "published_at": "2026-12-01T06:04:05Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T12:57:05Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "published_at": "2026-12-01T14:50:35Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Kim Jong Un wanted Status in Beijing. Xi Jinping gave it to him.",
+          "url": "https://www.bostonglobe.com/2026/12/01/world/kim-jong-un-xi-jinping-korea-china/",
+          "published_at": "2026-12-01T22:43:56Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Kim Jong Un Says China Ties Are Top Foreign Policy Priority",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/kim-jong-un-says-china-ties-are-top-foreign-policy-priority",
+          "published_at": "2026-12-01T22:50:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "Howard Lutnick no longer expected to testify before Senate on Nvidia chips",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T21:30:43Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Howard Lutnick no longer expected to testify before Senate on Nvidia chips",
+          "url": "https://www.nbcnews.com/politics/trump-administration/howard-lutnick-no-longer-expected-testify-senate-nvidia-chips-rcna612250",
+          "published_at": "2026-12-01T21:30:43Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH LIVE: Duffy expected to testify in Senate hearing on 'preventing the next ground stop'",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-duffy-expected-to-testify-in-senate-hearing-on-preventing-the-next-ground-stop",
+          "published_at": "2026-12-02T00:02:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick Refuses to Testify Before Senate Committee Investigating Nvidia",
+          "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+          "published_at": "2026-12-02T01:25:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man charged with setting off explosion outside Marblehead High School says his model rocket malfunctioned",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-01T22:35:09Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man charged with setting off explosion outside Marblehead High School says his model rocket malfunctioned",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/marblehead-high-school-explosion/",
+          "published_at": "2026-12-01T22:35:09Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Man faces charges tied to unprovoked assault of 11-year-old outside Boston school",
+          "url": "https://www.masslive.com/boston/2026/12/cambridge-man-faces-charges-tied-to-unprovoked-assault-of-11-year-old-boy-outside-boston-school.html",
+          "published_at": "2026-12-01T23:16:55Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Man faces charges after rocket explodes on Mass. high school baseball field",
+          "url": "https://www.masslive.com/news/2026/12/man-faces-charges-after-homemade-rocket-explodes-on-marblehead-high-school-athletic-field.html",
+          "published_at": "2026-12-02T00:52:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "10-year-old girl treated for injuries after falling from 5th-story window in Salem, police say",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-01T20:33:34Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "10-year-old girl treated for injuries after falling from 5th-story window in Salem, police say",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/10-year-old-girl-falls-salem/",
+          "published_at": "2026-12-01T20:33:34Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "10-year-old girl survives fall from fifth-floor window in Salem",
+          "url": "https://www.masslive.com/news/2026/12/10-year-old-girl-survives-fall-from-fifth-floor-window-in-salem.html",
+          "published_at": "2026-12-01T22:06:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "In rare move, Quincy city council overrides mayor\u2019s veto over surveillance technology",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T22:09:40Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "In rare move, Quincy city council overrides mayor\u2019s veto over surveillance technology",
+          "url": "https://www.bostonglobe.com/2026/12/01/business/quincy-city-council-surveillance-technology/",
+          "published_at": "2026-12-01T22:09:40Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Quincy City Council overrides mayor's veto on Flock cameras",
+          "url": "https://www.wcvb.com/article/quincy-city-council-overrides-mayors-veto-flock-cameras/74575706",
+          "published_at": "2026-12-02T01:40:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Truck crash, large fuel spill triggers hazmat response in Wilmington",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T00:18:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Truck crash, large fuel spill triggers hazmat response in Wilmington",
+          "url": "https://www.wcvb.com/article/crash-fuel-spill-wilmington-mass-dec-1-2026/74580013",
+          "published_at": "2026-12-02T00:18:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tanker truck rollover with fuel spill closes road in Wilmington",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/tractor-trailer-rollover-diesel-fuel-spill-wilmington/",
+          "published_at": "2026-12-02T00:32:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mattapan man facing first-degree murder charge in fatal shooting of Lakeville teenager in June",
+      "score": 46,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-01T15:04:05Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Mattapan man facing first-degree murder charge in fatal shooting of Lakeville teenager in June",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/dorchester-shooting-arrest-rasharn-m-lynch/",
+          "published_at": "2026-12-01T15:04:05Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Milford man acquitted of murder but found criminally responsible for 2024 fatal crash that killed woman in Hopkinton",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/hopkinton-road-rage-fatal-crash-verdict/",
+          "published_at": "2026-12-01T19:10:22Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Skeletal Remains Found in Car of New Hampshire Man Arrested in Road Rage Crash",
+          "url": "https://www.nytimes.com/2026/12/01/us/road-rage-arrest-new-hampshire-human-remains.html",
+          "published_at": "2026-12-01T19:39:43Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "N.H. man found to have skeletal remains in his vehicle after alleged road rage incident",
+          "url": "https://www.boston.com/news/crime/2026/12/01/n-h-man-found-to-have-skeletal-remains-in-his-vehicle-after-alleged-road-rage-incident/",
+          "published_at": "2026-12-01T20:51:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man serving time for the murder of a New Bedford woman pleads guilty to raping his wife in R.I.",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/ri-tyler-baglini-murder-plea-deal/",
+          "published_at": "2026-12-01T23:26:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NPR",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-01T19:52:45Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html",
+          "published_at": "2026-12-01T19:52:45Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+          "published_at": "2026-12-01T23:33:52Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court may allow Alaskan pilot whose plane was confiscated over beer to continue his fight",
+          "url": "https://www.wcvb.com/article/supreme-court-alaska-bush-pilot-plane-seizure-beer/74579792",
+          "published_at": "2026-12-02T00:40:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump says he and Israeli opposition leader Eisenkot are on the \u2018same wavelength\u2019 on Iran",
+      "score": 40,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-01T18:03:04Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he and Israeli opposition leader Eisenkot are on the \u2018same wavelength\u2019 on Iran",
+          "url": "https://www.bostonglobe.com/2026/12/01/nation/trump-israel-election-eisenkot-netanyahu/",
+          "published_at": "2026-12-01T18:03:04Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+          "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+          "published_at": "2026-12-01T19:30:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "After key deal, Gadi Eisenkot says he\u2019s close to forming new Israeli government",
+          "url": "https://www.bostonglobe.com/2026/12/01/world/mideast-developments/",
+          "published_at": "2026-12-01T20:26:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot, an Israeli centrist, is poised to form new government without Netanyahu",
+          "url": "https://www.bostonglobe.com/2026/12/01/world/eisenkot-an-israeli-centrist-is-poised-form-new-government-without-netanyahu/",
+          "published_at": "2026-12-01T22:04:29Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli opposition leader says bloc ready to form new government",
+          "url": "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government",
+          "published_at": "2026-12-01T23:40:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for the Ravens, dies at 42",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-01T21:07:43Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for the Ravens, dies at 42",
+          "url": "https://www.bostonglobe.com/2026/12/01/metro/haloti-ngata-all-pro-defensive-tackle-super-bowl-champion-ravens-dies-42/",
+          "published_at": "2026-12-01T21:07:43Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Haloti Ngata: Super Bowl champion died at 42 after apparent heart attack",
+          "url": "https://www.theguardian.com/sport/2026/dec/01/haloti-ngata-death-baltimore-ravens-nfl",
+          "published_at": "2026-12-01T21:14:26Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Ravens player Haloti Ngata suffered a medical emergency before he died, sheriff's office says",
+          "url": "https://www.pbs.org/newshour/nation/ex-ravens-player-haloti-ngata-suffered-medical-emergency-before-he-died-sheriffs-office-says",
+          "published_at": "2026-12-01T22:40:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "APOD: 2026 December 1 \u2013 Asteroids Didymos and Dimorphos After Impact",
+      "score": 34,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 0,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NASA",
+        "Politico"
+      ],
+      "first_seen": "2026-12-01T05:05:00Z",
+      "reports": [
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "APOD: 2026 December 1 \u2013 Asteroids Didymos and Dimorphos After Impact",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+          "published_at": "2026-12-01T05:05:00Z"
+        },
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "December 2026",
+          "url": "https://www.politico.com/cartoons/2026/12/01/matt-wuerker-cartoons-december-2026-01186348",
+          "published_at": "2026-12-01T16:39:02Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "What\u2019s Up: December 2026 Skywatching Tips from NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+          "published_at": "2026-12-01T17:00:05Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "All the new movies and TV shows streaming now (December 2026)",
+          "url": "https://www.boston.com/culture/streaming/2026/12/01/new-movies-tv-streaming-december-2026/",
+          "published_at": "2026-12-01T20:02:04Z"
+        }
+      ]
+    }
+  ]
+}

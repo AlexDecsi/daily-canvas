@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-02T02:45:00Z",
+  "candidates_considered": 25,
+  "rationale": "The death of Warren Buffett at 96 is by far the top-ranked cluster (score 212; 13 US outlets, 9 front pages including the Boston Globe, NYT, NBC, PBS and NPR). It is a confirmed, nationally led story with deep reach into economics and philanthropy. Set aside: Senate Democrats' internal tensions (political commentary, no discrete event), India's seat-redistribution bill (international), a likely MLB lockout (not yet happened at cutoff), lawmakers' allegations about Jensen Huang's devices (allegations), and Michael Caine's death (a second obituary would crowd the picture). Facts come from the Associated Press (via PBS NewsHour) and NBC News's own reporters, two independent newsrooms. Because Buffett died and no public scene is reported, the entry is a tribute illustration: his long-reported modest Omaha home and his record giving, with no likeness.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Warren Buffett, Berkshire Hathaway investor and philanthropist, dies at 96",
+      "facts": [
+        "Warren Buffett died on Tuesday, Dec. 1, at 96, according to Berkshire Hathaway (AP); NBC quoted a family statement from his son Howard Buffett. No cause was given (AP, NBC).",
+        "He built Berkshire Hathaway, once a New England textile firm, into an investing conglomerate and was its longtime chairman and CEO; he retired as CEO in December 2025 (AP, NBC).",
+        "Known as the 'Oracle of Omaha', he lived in the same Omaha house he bought in 1958, for $31,500 (AP, NBC).",
+        "He gave away tens of billions of dollars, mainly to the Bill and Melinda Gates Foundation; AP puts his stock gifts at at least $66 billion (AP, NBC).",
+        "He co-created the Giving Pledge with Bill and Melinda Gates, urging the very rich to give away at least half their wealth (NBC); he left plans for his three children to give his remaining Berkshire stock to charity (AP)."
+      ],
+      "people": [
+        {
+          "name": "Warren Buffett",
+          "public_figure": true,
+          "verified_action": "Drawn only as a small, anonymous silhouette of a man reading at a lamp-lit window of a generic modest two-storey house, as a tribute to his reported decades-long life in the Omaha house he bought in 1958 (AP, NBC). No face, no likeness, no specific room, date or activity claimed."
+        }
+      ],
+      "visual_notes": "Tribute, not a news scene. A low view from the front lawn of a generic modest two-storey Midwestern house at winter dusk (the real house's exact features are not verified: keep it generic, no address or number). One warm lit window with a small reading silhouette. Behind and above the house, an obviously symbolic colossal tower of gold coins whose top dissolves into streams of golden light flowing out across the sky (his giving). Bare trees, street lamp. No text, no logos, no dollar signs, no figures, no snow (weather not verified).",
+      "confidence": "high: death, age, roles, home and philanthropy reported independently by AP (via PBS NewsHour) and NBC News's own reporters.",
+      "sources": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "wire": "AP",
+          "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+          "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96",
+          "published_at": "2026-12-01T23:24:44Z",
+          "checked_at": "2026-12-02T02:40:00Z",
+          "checked": "full article (Josh Funk, AP); page shows Dec 1, 2026 6:24 PM EST"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "title": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+          "published_at": "2026-12-01T23:05:09Z",
+          "checked_at": "2026-12-02T02:40:00Z",
+          "checked": "full article (NBC News reporters); page shows 6:05 PM EST, updated 7:03 PM EST"
+        }
+      ]
+    }
+  ]
+}

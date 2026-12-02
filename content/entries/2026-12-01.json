@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "published_at": "2026-12-02T02:41:52.588411Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "The small house and the giant gift: Warren Buffett, 96",
+  "caption": "Warren Buffett, who built Berkshire Hathaway from a New England textile firm into an investing giant, died Tuesday at 96, Berkshire said; no cause was given. The \"Oracle of Omaha\" lived for decades in the Omaha house he bought in 1958 and gave away tens of billions of dollars, mostly to the Gates Foundation. A tribute: the house is generic and no likeness is drawn.",
+  "stories": [
+    {
+      "name": "Warren Buffett, Berkshire Hathaway investor and philanthropist, dies at 96",
+      "role": "focal",
+      "facts": [
+        "Warren Buffett died on Tuesday, Dec. 1, at 96, according to Berkshire Hathaway (AP); NBC quoted a family statement from his son Howard Buffett. No cause was given (AP, NBC).",
+        "He built Berkshire Hathaway, once a New England textile firm, into an investing conglomerate and was its longtime chairman and CEO; he retired as CEO in December 2025 (AP, NBC).",
+        "Known as the 'Oracle of Omaha', he lived in the same Omaha house he bought in 1958, for $31,500 (AP, NBC).",
+        "He gave away tens of billions of dollars, mainly to the Bill and Melinda Gates Foundation; AP puts his stock gifts at at least $66 billion (AP, NBC).",
+        "He co-created the Giving Pledge with Bill and Melinda Gates, urging the very rich to give away at least half their wealth (NBC); he left plans for his three children to give his remaining Berkshire stock to charity (AP)."
+      ],
+      "sources": [
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+          "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96",
+          "published_at": "2026-12-01T23:24:44Z"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+          "published_at": "2026-12-01T23:05:09Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-01.svg",
+    "format": "svg",
+    "alt": "Tribute illustration at dusk, seen from a low angle on a front lawn: a modest two-storey house with one warm, lamp-lit window where a small, faceless silhouette reads a newspaper in an armchair. Behind the house rises a colossal symbolic tower of gold coins; coins lift off its top and stream across the night sky in arcs of golden light. It honors investor and philanthropist Warren Buffett, who died Dec. 1, 2026, at 96.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}
