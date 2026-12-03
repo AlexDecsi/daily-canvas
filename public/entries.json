@@ -1,6 +1,52 @@
 {
   "entries": [
     {
+      "date": "2026-12-02",
+      "published_at": "2026-12-03T14:10:40.177625Z",
+      "status": "backfilled",
+      "prelaunch": false,
+      "title": "Weighing the rifle bans: the Supreme Court hears AR-15 arguments",
+      "caption": "The Supreme Court heard more than two hours of arguments Wednesday on whether Connecticut and Cook County, Illinois, may ban AR-15s and similar semiautomatic rifles; lower courts had upheld the bans. The justices appeared divided, and several doubted that a gun's popularity alone should decide the case. Demonstrators backing the bans rallied outside. A ruling is expected later; the scale is symbolic and no justices are drawn.",
+      "stories": [
+        {
+          "name": "Supreme Court hears arguments on state AR-15-style rifle bans",
+          "role": "focal",
+          "facts": [
+            "On Wednesday, Dec. 2, the Supreme Court heard more than two hours of oral arguments on whether Connecticut and Cook County/Illinois may ban AR-15s and similar semiautomatic rifles (CBS, ABC).",
+            "Lower courts had upheld the bans (ABC).",
+            "The justices appeared divided: Thomas and Alito seemed likely to strike the bans, Sotomayor and Jackson to uphold them, with Roberts and Barrett probing both sides (CBS); ABC reported a conservative majority appeared likely to strike the bans.",
+            "Several justices were skeptical that a gun's popularity ('common use') alone should decide the question; Barrett suggested states could still heavily regulate such rifles (CBS, ABC).",
+            "Demonstrators supporting the bans rallied outside the court (ABC, AP photo caption)."
+          ],
+          "sources": [
+            {
+              "publisher": "CBS News",
+              "title": "Supreme Court appears closely split on AR-15 bans",
+              "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/",
+              "published_at": "2026-12-02T19:34:00Z"
+            },
+            {
+              "publisher": "ABC News",
+              "title": "Supreme Court's conservative majority appears likely to strike bans on AR-15 assault-style guns",
+              "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+              "published_at": "2026-12-02T20:36:25Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-12-02.svg",
+        "format": "svg",
+        "alt": "Editorial illustration looking up at the white marble front of the U.S. Supreme Court. Above it hangs a giant symbolic balance with a level beam: one pan holds a dark semiautomatic-rifle silhouette, the other a tall stack of blank papers for state laws. The sky is split, rose on the left and steel blue on the right. In front, a few demonstrators raise blank placards and press cameras face the steps. It represents the Dec. 2, 2026 arguments over state AR-15 bans.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r2"
+      },
+      "backfill": {
+        "is_backfill": true,
+        "reason": "The scheduled 9:07 p.m. run and the 11:07 p.m. backup both exceeded the 45-minute limit (article fetches and tool calls stalled); the verified brief they saved was reused by the 8:07 a.m. backup run on Dec. 3."
+      }
+    },
+    {
       "date": "2026-12-01",
       "published_at": "2026-12-02T02:41:52.588411Z",
       "status": "published",
