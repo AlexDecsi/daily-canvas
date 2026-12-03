@@ -1,0 +1,2189 @@
+{
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-03T02:46:24.815280Z",
+  "items_considered": 631,
+  "candidates": [
+    {
+      "headline": "Supreme Court seems split on whether AR-15 bans violate the Second Amendment",
+      "score": 182,
+      "signals": {
+        "us_outlets": 10,
+        "intl_outlets": 1,
+        "front_pages": 9,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "connecticut"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "Boston.com",
+        "CBS News",
+        "Los Angeles Times",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court seems split on whether AR-15 bans violate the Second Amendment",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-arguments-assault-weapons-bans-connecticut-chicago/4057672/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+          "published_at": "2026-12-02T10:00:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "If the Supreme Court Rejects Bans on AR-15s, What\u2019s Next for Gun Control?",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html",
+          "published_at": "2026-12-02T14:48:35Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html",
+          "published_at": "2026-12-02T15:49:42Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "A gun ban stemming from the Sandy Hook massacre faces a crucial test.",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html",
+          "published_at": "2026-12-02T15:54:09Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court asks: Are AR-15s too popular to ban?",
+          "url": "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments",
+          "published_at": "2026-12-02T18:39:04Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court sounds split over state bans on AR-15-style assault weapons",
+          "url": "https://www.latimes.com/politics/story/2026-12-02/supreme-court-sounds-split-over-state-bans-on-assault-weapons",
+          "published_at": "2026-12-02T19:13:19Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court appears closely split on AR-15 bans",
+          "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/",
+          "published_at": "2026-12-02T19:34:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court arguments on assault weapons bans suggest justices are largely split down ideological lines",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/supreme-court-assault-weapons-ban/",
+          "published_at": "2026-12-02T19:57:07Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court appears likely to strike bans on AR-15 assault-style guns",
+          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+          "published_at": "2026-12-02T20:36:34Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+          "published_at": "2026-12-02T21:52:33Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+          "url": "https://www.boston.com/news/politics/2026/12/02/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
+          "published_at": "2026-12-02T22:43:53Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T23:01:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court seems skeptical of bans on AR-15-style rifles",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/supreme-court-seems-skeptical-bans-ar-15-style-rifles/",
+          "published_at": "2026-12-02T23:18:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "R.I. legislators confirm Judge Matos for state Supreme Court",
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/ri-judge-matos-supreme-court-senate-judiciary-recommendation/",
+          "published_at": "2026-12-02T23:26:32Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+          "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+          "published_at": "2026-12-02T23:40:16Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about Supreme Court arguments on assault weapons bans",
+          "url": "https://www.wcvb.com/article/supreme-court-arguments-assault-weapons-bans/74592992",
+          "published_at": "2026-12-02T23:45:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+          "published_at": "2026-12-02T23:53:57Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court considers bans on AR-15 guns",
+          "url": "https://www.cbsnews.com/video/supreme-court-considers-bans-ar-15-guns/",
+          "published_at": "2026-12-03T00:34:31Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court appears split on AR-15 bans",
+          "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/",
+          "published_at": "2026-12-03T01:50:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+          "published_at": "2026-12-03T01:59:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+      "score": 170,
+      "signals": {
+        "us_outlets": 10,
+        "intl_outlets": 1,
+        "front_pages": 7,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-02T09:43:02Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
+          "published_at": "2026-12-02T09:43:02Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "published_at": "2026-12-02T12:06:30Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "House lawmakers criticize Nvidia CEO Jensen Huang's testimony after 11-hour interview",
+          "url": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744",
+          "published_at": "2026-12-02T14:59:41Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' \u2013 video",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+          "published_at": "2026-12-02T17:10:08Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s top lawyer \u2018absolutely\u2019 contradicted Jensen Huang\u2019s testimony, lawmakers say",
+          "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+          "published_at": "2026-12-02T17:22:57Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
+          "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
+          "published_at": "2026-12-02T17:46:28Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang Surprises Audience With Appearance at Nvidia\u2019s GTC Conference",
+          "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+          "published_at": "2026-12-02T18:55:01Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal \u2013 video",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
+          "published_at": "2026-12-02T19:57:07Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
+          "published_at": "2026-12-02T20:43:41Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+          "published_at": "2026-12-02T20:50:59Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+          "published_at": "2026-12-02T21:04:02Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Why Nvidia CEO Jensen Huang\u2019s Testimony Transcript Still Isn\u2019t Public",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/wait-continues-for-jensen-huang-s-11-hour-interview-transcript",
+          "published_at": "2026-12-02T21:18:10Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
+          "published_at": "2026-12-02T22:19:02Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
+          "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
+          "published_at": "2026-12-02T23:55:43Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang Makes Surprise Visit to GTC Between Testimonies",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/balance-of-power-late-edition-12-02-2026-video",
+          "published_at": "2026-12-03T00:07:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang jokes about recent firing at Nvidia conference",
+          "url": "https://www.cbsnews.com/video/jensen-huang-jokes-recent-firing-nvidia-conference/",
+          "published_at": "2026-12-03T00:28:50Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang ditches leather jacket in surprise GTC appearance",
+          "url": "https://www.cbsnews.com/news/jensen-huang-gtc-dc-appearance-leather-jacket/",
+          "published_at": "2026-12-03T00:29:59Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony",
+          "url": "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
+          "published_at": "2026-12-03T00:45:11Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
+          "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
+          "published_at": "2026-12-03T01:30:22Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US lawmakers say Nvidia\u2019s top lawyer \u2018absolutely\u2019 contradicted Huang in closed-door testimony",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+          "published_at": "2026-12-03T01:38:26Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's Teter Contradicted Huang, Lawmaker Says",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-s-teter-contradicted-huang-lawmaker-says-video",
+          "published_at": "2026-12-03T01:52:09Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
+          "url": "https://www.foxnews.com/politics/lawmaker-compares-ilhan-omar-raid-nvidia-probe-accuses-white-house-interference",
+          "published_at": "2026-12-03T02:19:58Z"
+        }
+      ]
+    },
+    {
+      "headline": "White House says Howard Lutnick to testify after subpoena threat from GOP senator",
+      "score": 144,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 1,
+        "front_pages": 6,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "NBC Boston",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "White House says Howard Lutnick to testify after subpoena threat from GOP senator",
+          "url": "https://www.nbcboston.com/news/politics/howard-lutnick-not-expected-testify-senate-nvidia-chips/4057398/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+          "url": "https://www.foxnews.com/politics/howard-lutnick-calls-public-senate-nvidia-hearing-gop-subpoena-threats-nothing-hide",
+          "published_at": "2026-12-03T00:04:17Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick agrees to testify about Nvidia before Senate, says he has nothing to hide",
+          "url": "https://www.cbsnews.com/video/lutnick-agrees-to-testify-about-nvidia-before-senate-says-he-has-nothing-to-hide/",
+          "published_at": "2026-12-03T00:14:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick to testify about Nvidia before Senate panel, official says",
+          "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/",
+          "published_at": "2026-12-03T00:25:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick to give Senate testimony about Nvidia on December 17",
+          "url": "https://www.cbsnews.com/video/commerce-secretary-to-testify-about-nvidia-on-december-17/",
+          "published_at": "2026-12-03T00:36:48Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s attorney general calls Nvidia a \u2018good corporate citizen\u2019 before Jensen Huang\u2019s public hearing \u2013 live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+          "published_at": "2026-12-03T01:26:20Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Alice Huang asked Jensen Huang for job at Nvidia, says counsel",
+          "url": "https://thehill.com/policy/technology/6255672-nvidia-attorney-testifies-china-spy/",
+          "published_at": "2026-12-03T01:27:02Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know as Jensen Huang prepares for public Senate testimony",
+          "url": "https://www.cbsnews.com/video/what-to-know-as-jensen-huang-prepares-for-public-senate-testimony/",
+          "published_at": "2026-12-03T02:02:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+          "url": "https://www.bostonglobe.com/2026/12/02/business/nvidia-jensen-huang-widening-inquiry-lawmakers/",
+          "published_at": "2026-12-03T02:10:33Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate tomorrow",
+          "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+          "published_at": "2026-12-03T02:15:24Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers more skeptical of Huang after hearing from Nvidia counsel",
+          "url": "https://thehill.com/policy/technology/6255763-lawmakers-skeptical-huang-nvidia-counsel/",
+          "published_at": "2026-12-03T02:19:59Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+          "published_at": "2026-12-03T02:27:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
+          "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
+          "published_at": "2026-12-03T02:34:25Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers say top Nvidia lawyer contradicted CEO Jensen Huang in candid testimony on Capitol Hill",
+          "url": "https://www.wcvb.com/article/lawmakers-say-nvidia-lawyer-contradicted-jensen-huang-capitol-hill/74594858",
+          "published_at": "2026-12-03T02:36:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+          "published_at": "2026-12-03T02:36:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "Senate unanimously passes bill on Epstein files, sending it to Trump's desk",
+      "score": 141,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate unanimously passes bill on Epstein files, sending it to Trump's desk",
+          "url": "https://www.nbcboston.com/news/national-international/senate-unanimously-passes-bill-epstein-files/4057881/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+          "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+          "published_at": "2026-12-02T18:15:59Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+          "published_at": "2026-12-02T19:11:42Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
+          "published_at": "2026-12-02T19:43:21Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/senate-bill-epstein-files-trump/",
+          "published_at": "2026-12-02T20:12:21Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+          "published_at": "2026-12-02T20:31:16Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US Senate passes bill to compel release of more Epstein documents",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T21:31:29Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate approves bill to compel release of more Epstein files",
+          "url": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/",
+          "published_at": "2026-12-02T23:08:25Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/senate-passes-bill-allowing-states-victims-sue-epstein-files-sending-trump/",
+          "published_at": "2026-12-02T23:30:49Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes 2nd Epstein files transparency bill, sends it to Trump",
+          "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138",
+          "published_at": "2026-12-02T23:34:30Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records",
+          "published_at": "2026-12-02T23:45:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "Appeals court rules execution of Fort Hood shooter can continue tomorrow",
+      "score": 135,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 1,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Boston.com",
+        "CBS News",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T22:41:09Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court rules execution of Fort Hood shooter can continue tomorrow",
+          "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
+          "published_at": "2026-12-02T22:41:09Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision",
+          "published_at": "2026-12-02T22:47:16Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court rules firing squad execution of Nidal Hasan is back on",
+          "url": "https://www.nbcnews.com/video/appeals-court-rules-firing-squad-execution-of-nidal-hasan-is-back-on-274539589831",
+          "published_at": "2026-12-02T22:55:34Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood gunman Nidal Hasan\u2019s execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.boston.com/news/crime/2026/12/02/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
+          "published_at": "2026-12-02T22:58:01Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood gunman Nidal Hasan\u2019s execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/fort-hood-execution-nidal-hasan/",
+          "published_at": "2026-12-02T23:02:06Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court clears the way for Nidal Hasan's execution",
+          "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+          "published_at": "2026-12-02T23:02:51Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+          "published_at": "2026-12-02T23:03:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooter's execution can proceed, appeals court rules",
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+          "published_at": "2026-12-02T23:16:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood gunman Nidal Hasan\u2019s execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
+          "published_at": "2026-12-02T23:24:34Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court lifts block on Fort Hood shooter's execution",
+          "url": "https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/",
+          "published_at": "2026-12-02T23:43:03Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+          "published_at": "2026-12-03T00:51:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooter's execution by firing squad can move forward, court rules",
+          "url": "https://www.cbsnews.com/video/fort-hood-shooters-execution-firing-squad-can-move-forward-court-rules/",
+          "published_at": "2026-12-03T01:56:35Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood gunman's execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.wcvb.com/article/fort-hood-execution-firing-squad-appeals-court/74593598",
+          "published_at": "2026-12-03T02:44:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "score": 128,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.nbcboston.com/news/national-international/trump-administration-school-lunch-rules/4058234/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/trump-school-lunch-hhs-rfk-jr/",
+          "published_at": "2026-12-02T21:56:48Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration proposes definition of ultraprocessed food and changes to school meals",
+          "url": "https://www.nbcnews.com/health/health-news/ultraprocessed-food-definition-school-meal-changes-trump-admin-rcna612360",
+          "published_at": "2026-12-02T22:00:48Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
+          "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
+          "published_at": "2026-12-02T22:12:03Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "How the Trump Administration\u2019s Plans Could Shake Up School Meals",
+          "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
+          "published_at": "2026-12-02T22:31:47Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "New federal school lunch rules would cut sugar, boost protein",
+          "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/",
+          "published_at": "2026-12-02T23:21:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Administration Proposes First Definition for Ultraprocessed Foods",
+          "url": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+          "published_at": "2026-12-02T23:27:07Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Real food on children\u2019s plates\u2019: RFK Jr proposes new standards for US school lunches",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+          "published_at": "2026-12-02T23:31:34Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "USDA, HHS unveil ultraprocessed foods definition",
+          "url": "https://thehill.com/newsletters/healthcare/6255629-usda-hhs-unveil-ultraprocessed-foods-definition/",
+          "published_at": "2026-12-03T00:07:28Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+          "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+          "published_at": "2026-12-03T00:39:07Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.boston.com/news/health/2026/12/02/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food/",
+          "published_at": "2026-12-03T02:16:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "Massive Southern California storm unleashes mudslides and widespread flooding",
+      "score": 112,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 0,
+        "front_pages": 5,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+          "url": "https://www.nbcboston.com/news/national-international/storm-southern-california-rain-wind-rescues/4057410/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+          "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+          "published_at": "2026-12-02T16:07:21Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "West Coast storm dropped more rain than some Southern California cities get in months",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/southern-california-storm-flooding-rain/",
+          "published_at": "2026-12-02T18:14:53Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Southern California assesses damage from powerful storm and floods",
+          "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
+          "published_at": "2026-12-02T23:50:54Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "A look at the Southern California storm damage",
+          "url": "https://www.cbsnews.com/video/look-southern-california-storm-damage/",
+          "published_at": "2026-12-03T00:30:43Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
+          "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+          "published_at": "2026-12-03T01:05:11Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Southern California Digs Out From Record-Breaking Storm and Heavy Floods",
+          "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
+          "published_at": "2026-12-03T02:15:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "Warren Buffett: Not your average billionaire",
+      "score": 90,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CNBC",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-02T05:40:18Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett: Not your average billionaire",
+          "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T05:40:18Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T09:37:40Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, the last value investor",
+          "url": "https://www.axios.com/2026/12/02/buffett-value-investor-stocks",
+          "published_at": "2026-12-02T10:10:06Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
+          "url": "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589",
+          "published_at": "2026-12-02T12:18:26Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Where will Warren Buffett's billions go?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T13:11:25Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett obituary",
+          "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-obituary",
+          "published_at": "2026-12-02T14:50:02Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett showed that capitalism could work",
+          "url": "https://www.bostonglobe.com/2026/12/02/opinion/warren-buffett-capitalism/",
+          "published_at": "2026-12-02T16:38:11Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "The economic wisdom of Warren Buffett",
+          "url": "https://www.axios.com/2026/12/02/warren-buffett-economic-wisdom",
+          "published_at": "2026-12-02T16:58:09Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "What Are Warren Buffett\u2019s Berkshire Hathaway Brands? Heinz, Duracell and More",
+          "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
+          "published_at": "2026-12-02T21:32:40Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett Didn\u2019t Need His Name on a Building",
+          "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
+          "published_at": "2026-12-02T21:43:41Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Omaha Remembers Warren Buffett\u2019s Humble Life and Legacy",
+          "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
+          "published_at": "2026-12-02T23:12:53Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett\u2019s wealth grew over decades. Here\u2019s how investors can apply his approach",
+          "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+          "published_at": "2026-12-03T00:13:48Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett\u2019s Idea of Investing",
+          "url": "https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html",
+          "published_at": "2026-12-03T00:41:16Z"
+        }
+      ]
+    },
+    {
+      "headline": "Live updates: Everything to know about tonight's Rockefeller Center Tree lighting",
+      "score": 85,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "MassLive",
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: Everything to know about tonight's Rockefeller Center Tree lighting",
+          "url": "https://www.nbcboston.com/holidays/live-updates-rockefeller-center-tree-lighting-watch-time-performers-host-schedule/4058256/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch 2026 Rockefeller Christmas tree lighting for free tonight: Time, channel, free live stream",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-2026-rockefeller-christmas-tree-lighting-for-free-tonight-time-channel-free-live-stream.html",
+          "published_at": "2026-12-02T23:00:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "'Tyler Perry's Sistas' Season 10 'Coffee with His Cream' live stream: How to watch tonight's episode for free",
+          "url": "https://www.masslive.com/tv/2026/12/sistas-season-10-episode-20-how-to-watch-on-bet-tonight-for-free-without-cable.html",
+          "published_at": "2026-12-02T23:01:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Survivor 51\u2032 episode 11: How to watch free without cable tonight",
+          "url": "https://www.masslive.com/tv/2026/12/survivor-51-episode-11-how-to-watch-free-without-cable-tonight.html",
+          "published_at": "2026-12-02T23:05:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "76-foot Idaho spruce shines at annual Capitol Christmas tree lighting. See the moment it lit up",
+          "url": "https://www.wcvb.com/article/capitol-christmas-tree-lighting-2026/74594776",
+          "published_at": "2026-12-03T01:28:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
+          "url": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
+          "published_at": "2026-12-03T02:18:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston School Committee to vote tonight on closing 3 schools",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "michelle wu"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston School Committee to vote tonight on closing 3 schools",
+          "url": "https://www.nbcboston.com/news/local/boston-public-schools-closures-committee-vote/4057660/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Despite Wu\u2019s likely veto, Boston City Council approves plan for a School Committee with some elected members",
+          "url": "https://www.boston.com/news/local-news/2026/12/02/despite-wus-likely-veto-boston-city-council-approves-plan-for-a-school-committee-with-some-elected-members/",
+          "published_at": "2026-12-02T21:41:07Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Charlestown, East Boston schools face closure vote tonight",
+          "url": "https://www.wcvb.com/article/school-committee-weighs-closure-of-three-boston-schools/74592427",
+          "published_at": "2026-12-02T22:34:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston School Committee poised to vote on Charlestown High closure as protesters chant, \u2018shame on you\u2019",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/boston-school-committee-votes-charlestown-closure/",
+          "published_at": "2026-12-03T01:03:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "What police say about the human remains found after NH road rage crash",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "rhode island"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What police say about the human remains found after NH road rage crash",
+          "url": "https://www.nbcboston.com/news/local/lebanon-nh-claremont-skeleton-police-investigation/4057518/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Police found skeletal remains in a man\u2019s car during a DUI arrest. His daughter says he\u2019s not a serial killer, just \u2018an idiot.\u2019",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/skeletal-remains-sean-boutin-lebanon/",
+          "published_at": "2026-12-02T10:30:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "'I'm not Jeffrey Dahmer': Man says he found skeletal remains decades ago in trash bin",
+          "url": "https://www.wcvb.com/article/road-rage-skeletal-remains-exclusive-120226/74594841",
+          "published_at": "2026-12-03T01:18:13Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "19-year-old Rhode Island man dies after crashing car into woods off I-495 in Hopkinton, police say",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/hopkinton-i-495-highway-crash-driver-life-threatening-injuries/",
+          "published_at": "2026-12-03T01:25:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "250 pounds of methamphetamine seized in largest New England pure meth bust",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "250 pounds of methamphetamine seized in largest New England pure meth bust",
+          "url": "https://www.nbcboston.com/news/local/massachusetts-meth-bust-new-england-drugs/4058220/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal agents seize 250 pounds of crystal meth from Tewksbury storage unit, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/methamphetamine-seized-tewksbury/",
+          "published_at": "2026-12-02T22:18:48Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Largest meth seizure in New England history leads to federal charges",
+          "url": "https://www.wcvb.com/article/california-man-accused-in-largest-crystal-methamphetamine-bust-in-new-england-history/74594413",
+          "published_at": "2026-12-03T01:46:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.nbcboston.com/news/national-international/november-record-heat-climate-change/4058180/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.bostonglobe.com/2026/12/02/nation/november-heat-climate-change/",
+          "published_at": "2026-12-02T20:52:54Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
+          "published_at": "2026-12-02T22:23:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+      "score": 65,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-02T17:56:27Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+          "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
+          "published_at": "2026-12-02T17:56:27Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "published_at": "2026-12-02T21:08:30Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+          "url": "https://www.bostonglobe.com/2026/12/02/world/russian-attacks-cities-kyiv-kharkiv-kill-total-14-people-ukrainian-officials-say/",
+          "published_at": "2026-12-02T21:27:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+          "published_at": "2026-12-02T23:48:51Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T00:15:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+      "score": 55,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "NPR",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-02T05:04:02Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T05:04:02Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "published_at": "2026-12-02T10:22:26Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Kim Jong Un Heads Home After State Visit to China, Yonhap Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/kim-jong-un-heads-home-after-state-visit-to-china-yonhap-says",
+          "published_at": "2026-12-03T00:19:51Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Xi and Kim agree to deepen cooperation between China and North Korea",
+          "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
+          "published_at": "2026-12-03T00:22:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "MLB union head accuses owners of trying to bully players with lockout",
+      "score": 52,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T20:22:48Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB union head accuses owners of trying to bully players with lockout",
+          "url": "https://www.cbsnews.com/news/mlb-lockout-players-union-head-accuses-owners-bully/",
+          "published_at": "2026-12-02T20:22:48Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Hours after MLB starts lockout, union head vows players will not be bullied into salary cap",
+          "url": "https://www.pbs.org/newshour/nation/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap",
+          "published_at": "2026-12-02T22:34:53Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "MLB Players Association lists grievances against owners",
+          "url": "https://www.bostonglobe.com/2026/12/02/sports/mlb-mlbpa-lockout/",
+          "published_at": "2026-12-02T23:27:30Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Karl Ravech on the MLB lockout, owners' salary cap demands",
+          "url": "https://www.cbsnews.com/video/mlb-lockout-underway-over-salary-cap-dispute/",
+          "published_at": "2026-12-03T01:43:10Z"
+        }
+      ]
+    },
+    {
+      "headline": "How to watch New England Revolution vs. Philadelphia Union Game 3 for free tonight",
+      "score": 52,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass.",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T21:45:00Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch New England Revolution vs. Philadelphia Union Game 3 for free tonight",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-new-england-revolution-vs-philadelphia-for-free-tonight-mls-playoffs-game-3-start-time-preview.html",
+          "published_at": "2026-12-02T21:45:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch LAFC vs. St. Louis CITY MLS Playoff Game 3 live for free tonight",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-lafc-vs-st-louis-mls-playoffs-game-3-live-for-free-tonight-streaming-service-match-preview.html",
+          "published_at": "2026-12-02T22:17:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch San Jose Earthquakes vs. Houston Dynamo Game 3 for free tonight",
+          "url": "https://www.masslive.com/tv/2026/12/you-can-watch-san-jose-quakes-vs-houston-dynamo-game-3-for-free-tonight-heres-how.html",
+          "published_at": "2026-12-03T00:46:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "A late free kick provided a dramatic finish in the MLS Cup between New England and Philadelphia",
+          "url": "https://www.masslive.com/sports/2026/12/carles-gill-scores-heroic-free-kick-to-send-revolution-to-next-round-of-mls-cup.html",
+          "published_at": "2026-12-03T02:06:45Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Late Carles Gil free kick goal leads Revolution past Union in decisive Game 3 of first-round playoff series",
+          "url": "https://www.bostonglobe.com/2026/12/02/sports/revolution-union-game-3-score-playoffs/",
+          "published_at": "2026-12-03T02:09:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fiery car crash on I-495 in Mass. leaves driver with life-threatening injuries",
+      "score": 51,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T21:04:44Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Fiery car crash on I-495 in Mass. leaves driver with life-threatening injuries",
+          "url": "https://www.masslive.com/news/2026/12/driver-in-critical-condition-after-fiery-crash-into-wooded-median-on-i-495-in-hopkinton.html",
+          "published_at": "2026-12-02T21:04:44Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "3-car, rollover crash in Central Mass. leaves 2 injured",
+          "url": "https://www.masslive.com/centralmass/2026/12/3-car-rollover-crash-in-orange-leaves-2-injured.html",
+          "published_at": "2026-12-02T23:51:53Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "MSP: Driver, 19, dies after fiery I-495 crash in Hopkinton",
+          "url": "https://www.wcvb.com/article/fiery-crash-causing-delays-on-interstate-495-in-hopkinton-massachusetts/74587131",
+          "published_at": "2026-12-03T00:54:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Teen driver dies after fiery crash into wooded median on I-495 in Mass.",
+          "url": "https://www.masslive.com/news/2026/12/teen-driver-dies-after-fiery-crash-into-wooded-median-on-i-495-in-hopkinton.html",
+          "published_at": "2026-12-03T01:16:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Top Places to Work in Massachusetts 2026",
+      "score": 51,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T22:22:33Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Top Places to Work in Massachusetts 2026",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/top-places-2026/",
+          "published_at": "2026-12-02T22:22:33Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Vacation really matters \u2014 and four other lessons from winning companies on the Top Places to Work list",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/five-traits-winning-companies-2026/",
+          "published_at": "2026-12-02T23:30:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Top medium-size employers for Massachusetts 2026",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/best-midsize-employers-massachusetts-2026/",
+          "published_at": "2026-12-02T23:30:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Winchester Hospital rises to No. 1 spot on top largest companies list",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/winchester-hospital-leadership-patient-care/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nixon Peabody law firm ranks No. 1 on list of top large companies",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/nixon-peabody-inclusion-respect/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Leading Edge Real Estate sits atop list of top medium-size companies once again",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/leading-edge-real-estate-top-workplace/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "RapDev rises to No. 1 on the top small companies list",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/rapdev-top-small-workplace-massachusetts/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Top largest employers in Massachusetts for 2026",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/best-largest-employers-massachusetts-2026/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Top small employers in Massachusetts for 2026",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/best-small-employers-massachusetts-2026/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Top large employers in Massachusetts for 2026",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/best-large-employers-massachusetts-2026/",
+          "published_at": "2026-12-02T23:55:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Top Places to Work in Massachusetts for 2026: Explore the winners lists",
+          "url": "https://www.bostonglobe.com/2026/12/02/magazine/massachusetts-top-places-to-work-2026/",
+          "published_at": "2026-12-02T23:58:00Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "2027 recruiting class rankings: Miami holds top spot; Notre Dame, Georgia on rise",
+          "url": "https://www.espn.com/college-football/recruiting/story/_/id/48503376/2027-college-football-recruiting-class-rankings-top-teams-schools",
+          "published_at": "2026-12-03T01:39:12Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Miami lands No. 1 recruiting class in first for Hurricanes since 2008",
+          "url": "https://www.espn.com/college-football/story/_/id/50669667/miami-top-ranked-recruiting-class-first-2008",
+          "published_at": "2026-12-03T02:21:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man accused of attacking family members, setting aunt's house on fire in Brockton",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Man accused of attacking family members, setting aunt's house on fire in Brockton",
+          "url": "https://www.nbcboston.com/news/local/two-injured-in-early-morning-brockton-house-fire/4057697/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Brockton man charged with attempted murder for allegedly trapping relatives in home and setting it on fire",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/brockton-house-fire-arrest/",
+          "published_at": "2026-12-02T22:37:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Police investigate video showing Westborough students staging mock lynching",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Police investigate video showing Westborough students staging mock lynching",
+          "url": "https://www.nbcboston.com/news/local/westborough-ma-video-mock-lynching-investigation/4057938/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Police investigating video showing students holding noose around Black student's neck",
+          "url": "https://www.wcvb.com/article/westborough-high-noose-video-students/74592036",
+          "published_at": "2026-12-03T02:01:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "With no criminal charges, AG opens civil rights probe into death at South Bay jail",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "With no criminal charges, AG opens civil rights probe into death at South Bay jail",
+          "url": "https://www.nbcboston.com/news/local/ag-suffolk-da-to-provide-update-on-investigation-announce-actions-watch-live-at-1/4057718/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Jail faces civil rights probe, calls for modernization after detainee's death",
+          "url": "https://www.wcvb.com/article/suffolk-county-investigation-campbell-hayden-announcement/74589828",
+          "published_at": "2026-12-02T23:54:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ayanna Pressley released from hospital, expected to make full recovery",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ayanna Pressley released from hospital, expected to make full recovery",
+          "url": "https://www.nbcboston.com/news/local/ayanna-pressley-released-from-hospital-expected-to-make-a-full-recovery/4057757/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Rep. Ayanna Pressley released from hospital after treatment for severe hypertension",
+          "url": "https://abcnews.com/Politics/wireStory/rep-ayanna-pressley-hospitalized-after-debilitating-head-pain-138590366",
+          "published_at": "2026-12-02T18:58:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Beriont elected NH's secretary of state, sparking claims of partisanship",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics",
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Beriont elected NH's secretary of state, sparking claims of partisanship",
+          "url": "https://www.nbcboston.com/news/local/who-will-safeguard-the-nh-primary-vote-today-for-next-secretary-of-state/4057741/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat Beriont defeats Republican incumbent N.H. secretary of state",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/new-hampshire-secretary-of-state-race-beriont-defeats-scanlan/",
+          "published_at": "2026-12-02T20:31:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Police respond to report of armed person in MGH parking garage",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-02T06:30:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Police respond to report of armed person in MGH parking garage",
+          "url": "https://www.nbcboston.com/news/local/police-gun-armed-person-mass-general-hospital-parking-garage/4057811/",
+          "published_at": "2026-12-02T06:30:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man brandishes gun at MGH parking garage, police say",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/police-investigating-gunman-mgh-garage/",
+          "published_at": "2026-12-02T18:01:57Z"
+        }
+      ]
+    }
+  ]
+}
