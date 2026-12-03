@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "mode": "backfill-path retry (scheduled backup run, prepared 00:21 Boston time Dec 3); brief saved for reuse, art not drawn because the run exceeded its time limit",
+  "prepared_at": "2026-12-03T06:45:00Z",
+  "candidates_considered": 25,
+  "rationale": "The Supreme Court's oral arguments on state AR-15-style rifle bans are a discrete, confirmed national event (score 166; 9 US outlets, 8 front pages incl. the Boston Globe and WCVB, with a Connecticut link for New England). The top-scored cluster, lawmakers' accounts of Nvidia CEO Jensen Huang's closed-door testimony, rests largely on characterisations and allegations, so it was set aside. Facts come from CBS News and ABC News, two independent newsrooms, both read in full.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Supreme Court hears arguments on state AR-15-style rifle bans",
+      "facts": [
+        "On Wednesday, Dec. 2, the Supreme Court heard more than two hours of oral arguments on whether Connecticut and Cook County/Illinois may ban AR-15s and similar semiautomatic rifles (CBS, ABC).",
+        "Lower courts had upheld the bans (ABC).",
+        "The justices appeared divided: Thomas and Alito seemed likely to strike the bans, Sotomayor and Jackson to uphold them, with Roberts and Barrett probing both sides (CBS); ABC reported a conservative majority appeared likely to strike the bans.",
+        "Several justices were skeptical that a gun's popularity ('common use') alone should decide the question; Barrett suggested states could still heavily regulate such rifles (CBS, ABC).",
+        "Demonstrators supporting the bans rallied outside the court (ABC, AP photo caption)."
+      ],
+      "people": [],
+      "visual_notes": "No likenesses of justices. Supreme Court facade, nine empty high-backed chairs at the bench, a symbolic balance; small unnamed demonstrators outside with blank placards only. No text, no invented signs, no outcome implied (no ruling yet).",
+      "confidence": "high for the arguments and the split; outcome unknown (decision expected later).",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "title": "Supreme Court appears closely split on AR-15 bans",
+          "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/",
+          "published_at": "2026-12-02T19:34:00Z",
+          "checked_at": "2026-12-03T05:40:00Z",
+          "checked": "full article; page datePublished 2026-12-02T14:34:00-0500"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "title": "Supreme Court's conservative majority appears likely to strike bans on AR-15 assault-style guns",
+          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+          "published_at": "2026-12-02T20:36:25Z",
+          "checked_at": "2026-12-03T05:40:00Z",
+          "checked": "full article; page datePublished 2026-12-02T20:36:25Z"
+        }
+      ]
+    }
+  ]
+}

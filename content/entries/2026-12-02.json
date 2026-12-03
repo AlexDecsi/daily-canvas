@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
   "status": "pending",
-  "reason": "Run exceeded 45-min limit: article fetches timed out (~28 min); only 1 of 2 independent sources (CBS) read for focal story (Supreme Court AR-15 ban arguments). Retry as backfill.",
-  "recorded_at": "2026-12-03T04:09:40.706502Z"
+  "reason": "Run exceeded 45-min limit again (tool calls stalled; ~80 min wall clock). Verified brief saved (CBS + ABC, SCOTUS AR-15 arguments); art not drawn. Retry as backfill.",
+  "recorded_at": "2026-12-03T06:43:31.709838Z"
 }
