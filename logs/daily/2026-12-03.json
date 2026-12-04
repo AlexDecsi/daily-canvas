@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "runs": [
+    {
+      "started_at": "2026-12-04T02:14:42.875900Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-04T02:14:42.875904Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-04T02:14:48.882042Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-04T02:14:49.016040Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-04T02:18:25.780189Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-04T02:18:25.780111Z",
+      "link_checks": [
+        {
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee"
+      ],
+      "usage": {
+        "article_reads": 2,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 5
+      }
+    }
+  ]
+}

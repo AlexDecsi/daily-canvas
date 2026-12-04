@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "published_at": "2026-12-04T02:18:25.508975Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Jensen Huang faces the Senate",
+  "caption": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee on Thursday, questioned for about three hours by senators of both parties. For the first time, he acknowledged that Nvidia's advanced AI chips had been smuggled into China, saying the diversion happened further down the supply chain. Senators also pressed him on his affair with a former executive of a customer that U.S. officials link to Chinese intelligence.",
+  "stories": [
+    {
+      "name": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee",
+      "role": "focal",
+      "facts": [
+        "On Thursday, Dec. 3, Nvidia CEO Jensen Huang testified publicly before the Senate Banking Committee, in a hearing NPR describes as roughly three hours and NBC as more than three hours (NPR, NBC).",
+        "Senators from both parties questioned him sharply about how Nvidia's advanced AI chips reached China and about his judgement (NPR, NBC).",
+        "Huang publicly acknowledged for the first time that Nvidia's chips had been smuggled into China, something he had long denied; he said the diversion happened further down the supply chain, past Nvidia's customers (NPR, NBC).",
+        "He was also questioned about his affair with Alice Huang, a former executive at Megaspeed, an Nvidia customer that U.S. officials say had contact with Chinese intelligence and that is suspected of smuggling chips; he said he did not believe she was an intelligence asset (NPR, NBC).",
+        "He said he had not disclosed the relationship on his security-clearance form, on his attorneys' advice (NBC)."
+      ],
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+          "published_at": "2026-12-03T19:17:02Z"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "6 takeaways from the Senate's fiery hearing with Nvidia CEO Jensen Huang",
+          "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+          "published_at": "2026-12-03T22:50:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-03.svg",
+    "format": "svg",
+    "alt": "Editorial illustration of a Senate hearing room seen from the public seats. Nvidia CEO Jensen Huang, shown from behind with swept grey-and-black hair and a dark jacket, sits alone at a green witness table with a microphone under a cone of light. A towering curved wooden dais of faceless senators leans over him, two speaking into microphones. Press photographers' flashes pop in the well, aides sit behind him, and a glowing green circuit pattern converging on a microchip covers the wall above, symbolizing the AI chips at issue.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

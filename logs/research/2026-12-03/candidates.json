@@ -1,0 +1,1850 @@
+{
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-04T02:14:48.859134Z",
+  "items_considered": 596,
+  "candidates": [
+    {
+      "headline": "Nvidia CEO Jensen Huang testifies to Senate committee",
+      "score": 237,
+      "signals": {
+        "us_outlets": 14,
+        "intl_outlets": 2,
+        "front_pages": 11,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "MassLive",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T10:00:00Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "published_at": "2026-12-03T10:00:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Jensen Huang\u2019s public testimony may be the most serious congressional hearing in years. This is what\u2019s at stake.",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/jensen-huang-senate-elizabeth-warren/",
+          "published_at": "2026-12-03T10:00:00Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T10:18:30Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch live: Nvidia CEO Jensen Huang publicly testifies before Congress",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-ceo-jensen-huang-testimony-watch-live/",
+          "published_at": "2026-12-03T15:21:46Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Senator Warren came out swinging on Nvidia CEO Jensen Huang. This is what she said.",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/elizabeth-warren-jensen-huang-lying/",
+          "published_at": "2026-12-03T16:24:55Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T17:17:29Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T17:36:02Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+          "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+          "published_at": "2026-12-03T17:40:15Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+          "url": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled",
+          "published_at": "2026-12-03T18:13:09Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Presses Huang on Finding That CEO Not a Security Risk",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/warren-presses-huang-on-us-finding-that-ceo-not-a-security-risk",
+          "published_at": "2026-12-03T18:55:08Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+          "published_at": "2026-12-03T19:17:02Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO's contentious Senate hearing in three minutes \u2013 video",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+          "published_at": "2026-12-03T19:32:26Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Jensen Huang faced a bipartisan grilling over national security and affair. Here\u2019s how it unfolded.",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+          "published_at": "2026-12-03T19:38:13Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Kennedy asks Jensen Huang about 'red flags' he missed with Alice Huang",
+          "url": "https://www.nbcnews.com/video/kennedy-asks-jensen-huang-about-red-flags-he-missed-with-alice-huang-274601541806",
+          "published_at": "2026-12-03T19:57:34Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
+          "published_at": "2026-12-03T20:01:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "3 takeaways from Nvidia CEO Jensen Huang\u2019s Senate hearing",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/elizabeth-warren-jensen-huang-republicans/",
+          "published_at": "2026-12-03T20:28:37Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Top tech investor Dan Ives talks questions Nvidia CEO Jensen Huang still needs to answer",
+          "url": "https://www.cnbc.com/video/2026/12/03/top-tech-investor-dan-ives-talks-questions-nvidia-ceo-jensen-huang-still-needs-to-answer.html",
+          "published_at": "2026-12-03T20:30:50Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Jensen Huang Faces Public Scolding at Senate Hearing",
+          "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+          "published_at": "2026-12-03T20:49:07Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren pins Nvidia CEO between his own answers and Trump's claims on chip smuggling",
+          "url": "https://www.masslive.com/politics/2026/12/whos-telling-the-truth-you-or-donald-trump-warren-grills-nvidias-huang-on-chip-smuggling.html",
+          "published_at": "2026-12-03T21:11:10Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang accused of having \u2018sold out\u2019 US during tense Senate hearing",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+          "published_at": "2026-12-03T21:54:11Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+          "published_at": "2026-12-03T22:08:09Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
+          "url": "https://www.cbsnews.com/video/lawmakers-fell-short-questioning-jensen-huang-tech-writer-says/",
+          "published_at": "2026-12-03T22:22:00Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Big Take: Jensen Huang\u2019s Senate Hearing Was Just a Warning Shot",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/jensen-huang-s-senate-hearing-was-just-a-warning-shot-video",
+          "published_at": "2026-12-03T22:28:55Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.cbsnews.com/video/recapping-nvidia-ceo-jensen-huangs-senate-testimony/",
+          "published_at": "2026-12-03T22:35:00Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang Testimony Analysis",
+          "url": "https://www.cnbc.com/jensen-huang-testimony-analysis/",
+          "published_at": "2026-12-03T22:37:36Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Senators Grilled Jensen Huang on Nvidia Supply Chain, National Security, Conduct",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/senators-grilled-jensen-huang-on-nvidia-supply-chain-national-security-conduct",
+          "published_at": "2026-12-03T22:37:49Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Signals That His Support for Nvidia\u2019s Jensen Huang Has Its Limits",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+          "published_at": "2026-12-03T22:41:23Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+          "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+          "published_at": "2026-12-03T22:43:33Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang testimony: Fact-checking his comments about the company\u2019s AI chips going to China",
+          "url": "https://www.wcvb.com/article/jensen-huang-testimony-fact-check/74605452",
+          "published_at": "2026-12-03T22:47:00Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "6 takeaways from the Senate\u2019s fiery hearing with Nvidia CEO Jensen Huang",
+          "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+          "published_at": "2026-12-03T22:50:00Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang Addresses Affairs, AI Chips in Bruising Senate Hearing",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/huang-addresses-affairs-ai-chips-in-senate-hearing-video",
+          "published_at": "2026-12-03T22:53:01Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T22:57:43Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Top Democrats promise tense hearing with Jensen Huang is \u2018just the start\u2019",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+          "published_at": "2026-12-03T22:58:59Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang endures brutal hearing: 5 takeaways",
+          "url": "https://thehill.com/policy/technology/6258367-nvidia-ceo-huang-senate-hearing-takeaways/",
+          "published_at": "2026-12-03T22:59:39Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T23:02:31Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Bloomberg Businessweek Daily Podcast: Huang\u2019s Senate Testimony",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/businessweek-daily-podcast-huang-s-senate-testimony-video",
+          "published_at": "2026-12-03T23:05:30Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+          "published_at": "2026-12-03T23:28:51Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "NVIDIA CEO Jensen Huang gets bipartisan grilling on Capitol Hill",
+          "url": "https://www.nbcnews.com/nightly-news/video/nvidia-ceo-jensen-huang-gets-bipartisan-grilling-on-capitol-hill-274623045544",
+          "published_at": "2026-12-03T23:44:46Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+          "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+          "published_at": "2026-12-03T23:50:33Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+          "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+          "published_at": "2026-12-03T23:55:55Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang faces intense, dramatic grilling by both sides on Capitol Hill",
+          "url": "https://www.cbsnews.com/video/jensen-huang-faces-intense-dramatic-grilling-both-sides-capitol-hill/",
+          "published_at": "2026-12-04T00:16:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump reacts as Jensen Huang faces bipartisan grilling on Capitol Hill",
+          "url": "https://www.cbsnews.com/video/trump-reacts-as-jensen-huang-faces-bipartisan-grilling-on-capitol-hill/",
+          "published_at": "2026-12-04T00:18:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump weighs in on Huang's hearing",
+          "url": "https://www.cbsnews.com/video/trump-on-huangs-hearing/",
+          "published_at": "2026-12-04T00:18:49Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers Grill Nvidia\u2019s Huang on Naivety, Credibility",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/lawmakers-grill-nvidia-s-huang-on-naivety-credibility-video",
+          "published_at": "2026-12-04T00:20:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "5 major takeaways from Jensen Huang's Senate testimony today",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+          "published_at": "2026-12-04T00:23:19Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: The most intense moments from Jensen Huang's Senate testimony",
+          "url": "https://www.cbsnews.com/video/watch-the-most-intense-moments-from-jensen-huangs-senate-testimony/",
+          "published_at": "2026-12-04T00:27:23Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the \u2018whole story\u2019 after fiery hearing",
+          "url": "https://www.foxnews.com/media/sen-tim-scott-accuses-nvidia-jensen-huang-not-telling-whole-story-fiery-hearing",
+          "published_at": "2026-12-04T00:52:12Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Elizabeth Warren says Jensen Huang \u2018lied to Congress\u2019 and \u2018that is a felony\u2019 after senators grill Nvidia CEO \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "published_at": "2026-12-04T01:01:08Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+          "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
+          "published_at": "2026-12-04T01:09:34Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "How leaks in Nvidia's supply chain may have caused AI chips to end up in China",
+          "url": "https://www.cbsnews.com/video/how-leaks-in-nvidias-supply-chain-could-have-caused-ai-chips-to-end-up-in-china/",
+          "published_at": "2026-12-04T01:12:24Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he could 'very easily' change his mind on Jensen Huang",
+          "url": "https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085",
+          "published_at": "2026-12-04T01:18:42Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Legal expert on government's role in Nvidia scandal, whether Jensen Huang broke any laws",
+          "url": "https://www.cbsnews.com/video/legal-expert-trump-huang-national-security/",
+          "published_at": "2026-12-04T01:26:27Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's governance under scrutiny amid Jensen Huang's Senate testimony",
+          "url": "https://www.cbsnews.com/video/huang-admits-he-should-have-been-more-careful-amid-criticism-from-senators/",
+          "published_at": "2026-12-04T01:38:39Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "The Key Moment in Jensen Huang\u2019s Senate Testimony",
+          "url": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
+          "published_at": "2026-12-04T01:46:45Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia\u2019s CEO",
+          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+          "published_at": "2026-12-04T01:51:18Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+          "published_at": "2026-12-04T01:57:58Z"
+        }
+      ]
+    },
+    {
+      "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+      "score": 111,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "Fox News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-03T06:48:42Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "published_at": "2026-12-03T06:48:42Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T14:55:41Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "No 10 says UK has \u2018some of strongest defences in world\u2019 after tech giants\u2019 encryption warning; Bitcoin tumbles most in four years \u2013 as it happened",
+          "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+          "published_at": "2026-12-03T15:11:44Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+          "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+          "published_at": "2026-12-03T17:26:50Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+          "url": "https://www.bostonglobe.com/2026/12/03/business/us-tech-companies-upgrade-encryption/",
+          "published_at": "2026-12-03T17:32:13Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "NSA urges tech industry to prep for \"post-quantum\" security threats",
+          "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+          "published_at": "2026-12-03T20:34:18Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Tech and government urge action amid AI cybersecurity and encryption concerns",
+          "url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949",
+          "published_at": "2026-12-03T22:52:26Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+          "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+          "published_at": "2026-12-03T23:40:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Von Miller still has 'some gas left in the tank' after joining Giants from rival Cowboys",
+          "url": "https://www.foxnews.com/outkick-sports/von-miller-gas-left-tank-joining-giants-rival-cowboys",
+          "published_at": "2026-12-04T01:52:04Z"
+        }
+      ]
+    },
+    {
+      "headline": "Democrat flips Finstad's Minnesota House seat",
+      "score": 108,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 0,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NBC News",
+        "Politico",
+        "The Boston Globe",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T00:26:14Z",
+      "reports": [
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat flips Finstad's Minnesota House seat",
+          "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/",
+          "published_at": "2026-12-04T00:26:14Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat wins after House recount in Minnesota, pushing the party\u2019s majority to 260 seats",
+          "url": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+          "published_at": "2026-12-04T00:58:19Z"
+        },
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesota\u2019s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+          "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+          "published_at": "2026-12-04T01:06:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/jake-johnson-minnesota-house-recount/",
+          "published_at": "2026-12-04T01:34:27Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat Jake Johnson wins Minnesota US House district following recount",
+          "url": "https://abcnews.com/Politics/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652833",
+          "published_at": "2026-12-04T01:42:40Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+          "url": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
+          "published_at": "2026-12-04T02:01:27Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
+          "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+          "published_at": "2026-12-04T02:02:28Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+          "published_at": "2026-12-04T02:06:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "A crucial player in debate over bipartisan energy permitting reform bill, Senator Whitehouse has his Ted Kennedy moment",
+      "score": 102,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T15:02:22Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A crucial player in debate over bipartisan energy permitting reform bill, Senator Whitehouse has his Ted Kennedy moment",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/senator-whitehouse-key-role-energy-infrastructure-bill-ri/",
+          "published_at": "2026-12-03T15:02:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs bipartisan bill aimed at boosting energy projects",
+          "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+          "published_at": "2026-12-03T20:10:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about the bipartisan permitting reform law",
+          "url": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
+          "published_at": "2026-12-03T20:16:15Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+          "published_at": "2026-12-03T20:33:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5t in investment",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/trump-permitting-bill-energy-projects/",
+          "published_at": "2026-12-03T20:34:22Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
+          "published_at": "2026-12-03T20:36:48Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+          "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+          "published_at": "2026-12-03T20:59:41Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
+          "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
+          "published_at": "2026-12-03T22:11:33Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs energy bill aimed at lowering electricity costs",
+          "url": "https://www.wcvb.com/article/trump-energy-bill-electricity-costs/74604627",
+          "published_at": "2026-12-03T22:12:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Washington judge orders pause on enforcement of sex-verification law for girls\u2019 sports",
+      "score": 100,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T23:43:50Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Washington judge orders pause on enforcement of sex-verification law for girls\u2019 sports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+          "published_at": "2026-12-03T23:43:50Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Washington judge blocks enforcement of voter-approved ban on transgender girls in school sports",
+          "url": "https://www.wcvb.com/article/washington-transgender-athletes-ban-hearing/74603372",
+          "published_at": "2026-12-03T23:51:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Seattle judge blocks Initiative 638, keeping transgender athletes eligible for Washington girls' sports",
+          "url": "https://www.foxnews.com/outkick-sports/seattle-judge-blocks-initiative-638-keeping-transgender-athletes-eligible-washington-girls-sports",
+          "published_at": "2026-12-04T00:00:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/transgender-girls-sports-washington/",
+          "published_at": "2026-12-04T00:12:10Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Washington judge halts new ban on transgender girls from girls school sports",
+          "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+          "published_at": "2026-12-04T00:27:56Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge Blocks Washington State\u2019s Transgender Sports Ban for Now",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+          "published_at": "2026-12-04T00:50:48Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Washington judge pauses state ban on transgender athletes in girls\u2019 sports at last minute",
+          "url": "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+          "published_at": "2026-12-04T01:29:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+      "score": 77,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "MassLive",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-03T21:04:12Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/trump-pardons-drug-charges-clean-air-act/",
+          "published_at": "2026-12-03T21:04:12Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump issues more than 60 pardons and commutations",
+          "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+          "published_at": "2026-12-03T21:40:00Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Signs 63 Pardons, Commutations in Flex of Clemency Powers",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-63-pardons-commutations-in-flex-of-clemency-powers",
+          "published_at": "2026-12-03T21:41:14Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump grants pardons and commutations to more than 60 people",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
+          "published_at": "2026-12-03T22:15:05Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump roasted for massive new wave of pardons and commutations: \u2018Including Huang?\u2019",
+          "url": "https://www.masslive.com/politics/2026/12/trump-roasted-for-massive-new-wave-of-pardons-and-commutations-including-huang.html",
+          "published_at": "2026-12-03T23:00:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Pardons Clean Air Act Violators, Drug Offenders",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html",
+          "published_at": "2026-12-03T23:39:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "score": 71,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "maine"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "NPR",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-03T21:55:01Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+          "published_at": "2026-12-03T21:55:01Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "GOP-friendly state Supreme Court map in Mississippi heads to governor's desk for signature",
+          "url": "https://thehill.com/homenews/state-watch/6258292-mississippi-legislature-approves-new-map/",
+          "published_at": "2026-12-03T22:31:21Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+          "published_at": "2026-12-03T23:01:49Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Mississippi lawmakers approve new state Supreme Court voting districts",
+          "url": "https://abcnews.com/Politics/wireStory/mississippi-lawmakers-approve-new-state-supreme-court-voting-138649279",
+          "published_at": "2026-12-04T01:51:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fort Hood shooter to be executed Saturday, Army says",
+      "score": 69,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T14:03:29Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooter to be executed Saturday, Army says",
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+          "published_at": "2026-12-03T14:03:29Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "The Army\u2019s plans for Fort Hood shooter Nidal Hasan\u2019s firing squad execution remain shrouded",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/armys-plans-fort-hood-shooter-nidal-hasans-firing-squad-execution-remain-shrouded/",
+          "published_at": "2026-12-03T22:32:51Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "The US Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded",
+          "url": "https://www.wcvb.com/article/nidal-hasan-firing-squad-execution-army-secrecy/74605358",
+          "published_at": "2026-12-03T22:58:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooter set to be executed by firing squad Saturday",
+          "url": "https://www.cbsnews.com/video/fort-hood-shooter-set-to-be-executed-by-firing-squad-saturday/",
+          "published_at": "2026-12-03T23:21:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
+          "published_at": "2026-12-03T23:45:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "3 tips for making your Christmas tree last through the holiday season, from Massachusetts' top agricultural official",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "WBUR",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T12:18:39Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "3 tips for making your Christmas tree last through the holiday season, from Massachusetts' top agricultural official",
+          "url": "https://www.wbur.org/news/2026/12/03/massachusetts-christmas-tree-farm-tips",
+          "published_at": "2026-12-03T12:18:39Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump to light the National Christmas Tree, celebrating a Washington holiday tradition",
+          "url": "https://abcnews.com/Lifestyle/wireStory/trump-light-national-christmas-tree-celebrating-washington-holiday-138642489",
+          "published_at": "2026-12-03T19:14:27Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump to light the National Christmas Tree, celebrating a Washington holiday tradition",
+          "url": "https://www.wcvb.com/article/trump-light-national-christmas-tree-washington-dc/74605072",
+          "published_at": "2026-12-03T21:56:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trumps light the National Christmas Tree, celebrating a Washington holiday tradition",
+          "url": "https://www.wcvb.com/article/trump-national-christmas-tree-lighting-washington-dc/74606030",
+          "published_at": "2026-12-04T00:47:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
+      "score": 56,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-03T17:37:19Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
+          "url": "https://www.pbs.org/newshour/health/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-gallup-poll-finds",
+          "published_at": "2026-12-03T17:37:19Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "One in three Americans have skipped medical care due to costs, survey finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
+          "published_at": "2026-12-03T20:39:10Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new Gallup poll finds",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/medical-care-gallup-poll/",
+          "published_at": "2026-12-03T20:44:49Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new Gallup poll finds",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/medical-care-costs-gallup-poll/",
+          "published_at": "2026-12-03T22:14:15Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "1 in 3 Americans skip medical care because of costs, survey finds",
+          "url": "https://www.cbsnews.com/news/health-care-costs-gallup-west-health-survey/",
+          "published_at": "2026-12-03T22:54:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-03T17:51:07Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
+          "url": "https://www.pbs.org/newshour/world/vatican-finds-that-many-nuns-and-friars-in-religious-orders-have-been-abused-by-superiors",
+          "published_at": "2026-12-03T17:51:07Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+          "published_at": "2026-12-03T20:21:11Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Vatican finds \u2018exploding\u2019 caseload of nuns and friars in religious orders abused by superiors",
+          "url": "https://www.bostonglobe.com/2026/12/03/world/vatican-finds-exploding-caseload-nuns-friars-religious-orders-abused-by-superiors/",
+          "published_at": "2026-12-03T21:33:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Dozens of bears tortured and killed by father and sons in North Carolina: Prosecutors",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "NBC News",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T19:33:55Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Dozens of bears tortured and killed by father and sons in North Carolina: Prosecutors",
+          "url": "https://abcnews.com/US/wireStory/dozens-bears-tortured-killed-father-sons-north-carolina-138644025",
+          "published_at": "2026-12-03T19:33:55Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Father and two adult sons accused of torturing and killing dozens of bears in North Carolina",
+          "url": "https://www.wcvb.com/article/north-carolina-men-charged-illegal-black-bear-killings/74605295",
+          "published_at": "2026-12-03T23:44:00Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "North Carolina father and sons accused of luring and illegally killing dozens of bears",
+          "url": "https://www.nbcnews.com/news/us-news/north-carolina-father-sons-accused-luring-illegally-killing-dozens-bla-rcna612735",
+          "published_at": "2026-12-04T00:48:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Needham residents ordered to shelter in place amid armed search",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-03T21:08:11Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Needham residents ordered to shelter in place amid armed search",
+          "url": "https://www.masslive.com/news/2026/12/needham-residents-schools-shelter-in-place-as-police-search-for-armed-person.html",
+          "published_at": "2026-12-03T21:08:11Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Needham shelter-in-place lifted after armed person located",
+          "url": "https://www.masslive.com/news/2026/12/shelter-in-place-orders-for-needham-schools-residents-lifted-by-police.html",
+          "published_at": "2026-12-03T21:30:01Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Police lift shelter-in-place in Needham, determine juvenile had fake weapon, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/needham-shelter-in-place/",
+          "published_at": "2026-12-03T22:40:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston School Committee votes to close three schools, despite protests from students and staff",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "michelle wu"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T11:51:56Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston School Committee votes to close three schools, despite protests from students and staff",
+          "url": "https://www.wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
+          "published_at": "2026-12-03T11:51:56Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Mayor Michelle Wu signals opposition to hybrid school committee",
+          "url": "https://www.wcvb.com/article/boston-mayor-michelle-wu-signals-opposition-to-hybrid-school-committee/74605705",
+          "published_at": "2026-12-04T00:01:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Where I\u2019m from keeps where I am in perspective\u2019: Michael Curry tapped to lead Boston Foundation",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-03T15:00:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Where I\u2019m from keeps where I am in perspective\u2019: Michael Curry tapped to lead Boston Foundation",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/boston-foundation-new-president-michael-curry/",
+          "published_at": "2026-12-03T15:00:00Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Foundation names Michael Curry as next president",
+          "url": "https://www.wbur.org/news/2026/12/03/boston-foundation-michael-curry-president-pelton-grogan",
+          "published_at": "2026-12-03T15:00:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Brockton man accused of opening fire on driver in apparently random attack ordered held without bail",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T17:17:19Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Brockton man accused of opening fire on driver in apparently random attack ordered held without bail",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/norwood-shooting-suspect/",
+          "published_at": "2026-12-03T17:17:19Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Man accused in random shooting just dropped off infant, police report says",
+          "url": "https://www.wcvb.com/article/norwood-shooting-suspect-dropped-off-baby/74604866",
+          "published_at": "2026-12-03T21:59:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "83-year-old woman fatally struck by driver in Peabody, officials say",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T21:09:56Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "83-year-old woman fatally struck by driver in Peabody, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/peabody-fatal-crash-83-year-old-pedestrian-killed/",
+          "published_at": "2026-12-03T21:09:56Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "DA identifies woman struck and killed by SUV in Peabody",
+          "url": "https://www.wcvb.com/article/serious-crash-peabody-lynn-county-street-traffic-delays/74592658",
+          "published_at": "2026-12-03T22:31:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man gets new trial in murder case linked to 1995 police beating of BPD Commissioner Michael Cox",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T21:41:03Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man gets new trial in murder case linked to 1995 police beating of BPD Commissioner Michael Cox",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/new-trial-murder-case-michael-cox-beating/",
+          "published_at": "2026-12-03T21:41:03Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston police ask for help identifying man in hospital harassment case",
+          "url": "https://www.wcvb.com/article/boston-police-childrens-hospital-harassment-suspect/74604300",
+          "published_at": "2026-12-03T23:19:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "64-year-old woman dressed as elf arrested for OUI on Cape",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "cape cod",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T22:15:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "64-year-old woman dressed as elf arrested for OUI on Cape",
+          "url": "https://www.wcvb.com/article/64-year-old-woman-dressed-as-an-elf-arrested-for-oui-on-cape-cod/74604196",
+          "published_at": "2026-12-03T22:15:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman, 64, dressed as an elf, arrested for OUI after holiday stroll on Cape Cod, police say",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/elf-costume-drunk-driving-cape-cod-barnstable/",
+          "published_at": "2026-12-04T01:46:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Bruins visit children\u2019s hospitals for holiday cheer",
+      "score": 43,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "bruins"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-03T22:22:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Bruins visit children\u2019s hospitals for holiday cheer",
+          "url": "https://www.wcvb.com/article/bruins-visit-childrens-hospitals-boston-holiday-cheer/74604939",
+          "published_at": "2026-12-03T22:22:00Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Bruins bring holiday cheer to local hospitals with annual toy delivery event",
+          "url": "https://www.boston.com/sports/boston-bruins/2026/12/03/boston-bruins-nhl-hockey-christmas-hospitals-children/",
+          "published_at": "2026-12-04T00:59:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "California AG Blasts Death Penalty Laws He\u2019s Bound to Defend",
+      "score": 39,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-03T19:29:18Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "California AG Blasts Death Penalty Laws He\u2019s Bound to Defend",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/california-ag-says-state-s-use-of-death-penalty-unconstitutional",
+          "published_at": "2026-12-03T19:29:18Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "California\u2019s attorney general won\u2019t defend state\u2019s death penalty law",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/californias-attorney-general-wont-defend-states-death-penalty-law/",
+          "published_at": "2026-12-03T23:45:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "California\u2019s Attorney General Won\u2019t Defend the State\u2019s Death Penalty Law",
+          "url": "https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html",
+          "published_at": "2026-12-04T00:05:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "US plans to send 500 international troops to Gaza \u2013 with no winter relief for Palestinians",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-03T20:06:58Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US plans to send 500 international troops to Gaza \u2013 with no winter relief for Palestinians",
+          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+          "published_at": "2026-12-03T20:06:58Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+          "published_at": "2026-12-03T20:55:17Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/mideast-gaza-us-troops/",
+          "published_at": "2026-12-03T21:31:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "Russian embassy demands \u2018immediate release\u2019 of journalist in ICE custody",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-03T20:12:48Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Russian embassy demands \u2018immediate release\u2019 of journalist in ICE custody",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+          "published_at": "2026-12-03T20:12:48Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge orders immediate release of Princeton student detained by ICE",
+          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+          "published_at": "2026-12-04T01:47:53Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Moscow demands journalist\u2019s release from ICE custody. DHS says he shouldn\u2019t have been admitted to U.S.",
+          "url": "https://www.nbcnews.com/world/russia/moscow-demands-journalists-release-ice-custody-dhs-says-shouldnt-admit-rcna612744",
+          "published_at": "2026-12-04T02:05:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NPR",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-03T16:20:55Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
+          "url": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+          "published_at": "2026-12-03T16:20:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Adrienne Kennedy has died. Her fierce plays challenged audiences.",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/adrienne-kennedy-has-died-her-fierce-plays-challenged-audiences/",
+          "published_at": "2026-12-03T19:46:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-03T17:18:02Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+          "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+          "published_at": "2026-12-03T17:18:02Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+          "url": "https://www.bostonglobe.com/2026/12/03/business/us-unemployment-claims-tumble-181000-lowest-since-1969-layoffs-remain-scarce/",
+          "published_at": "2026-12-04T00:19:57Z"
+        }
+      ]
+    }
+  ]
+}

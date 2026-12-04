@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-04T02:25:00Z",
+  "candidates_considered": 25,
+  "rationale": "Nvidia CEO Jensen Huang's first public Senate testimony is by far the top-ranked cluster (score 237; 14 US outlets, 11 front pages including NPR, NBC, NYT, CBS, PBS and the Boston Globe, with a Massachusetts angle through Sen. Elizabeth Warren's questioning). It is a discrete, confirmed national event. Set aside: the tech companies' encryption warning (a statement, less coverage), the Minnesota House recount result (reported after the Boston-day evening, narrower), Trump signing the permitting-reform bill (solid, but would crowd a hearing-room picture), the Washington sports-law ruling and the Supreme Court vaccine ruling (fewer outlets). Facts come from NPR's and NBC News's own reporters, two independent newsrooms. Allegations about Alice Huang and Chinese intelligence are attributed, not drawn.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee",
+      "facts": [
+        "On Thursday, Dec. 3, Nvidia CEO Jensen Huang testified publicly before the Senate Banking Committee, in a hearing NPR describes as roughly three hours and NBC as more than three hours (NPR, NBC).",
+        "Senators from both parties questioned him sharply about how Nvidia's advanced AI chips reached China and about his judgement (NPR, NBC).",
+        "Huang publicly acknowledged for the first time that Nvidia's chips had been smuggled into China, something he had long denied; he said the diversion happened further down the supply chain, past Nvidia's customers (NPR, NBC).",
+        "He was also questioned about his affair with Alice Huang, a former executive at Megaspeed, an Nvidia customer that U.S. officials say had contact with Chinese intelligence and that is suspected of smuggling chips; he said he did not believe she was an intelligence asset (NPR, NBC).",
+        "He said he had not disclosed the relationship on his security-clearance form, on his attorneys' advice (NBC)."
+      ],
+      "people": [
+        {
+          "name": "Jensen Huang",
+          "public_figure": true,
+          "verified_action": "Seated at the witness table of a Senate committee hearing room, answering senators' questions into a microphone (NPR, NBC; NPR and NBC photo captions show him testifying at the Senate Banking Committee hearing). Drawn as a small editorial caricature from documented traits only (short swept-back grey-and-black hair, dark jacket); no text, no quote."
+        }
+      ],
+      "visual_notes": "Low view from the floor of a Senate hearing room: a towering curved wooden dais with a row of generic, faceless senators (no likenesses) leaning over microphones; far below, the small lone witness at a green-baize witness table under a cone of light. Press photographers crouch in the well with flashes. A few generic people seated in the rows behind the witness. Symbolic layer, clearly illustrative: the wood-panelled wall behind the dais carries a huge glowing circuit-trace pattern converging on a chip shape, for the AI-chip subject. No names, nameplates, text, logos, flags with text, or invented signs.",
+      "confidence": "high: hearing, committee, duration, bipartisan questioning, the smuggling acknowledgement and the affair questions are reported independently by NPR and NBC News.",
+      "sources": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+          "published_at": "2026-12-03T19:17:02Z",
+          "checked_at": "2026-12-04T02:15:00Z",
+          "checked": "article text (NPR); page shows December 3, 2026 2:17 PM ET"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "title": "6 takeaways from the Senate's fiery hearing with Nvidia CEO Jensen Huang",
+          "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+          "published_at": "2026-12-03T22:50:00Z",
+          "checked_at": "2026-12-04T02:15:00Z",
+          "checked": "full article (Rob Wile and Jared Perlo, NBC News); page shows Dec. 3, 2026, 5:50 PM EST"
+        }
+      ]
+    }
+  ]
+}
