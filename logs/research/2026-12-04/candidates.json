@@ -1,0 +1,2191 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-05T02:24:19.875508Z",
+  "items_considered": 601,
+  "candidates": [
+    {
+      "headline": "Ex-Trump adviser John Bolton sentenced to 6 months in prison",
+      "score": 190,
+      "signals": {
+        "us_outlets": 12,
+        "intl_outlets": 2,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Trump adviser John Bolton sentenced to 6 months in prison",
+          "url": "https://www.nbcboston.com/news/national-international/ex-trump-adviser-john-bolton-sentenced-sending-classified-material-relatives/4059079/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump critic John Bolton gets six months behind bars",
+          "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+          "published_at": "2026-12-04T18:59:21Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Bolton sentenced to 6 months in prison and supervised release",
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+          "published_at": "2026-12-04T19:22:00Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Former national security adviser John Bolton sentenced to six months in prison",
+          "url": "https://www.nbcnews.com/now/video/former-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-274674245540",
+          "published_at": "2026-12-04T19:26:33Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "published_at": "2026-12-04T19:33:51Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+          "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+          "published_at": "2026-12-04T20:44:17Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Trump national security adviser John Bolton is sentenced to 6 months in prison for mishandling classified information",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/john-bolton-sentencing/",
+          "published_at": "2026-12-04T21:04:27Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents",
+          "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253",
+          "published_at": "2026-12-04T21:27:26Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T22:26:29Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+          "published_at": "2026-12-04T23:50:29Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+          "published_at": "2026-12-05T00:39:36Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
+          "url": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
+          "published_at": "2026-12-05T01:24:23Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "President Trump renames California national forest after John Wayne",
+          "url": "https://www.wcvb.com/article/trump-renames-california-national-forest-john-wayne/74617893",
+          "published_at": "2026-12-05T01:28:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Administration Vows to Save John Wayne\u2019s Name in Airport Standoff",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+          "published_at": "2026-12-05T01:35:26Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+          "published_at": "2026-12-05T01:37:51Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump renames California forest, peak for John Wayne",
+          "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
+          "published_at": "2026-12-05T01:42:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
+      "score": 174,
+      "signals": {
+        "us_outlets": 11,
+        "intl_outlets": 2,
+        "front_pages": 8,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "Fox News",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
+          "url": "https://www.nbcboston.com/news/national-international/f-16-strait-of-hormuz-pilot/4059525/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
+          "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+          "published_at": "2026-12-04T23:28:51Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Says US Pilot OK After F-16 Crashes Near Strait of Hormuz",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
+          "published_at": "2026-12-04T23:44:29Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+          "published_at": "2026-12-04T23:59:20Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+          "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+          "published_at": "2026-12-05T00:01:12Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. pilot rescued by drone boat",
+          "url": "https://www.nbcnews.com/nightly-news/video/u-s-pilot-rescued-by-drone-boat-274691653919",
+          "published_at": "2026-12-05T00:09:44Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "published_at": "2026-12-05T00:11:40Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Iran live updates: F-16 went down in Strait of Hormuz, pilot rescued, sources say",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "published_at": "2026-12-05T00:15:06Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "American pilot rescued after F-16 goes down near Strait of Hormuz, officials say",
+          "url": "https://www.cbsnews.com/video/american-pilot-rescued-after-f-16-goes-down-near-strait-of-hormuz-officials-say/",
+          "published_at": "2026-12-05T00:23:42Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+          "published_at": "2026-12-05T00:47:28Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+          "url": "https://www.wcvb.com/article/f-16-strait-of-hormuz-rescue-pilot/74617593",
+          "published_at": "2026-12-05T01:05:00Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T01:10:02Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+          "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+          "published_at": "2026-12-05T01:18:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/fighter-jet-crash-strait-hormuz/",
+          "published_at": "2026-12-05T01:19:32Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+          "published_at": "2026-12-05T01:37:26Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 downed near Strait of Hormuz, pilot rescued",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+          "published_at": "2026-12-05T01:39:30Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+          "published_at": "2026-12-05T01:46:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
+      "score": 170,
+      "signals": {
+        "us_outlets": 10,
+        "intl_outlets": 2,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "MassLive",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.nbcboston.com/news/national-international/army-execution-fort-hood-shooter-nidel-hasan-what-to-know/4059495/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Stay denied; Nidal Hasan to be executed Saturday at Fort Hood, site of 2009 massacre",
+          "url": "https://www.nbcboston.com/news/national-international/fort-hood-gunman-flown-from-kansas-to-texas-ahead-of-execution/4059397/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty | Austin Sarat",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad",
+          "published_at": "2026-12-04T11:00:43Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court allows Fort Hood shooter\u2019s execution to move forward",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189",
+          "published_at": "2026-12-04T19:22:03Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+          "published_at": "2026-12-04T19:43:17Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+          "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+          "published_at": "2026-12-04T19:44:49Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
+          "published_at": "2026-12-04T19:57:56Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court won\u2019t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/fort-hood-nidal-hasan-execution-supreme-court/",
+          "published_at": "2026-12-04T20:06:33Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooter faces execution after Supreme Court rejects last-minute appeal",
+          "url": "https://www.masslive.com/news/2026/12/supreme-court-clears-way-for-fort-hood-shooters-execution-a-military-first-in-65-years.html",
+          "published_at": "2026-12-04T23:00:32Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
+          "published_at": "2026-12-04T23:40:13Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Firing squad execution of Ft. Hood mass shooter set for Saturday",
+          "url": "https://www.nbcnews.com/nightly-news/video/firing-squad-execution-of-ft-hood-mass-shooter-set-for-saturday-274691141812",
+          "published_at": "2026-12-04T23:53:16Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooter Nidal Hasan makes last-ditch legal attempt to block Saturday execution",
+          "url": "https://www.wcvb.com/article/fort-hood-shooting-execution-supreme-court/74615622",
+          "published_at": "2026-12-05T00:19:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Pentagon eyes power plants, data centers at Forts Bragg, Hood and 7 other sites",
+          "url": "https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases/",
+          "published_at": "2026-12-05T01:22:21Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+          "published_at": "2026-12-05T01:25:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier who was shot 7 times by Fort Hood shooter speaks out ahead of execution",
+          "url": "https://www.cbsnews.com/video/soldier-who-was-shot-7-times-by-fort-hood-shooter-speaks-out-ahead-of-execution/",
+          "published_at": "2026-12-05T01:43:38Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court declines to stop execution of Fort Hood shooter",
+          "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
+          "published_at": "2026-12-05T01:53:49Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T02:00:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What we know about Fort Hood shooter's scheduled execution on Saturday",
+          "url": "https://www.cbsnews.com/video/what-we-know-about-fort-hood-shooters-scheduled-execution-on-saturday/",
+          "published_at": "2026-12-05T02:06:46Z"
+        }
+      ]
+    },
+    {
+      "headline": "Highlights from Jensen Huang's closed-door House testimony",
+      "score": 148,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Highlights from Jensen Huang's closed-door House testimony",
+          "url": "https://www.nbcboston.com/news/national-international/jensen-huang-closed-door-testimony-house/4059517/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+          "url": "https://www.nbcboston.com/news/national-international/nvidias-top-lawyer-contradicts-ceo-jensen-huang-testimony/4058480/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
+          "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+          "published_at": "2026-12-04T13:39:52Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia faces only more scrutiny after CEO Jensen Huang\u2019s bruising week in Washington",
+          "url": "https://www.bostonglobe.com/2026/12/04/business/nvidia-jensen-huang-return/",
+          "published_at": "2026-12-04T18:27:07Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang\u2019s Testimony Reveals Blind Spot on China",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+          "published_at": "2026-12-04T19:49:50Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T21:13:36Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s Chip Industry Love Fest Has One Notable Absence: Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html",
+          "published_at": "2026-12-04T21:53:50Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Republicans seek rare distance from Trump on Jensen Huang: From the Politics Desk",
+          "url": "https://www.nbcnews.com/politics/politics-news/republicans-seek-rare-distance-trump-jensen-huang-politics-desk-rcna612894",
+          "published_at": "2026-12-04T22:00:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+          "url": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+          "published_at": "2026-12-04T22:01:41Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Wants Nvidia to Keep Huang",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/balance-of-power-early-edition-12-4-2026-video",
+          "published_at": "2026-12-04T22:14:19Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "published_at": "2026-12-04T22:49:55Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang lost his security clearance and is \u2018unlikely\u2019 to get it back, Trump official says",
+          "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+          "published_at": "2026-12-04T23:12:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang lost security clearance after leaving Nvidia last month",
+          "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+          "published_at": "2026-12-04T23:18:53Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Board To Probe Jensen Huang, Delays 10-Q Filing",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/balance-of-power-late-edition-12-4-2026-video",
+          "published_at": "2026-12-04T23:38:20Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump champions tech CEOs a day after Jensen Huang\u2019s crushing Senate grilling",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
+          "published_at": "2026-12-04T23:51:28Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+          "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+          "published_at": "2026-12-04T23:51:40Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Former U.S. counterintelligence chief on Jensen Huang's security clearance",
+          "url": "https://www.cbsnews.com/video/former-us-counterintelligence-offiical-on-huangs-security-clearance-not-being-reinstated/",
+          "published_at": "2026-12-04T23:52:24Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang\u2019s House testimony",
+          "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+          "published_at": "2026-12-05T00:01:27Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Read Jensen Huang\u2019s 11 Hours of Testimony to Congress Here",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/read-jensen-huang-s-11-hours-of-testimony-to-congress-here",
+          "published_at": "2026-12-05T00:01:40Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Read transcript of Jensen Huang's interview with House panels",
+          "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/",
+          "published_at": "2026-12-05T00:07:22Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Transcript of Nvidia CEO Jensen Huang's closed-door testimony released",
+          "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086",
+          "published_at": "2026-12-05T00:42:20Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang testimony transcript released by House",
+          "url": "https://www.nbcnews.com/video/jensen-huang-testimony-transcript-released-by-house-274694725757",
+          "published_at": "2026-12-05T00:43:35Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
+          "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+          "published_at": "2026-12-05T01:18:36Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+          "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+          "published_at": "2026-12-05T01:34:31Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang said \u2018I don\u2019t recall\u2019 138 times during closed-door testimony, transcript shows",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+          "published_at": "2026-12-05T01:35:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump visits plant that makes AI chips for Nvidia without Huang",
+          "url": "https://www.cbsnews.com/video/trump-visits-plant-that-makes-ai-chips-for-nvidia-without-huang/",
+          "published_at": "2026-12-05T01:40:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House lawmakers release Jensen Huang transcript from interview",
+          "url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+          "published_at": "2026-12-05T01:45:38Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Read: Huang's over 250-page testimony from his closed-door House hearing",
+          "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+          "published_at": "2026-12-05T01:47:16Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T02:02:18Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers consider subpoena for Nvidia board after Huang's contentious Senate testimony",
+          "url": "https://www.cbsnews.com/video/lawmakers-consider-subpoena-for-nvidia-board-after-huangs-contentious-testimony/",
+          "published_at": "2026-12-05T02:05:58Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang\u2019s Security Clearance Was Revoked After His Resignation From Nvidia",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+          "published_at": "2026-12-05T02:09:29Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+          "published_at": "2026-12-05T02:20:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Judge allows Kennedy Center to close for two years for renovations",
+      "score": 116,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "Boston.com",
+        "CBS News",
+        "Los Angeles Times",
+        "NBC News",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T17:14:04Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge allows Kennedy Center to close for two years for renovations",
+          "url": "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+          "published_at": "2026-12-04T17:14:04Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge allows Kennedy Center to close for renovations, calls Trump 'splenetic uncle at Thanksgiving dinner'",
+          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-04/kennedy-center-closure-renovations-judge-approval",
+          "published_at": "2026-12-04T18:44:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge allows Kennedy Center to close for 2 years for repairs",
+          "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
+          "published_at": "2026-12-04T18:54:55Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Kennedy Center closure and renovation can proceed after judge lifts part of order",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/kennedy-center-closure-renovation",
+          "published_at": "2026-12-04T19:21:45Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump can proceed with Kennedy Center closure \u2014 but not its renaming",
+          "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+          "published_at": "2026-12-04T19:24:37Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge Allows Closure of Kennedy Center for Trump\u2019s Renovation Plan",
+          "url": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+          "published_at": "2026-12-04T20:52:45Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal court allows Kennedy Center's main building to close for renovations",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+          "published_at": "2026-12-04T20:55:52Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge allows closure of Kennedy Center for Trump\u2019s renovation plan",
+          "url": "https://www.bostonglobe.com/2026/12/04/arts/judge-allows-closure-kennedy-center-trumps-renovation-plan/",
+          "published_at": "2026-12-04T22:27:28Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Second US judge blocks Trump's plan to build giant arch",
+          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T01:32:05Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+          "url": "https://www.boston.com/news/national-news/2026/12/04/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally/",
+          "published_at": "2026-12-05T01:35:50Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+      "score": 110,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+          "url": "https://www.nbcboston.com/news/national-international/trump-pardons-commutations/4058909/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/trump-pardons-billie-holiday/",
+          "published_at": "2026-12-04T21:15:40Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T21:55:57Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+          "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
+          "published_at": "2026-12-04T23:31:15Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Billie Holiday Receives Posthumous Pardon From Trump",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+          "published_at": "2026-12-04T23:34:38Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
+          "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+          "published_at": "2026-12-05T00:20:47Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+          "url": "https://www.wcvb.com/article/trump-awards-posthumous-pardon-singer-billie-holiday-federal-drug-conviction/74616389",
+          "published_at": "2026-12-05T00:55:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+          "published_at": "2026-12-05T02:04:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. hiring stalled in November as employers unexpectedly cut 6,000 jobs",
+      "score": 88,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. hiring stalled in November as employers unexpectedly cut 6,000 jobs",
+          "url": "https://www.nbcboston.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/4059177/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. employers cut more jobs in November than they added",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+          "published_at": "2026-12-04T09:43:48Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+          "published_at": "2026-12-04T13:41:07Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T14:59:42Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+          "published_at": "2026-12-04T15:52:20Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+          "url": "https://www.bostonglobe.com/2026/12/04/business/jobs-report/",
+          "published_at": "2026-12-04T16:05:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+          "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+          "published_at": "2026-12-04T18:47:54Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. labor market unexpectedly lost 6,000 jobs in November",
+          "url": "https://www.cbsnews.com/video/us-labor-market-unexpectedly-lost-6000-jobs-in-november/",
+          "published_at": "2026-12-05T00:17:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Police hunt for gunman after man shot dead at Sydney pub",
+      "score": 86,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T07:08:07Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Police hunt for gunman after man shot dead at Sydney pub",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+          "published_at": "2026-12-04T07:08:07Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Man shot by ICE agent in San Antonio, police say",
+          "url": "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/",
+          "published_at": "2026-12-04T22:25:43Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE-involved shooting reported in San Antonio",
+          "url": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/",
+          "published_at": "2026-12-04T22:35:53Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
+          "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
+          "published_at": "2026-12-04T23:09:16Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+          "published_at": "2026-12-04T23:19:36Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas",
+          "url": "https://www.foxnews.com/us/ice-shooting-leaves-man-critical-condition-triggers-dual-investigations-texas",
+          "published_at": "2026-12-04T23:41:46Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Man in surgery after being shot by ICE agent in San Antonio",
+          "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+          "published_at": "2026-12-05T00:21:19Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+          "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+          "published_at": "2026-12-05T01:27:23Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
+          "published_at": "2026-12-05T01:45:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Water main break flooding streets in Downtown Crossing",
+      "score": 83,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Water main break flooding streets in Downtown Crossing",
+          "url": "https://www.nbcboston.com/news/local/massachusetts/downtown-crossing-water-main-break/4059475/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Water main break snarls Friday traffic in downtown Boston",
+          "url": "https://www.masslive.com/boston/2026/12/water-main-break-in-downtown-boston-stalls-evening-commute.html",
+          "published_at": "2026-12-04T22:23:42Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Water main break floods Downtown Boston streets, nearby restaurants",
+          "url": "https://www.wcvb.com/article/downtown-boston-water-main-break-floods-streets/74617070",
+          "published_at": "2026-12-05T01:00:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Water main break at Downtown Crossing closes streets, some businesses; drivers should avoid area",
+          "url": "https://www.bostonglobe.com/2026/12/04/metro/water-main-break-downtown-crossing-detours/",
+          "published_at": "2026-12-05T02:12:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+      "score": 72,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NBC Boston",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+          "url": "https://www.nbcboston.com/news/national-international/jensen-huang-senate-hearing-takeaways/4058971/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Key takeaways from Jensen Huang's heated congressional hearing",
+          "url": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278",
+          "published_at": "2026-12-04T13:06:58Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "The Key Moment of Jensen Huang\u2019s Hearing",
+          "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+          "published_at": "2026-12-04T17:35:51Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump defends Jensen Huang after brutal US Senate hearing \u2013 video",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video",
+          "published_at": "2026-12-04T19:08:08Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Elon Musk and Other Tech Leaders Defend Jensen Huang After Senate Hearing",
+          "url": "https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html",
+          "published_at": "2026-12-04T19:29:02Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Rocky Huang hearing is a big setback for Nvidia, experts say",
+          "url": "https://www.cbsnews.com/news/jensen-huang-senate-hearing-nvidia-china-megaspeed/",
+          "published_at": "2026-12-04T21:15:43Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Cruz defends Huang, breaking with Senate colleagues",
+          "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+          "published_at": "2026-12-05T02:08:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "Cuban Leader Denounces Plane Dropping Leaflets Over Havana",
+      "score": 72,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "NPR",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T16:35:47Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Cuban Leader Denounces Plane Dropping Leaflets Over Havana",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/cuban-leader-denounces-plane-dropping-leaflets-over-havana",
+          "published_at": "2026-12-04T16:35:47Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "published_at": "2026-12-04T17:45:22Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T20:54:46Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
+          "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
+          "published_at": "2026-12-04T21:40:52Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba\u2019s Government in Havana",
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "published_at": "2026-12-05T00:49:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Chelsea man arrested weeks after Salem hit-and-run crash that seriously hurt woman",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "cape cod",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chelsea man arrested weeks after Salem hit-and-run crash that seriously hurt woman",
+          "url": "https://www.nbcboston.com/news/local/salem-mass-hit-run-arrest-chelsea/4059488/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Elf on the run? Woman in costume arrested after low-speed chase on Cape Cod",
+          "url": "https://www.nbcboston.com/news/local/elf-on-the-run-woman-in-costume-arrested-after-low-speed-chase-on-cape-cod/4058635/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Pedestrian seriously hurt in Quincy crash",
+          "url": "https://www.wcvb.com/article/quincy-crash-leaves-pedestrian-with-serious-injuries/74617692",
+          "published_at": "2026-12-05T00:22:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman seriously injured in Salem hit-and-run, driver arrested",
+          "url": "https://www.bostonglobe.com/2026/12/04/metro/woman-seriously-injured-man-arrested-salem-hit-and-run/",
+          "published_at": "2026-12-05T00:25:54Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fenway Sports Group made $4B offer to buy the Bruins, TD Garden: Report",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "bruins",
+          "fenway"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "Fox News",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fenway Sports Group made $4B offer to buy the Bruins, TD Garden: Report",
+          "url": "https://www.nbcboston.com/news/local/fenway-sports-group-made-4b-offer-to-buy-the-bruins-td-garden-report/4059241/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fenway Sports Group reportedly made $4 billion offer to buy Bruins, TD Garden",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/04/boston-bruins-fenway-sports-group-bid-mlb-baseball-john-henry-red-sox-td-garden/",
+          "published_at": "2026-12-04T20:26:18Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "After being turned down in its bid to buy the Bruins and TD Garden, what\u2019s next for Fenway Sports Group?",
+          "url": "https://www.bostonglobe.com/2026/12/04/sports/fenway-sports-group-john-henry/",
+          "published_at": "2026-12-04T21:12:46Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Fenway Sports Group reportedly made an unsolicited bid to buy the Boston Bruins and TD Garden",
+          "url": "https://www.foxnews.com/outkick-sports/fenway-sports-group-reportedly-made-unsolicited-bid-buy-boston-bruins-td-garden",
+          "published_at": "2026-12-04T22:35:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm",
+      "score": 63,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Boston.com",
+        "The Boston Globe",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T05:15:03Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm",
+          "url": "https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html",
+          "published_at": "2026-12-04T05:15:03Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Man in critical condition after being shot by ICE officer during pursuit, police say",
+          "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
+          "published_at": "2026-12-05T01:27:33Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE officer shoots man near a San Antonio strip mall",
+          "url": "https://www.boston.com/news/national-news/2026/12/04/ice-officer-shoots-man-near-a-san-antonio-strip-mall/",
+          "published_at": "2026-12-05T01:30:22Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE officer shoots man near a San Antonio strip mall",
+          "url": "https://www.wcvb.com/article/san-antonio-texas-ice-shooting/74617000",
+          "published_at": "2026-12-05T01:42:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "ICE officer shoots man near a San Antonio strip mall",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/san-antonio-ice-shooting/",
+          "published_at": "2026-12-05T01:47:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Judge extends block on arch, siding with veterans and Kennedy family",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T20:22:19Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+          "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+          "published_at": "2026-12-04T20:22:19Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Siding With D.C. and Virginia, Judge Keeps Trump\u2019s Triumphal Arch on Hold",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+          "published_at": "2026-12-04T20:45:37Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "2nd judge blocks Trump's planned 'Triumphal Arch' near Arlington National Cemetery",
+          "url": "https://abcnews.com/US/2nd-judge-blocks-trumps-planned-triumphal-arch-arlington/story?id=138659033",
+          "published_at": "2026-12-04T20:46:23Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Second federal judge blocks Trump\u2019s proposed arch, adding another barrier to the contentious project",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/trump-arch/",
+          "published_at": "2026-12-04T21:13:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "UMass places men's basketball coach Frank Martin on leave",
+      "score": 61,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "ESPN",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass places men's basketball coach Frank Martin on leave",
+          "url": "https://www.nbcboston.com/news/local/umass-placing-mens-basketball-coach-frank-martin-on-leave-report/4059247/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass places men\u2019s basketball coach Frank Martin on leave",
+          "url": "https://www.bostonglobe.com/2026/12/04/sports/umass-frank-martin-suspension/",
+          "published_at": "2026-12-04T18:47:52Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass places men\u2019s basketball coach Frank Martin on leave",
+          "url": "https://www.boston.com/sports/college-sports/2026/12/04/umass-places-mens-basketball-coach-frank-martin-on-leave/",
+          "published_at": "2026-12-04T19:48:10Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass puts hoops coach Martin on leave after leaked audio recording",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50685324/sources-umass-put-frank-martin-administrative-leave",
+          "published_at": "2026-12-05T02:05:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
+          "url": "https://www.nbcboston.com/nba/nba-cup-quarterfinals-bracket-schedule-where-to-watch/4058908/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics get fortunate injury news for NBA Cup quarterfinals vs. Pistons",
+          "url": "https://www.masslive.com/celtics/2026/12/celtics-get-fortunate-injury-news-for-nba-cup-quarterfinals-vs-pistons.html",
+          "published_at": "2026-12-04T22:22:54Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics carry health advantage over Pistons in NBA Cup quarterfinal Saturday",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/04/nba-cup-celtics-pistons-injury-report-updates/",
+          "published_at": "2026-12-05T00:22:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Chinese neuroscience researcher at Princeton released from ICE detention",
+      "score": 60,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T19:20:17Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese neuroscience researcher at Princeton released from ICE detention",
+          "url": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention",
+          "published_at": "2026-12-04T19:20:17Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+          "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+          "published_at": "2026-12-04T19:25:01Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/chinese-neuroscience-researcher-princeton-university-is-released-ice-detention/",
+          "published_at": "2026-12-04T21:28:49Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Princeton student released from ICE custody after judge's order",
+          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+          "published_at": "2026-12-04T22:03:26Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
+          "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html",
+          "published_at": "2026-12-04T23:20:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "Blast at Russia\u2019s main nuclear research center kills 5",
+      "score": 55,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T09:18:25Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Blast at Russia\u2019s main nuclear research center kills 5",
+          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+          "published_at": "2026-12-04T09:18:25Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "published_at": "2026-12-04T18:14:41Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T18:19:52Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Blast at Russia\u2019s main nuclear arms research center kills 5, but officials say no radiation leaked",
+          "url": "https://www.bostonglobe.com/2026/12/04/business/blast-russias-main-nuclear-arms-research-center-kills-5-officials-say-no-radiation-leaked/",
+          "published_at": "2026-12-04T21:28:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "Case against ex-McDonald's manager accused of serving contaminated fries is dismissed",
+      "score": 53,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Case against ex-McDonald's manager accused of serving contaminated fries is dismissed",
+          "url": "https://www.nbcboston.com/news/local/southbridge-mcdonalds-viral-video-charge-dismissed/4059222/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Charges dismissed against Mass. McDonald\u2019s employee accused of contaminating ex-girlfriend\u2019s fries in viral video",
+          "url": "https://www.bostonglobe.com/2026/12/04/metro/mcdonalds-fries-video-case-dismissed/",
+          "published_at": "2026-12-04T20:00:57Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal charges against anti-ICE protesters in Minnesota dismissed",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
+          "published_at": "2026-12-04T23:49:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "MassLive",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-04T20:22:24Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+          "published_at": "2026-12-04T20:22:24Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "A powerful AI tool may have helped China-linked hackers breach major U.S. agencies",
+          "url": "https://www.masslive.com/news/2026/12/china-linked-hackers-reportedly-breached-cia-fbi-using-ai-heres-what-we-know.html",
+          "published_at": "2026-12-04T22:17:34Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report",
+          "url": "https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report",
+          "published_at": "2026-12-05T00:23:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "Methuen home to be torn down after gas leak caused explosion, massive fire",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Methuen home to be torn down after gas leak caused explosion, massive fire",
+          "url": "https://www.nbcboston.com/news/local/methuen-ma-gas-leak-explosion-fire-home-demolished/4059075/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Worker injured after ruptured gas line caused explosion, fire at Methuen home",
+          "url": "https://www.nbcboston.com/news/local/methuen-ma-fire-smoke-oakland-ave/4058676/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Damaged home demolished after gas leak, explosion",
+          "url": "https://www.wcvb.com/article/damaged-methuen-home-to-be-demolished-after-gas-leak-explosion/74609891",
+          "published_at": "2026-12-05T01:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Two storms this weekend, but still no snow in sight for Boston",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Two storms this weekend, but still no snow in sight for Boston",
+          "url": "https://www.nbcboston.com/news/local/two-storms-this-weekend-but-still-no-snow-in-sight-for-boston/4059167/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Quick-hitting storm arrives tonight, first batch of rain this weekend. Check latest forecasts for high school Super Bowls.",
+          "url": "https://www.bostonglobe.com/2026/12/03/metro/mass-boston-weekend-forecast-rain/",
+          "published_at": "2026-12-04T22:00:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "3 arrested in \u2018truly horrific' sexual assault of teen in Boston, feds say",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "3 arrested in \u2018truly horrific' sexual assault of teen in Boston, feds say",
+          "url": "https://www.nbcboston.com/news/local/3-arrested-in-truly-horrific-sexual-assault-of-teen-in-boston-feds-say/4059422/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Four men arrested in sexual assault investigation stemming from rape of teenager",
+          "url": "https://www.bostonglobe.com/2026/12/04/metro/boston-arrests-teenager-rape-investigation/",
+          "published_at": "2026-12-04T21:33:25Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ex-NASA contractor admits to listing stolen lunar rover wheel on Facebook Marketplace",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-04T07:31:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-NASA contractor admits to listing stolen lunar rover wheel on Facebook Marketplace",
+          "url": "https://www.nbcboston.com/news/national-international/ex-nasa-contractor-lists-stolen-lunar-rover-wheel-on-facebook-marketplace/4059097/",
+          "published_at": "2026-12-04T07:31:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+          "url": "https://www.bostonglobe.com/2026/12/04/nation/nasa-contractor-theft-lunar-rover-wheel/",
+          "published_at": "2026-12-04T17:16:44Z"
+        }
+      ]
+    }
+  ]
+}

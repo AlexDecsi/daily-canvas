@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-05T02:40:00Z",
+  "candidates_considered": 25,
+  "rationale": "John Bolton's sentencing is the top-ranked cluster (score 190; 12 US outlets, 9 front pages including NPR, CBS, NBC, NYT, ABC and the Boston Globe). It is a discrete, confirmed national event with a clear visual: a former national security adviser arriving at a federal courthouse to be sentenced. Set aside: the F-16 loss near the Strait of Hormuz (score 174; strong, but most reports landed after 6 p.m. and details were still developing, and it would not share a coherent scene with a courthouse), the Fort Hood shooter execution (Army details unconfirmed), Jensen Huang's House testimony (yesterday's entry already covered his Senate hearing), the Kennedy Center ruling, Trump's 63 pardons and the November jobs report (less visual or less coverage). Boston's Downtown Crossing water-main break was considered for local relevance but is narrower and would not fit the scene. Facts come from NPR's and CBS News's own reporting, two independent newsrooms.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "John Bolton sentenced to six months in prison for retaining classified information",
+      "facts": [
+        "On Friday, Dec. 4, former national security adviser John Bolton was sentenced to six months in prison in federal court in Greenbelt, Maryland (NPR, CBS).",
+        "In June he pleaded guilty to one count of retaining national defense information; prosecutors say he shared classified material from notes kept in office with two family members (NPR, CBS).",
+        "Prosecutors had sought five years; Bolton's lawyers asked for probation (NPR, CBS).",
+        "U.S. District Judge Theodore Chuang ordered him to self-surrender on Feb. 8, 2027; he remains free until then (CBS).",
+        "In court Bolton said he had mishandled classified information and had broken the law (CBS). He has called the charges politically motivated; the probe began under President Biden (NPR).",
+        "CBS reports prosecutors said 'diary-like' pages, typed from handwritten notes, were sent to his wife and daughter over a messaging app and email (CBS)."
+      ],
+      "people": [
+        {
+          "name": "John Bolton",
+          "public_figure": true,
+          "verified_action": "Arriving on foot at the U.S. District Court for the District of Maryland in Greenbelt on Friday for his sentencing (NPR photo caption, Chip Somodevilla/Getty Images; CBS dateline Greenbelt). Drawn as an editorial caricature from documented traits only (white hair, full white moustache, glasses, dark suit); no text, no quote, no handcuffs or custody, since he remains free until Feb. 8, 2027."
+        },
+        {
+          "name": "Judge Theodore Chuang",
+          "public_figure": true,
+          "verified_action": "Not drawn. Mentioned in the caption only."
+        }
+      ],
+      "visual_notes": "Low-angle plaza in front of a generic modern federal courthouse (tall vertical piers, no inscriptions; the Greenbelt building's details are not verified so it stays generic). Bolton walks toward the entrance with an aide/lawyer beside him; press photographers with cameras at the edge. Symbolic, clearly illustrative layer: the courthouse's six piers cast six long shadow bars across the plaza toward him (six months), and typed paper pages swirl up into the sky above the building (the 'diary-like' pages). No handcuffs, no cell, no names, signs or text.",
+      "confidence": "high: sentence, court, plea, prosecution request, defence request and statements reported independently by NPR and CBS News; surrender date from CBS only (court-ordered detail, low risk, caption attributes nothing beyond it).",
+      "sources": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "published_at": "2026-12-04T19:33:51Z",
+          "checked_at": "2026-12-05T02:35:00Z",
+          "checked": "article text (NPR); page metadata datePublished 2026-12-04T14:33:51-05:00"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "title": "Bolton sentenced to 6 months in prison and supervised release",
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+          "published_at": "2026-12-04T19:22:00Z",
+          "checked_at": "2026-12-05T02:35:00Z",
+          "checked": "article text (CBS News, Greenbelt dateline); page shows Updated December 4, 2026 / 2:22 PM EST"
+        }
+      ]
+    }
+  ]
+}

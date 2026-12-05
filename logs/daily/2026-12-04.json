@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "runs": [
+    {
+      "started_at": "2026-12-05T02:14:11.667088Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-05T02:14:11.667091Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-05T02:24:19.899430Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-05T02:24:20.037830Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-05T03:11:21.677822Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-05T03:11:21.677740Z",
+      "link_checks": [
+        {
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "John Bolton sentenced to six months in prison for retaining classified information"
+      ],
+      "usage": {
+        "article_reads": 2,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 40
+      }
+    }
+  ],
+  "notes": [
+    "Run time: about 57 minutes (21:14-22:11 EST), over the 45-minute max_run_minutes limit. The feed step in prepare stalled ~12 minutes with no network activity before finishing; the draft's usage.minutes (40) understated this. Article reads 2, web searches 0, render rounds 4."
+  ]
+}

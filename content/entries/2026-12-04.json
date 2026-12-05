@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-04",
+  "published_at": "2026-12-05T03:11:21.155439Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Six bars of shadow: John Bolton is sentenced",
+  "caption": "Former national security adviser John Bolton was sentenced Friday in federal court in Greenbelt, Maryland, to six months in prison for retaining classified information, which prosecutors say he shared with relatives in diary-like notes. He pleaded guilty in June; prosecutors had sought five years. He remains free until he reports to prison on Feb. 8, 2027. The six shadow bars and flying pages are symbolic.",
+  "stories": [
+    {
+      "name": "John Bolton sentenced to six months in prison for retaining classified information",
+      "role": "focal",
+      "facts": [
+        "On Friday, Dec. 4, former national security adviser John Bolton was sentenced to six months in prison in federal court in Greenbelt, Maryland (NPR, CBS).",
+        "In June he pleaded guilty to one count of retaining national defense information; prosecutors say he shared classified material from notes kept in office with two family members (NPR, CBS).",
+        "Prosecutors had sought five years; Bolton's lawyers asked for probation (NPR, CBS).",
+        "U.S. District Judge Theodore Chuang ordered him to self-surrender on Feb. 8, 2027; he remains free until then (CBS).",
+        "In court Bolton said he had mishandled classified information and had broken the law (CBS). He has called the charges politically motivated; the probe began under President Biden (NPR).",
+        "CBS reports prosecutors said 'diary-like' pages, typed from handwritten notes, were sent to his wife and daughter over a messaging app and email (CBS)."
+      ],
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "published_at": "2026-12-04T19:33:51Z"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Bolton sentenced to 6 months in prison and supervised release",
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+          "published_at": "2026-12-04T19:22:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-04.svg",
+    "format": "svg",
+    "alt": "Editorial illustration: John Bolton, with white hair, white moustache, glasses and a dark suit, walks across a courthouse plaza toward the entrance of a large pale building with six tall piers, a companion with a folder behind him. A huge low sun behind the roof throws six long dark shadow bars across the paving, symbolizing his six-month sentence. Press photographers on the right raise flashing cameras, and blank typed pages swirl into the sky above the roof.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}
