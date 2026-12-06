@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-06T02:25:00Z",
+  "candidates_considered": 25,
+  "rationale": "The Army's execution of Fort Hood gunman Nidal Hasan is the top-ranked cluster by a wide margin (score 195; 11 US outlets, 9 front pages including NBC News, PBS/AP, the New York Times, CBS, ABC and the Boston Globe). It is a discrete, confirmed national event of historic weight: the first U.S. military execution since 1961. Yesterday's run set it aside because Army details were unconfirmed; it has now happened and two independent newsrooms (NBC News' own reporting and the AP via PBS) confirm the core facts. Set aside: Mike Waltz named White House press secretary (score 154; important but would not share one scene), Luigi Mangione's sentencing memo (no event yet), the San Antonio ICE shooting and the NYC subway attack (narrower coverage, private individuals), and local Celtics/Patriots/South Boston items (less significant). One story only: no supporting story fits a solemn single scene. Drawing approach: the event is shown through the witnesses, survivors and victims' families, not through the shooting itself; Hasan, the squad firing and any injury are not drawn.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "facts": [
+        "On Saturday, Dec. 5, the U.S. Army executed former Army Maj. Nidal Hasan by firing squad at Fort Hood, Texas, where he killed 13 people in a 2009 shooting; a doctor pronounced him dead at 1:17 p.m. Central time (NBC News, AP via PBS).",
+        "It was the first execution carried out by the U.S. military since 1961, and the first military firing-squad execution since 1945 (NBC News, AP via PBS).",
+        "About 55 witnesses, among them victims' relatives and survivors of the attack, watched from a viewing area on the base; military personnel, legal representatives and two journalists also attended (NBC News, AP via PBS).",
+        "The execution took place in an enclosed area used for storing vehicles; NBC reports a garage door opened before the witnesses (NBC News, AP via PBS).",
+        "The Supreme Court rejected Hasan's last appeal minutes before the execution; President Trump approved it this fall (NBC News, AP via PBS).",
+        "Witnesses described a solemn mood and near silence; afterward survivors and family members spoke at a museum on the base (NBC News, AP via PBS).",
+        "The 2009 attack killed 13 people and wounded more than 30 (NBC News, AP via PBS)."
+      ],
+      "people": [
+        {
+          "name": "Nidal Hasan",
+          "public_figure": true,
+          "verified_action": "Not drawn. Mentioned in the caption only."
+        },
+        {
+          "name": "Witnesses (survivors and victims' families)",
+          "public_figure": false,
+          "verified_action": "Standing in a viewing area on the base, watching in near silence (NBC News, AP via PBS). Drawn generic and unrecognizable, seen from behind."
+        },
+        {
+          "name": "Soldiers in dress uniform",
+          "public_figure": false,
+          "verified_action": "Military personnel were present; the squad wore dress uniforms (NBC News, AP via PBS). Two drawn small, standing at attention by the building, unarmed, so the shooting itself is not depicted."
+        }
+      ],
+      "visual_notes": "Over-the-shoulder view from behind the witnesses: large dark silhouettes of the backs of survivors and family members cropped in the foreground, a row of witnesses behind a rail, facing a long low sand-coloured vehicle-storage building with its roll-up garage door closed, small under a vast pale Texas sky. Symbolic, clearly illustrative layer: thirteen soft pale discs of light arc across the sky, one for each person killed in 2009. Not drawn: Hasan, rifles firing, the chair, blood, any text, signs or flags. The building is generic (the real one is unverified).",
+      "confidence": "high: execution, time of death, place, firsts, witness numbers and appeal denial reported independently by NBC News (Courtney Kube, own reporting) and the AP (via PBS). Minor discrepancy: squad size given as 13 (AP) vs. 14 including an officer (NBC); not used in caption or art.",
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+          "published_at": "2026-12-05T10:00:41Z",
+          "checked_at": "2026-12-06T02:20:00Z",
+          "checked": "article text (NBC News, byline Courtney Kube); page shows Updated Dec. 5, 2026, 8:20 PM EST"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "wire": "AP",
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
+          "published_at": "2026-12-05T15:52:19Z",
+          "checked_at": "2026-12-06T02:20:00Z",
+          "checked": "article text (AP, Fort Hood dateline); page shows Updated Dec 5, 2026 6:56 PM EST"
+        }
+      ]
+    }
+  ]
+}

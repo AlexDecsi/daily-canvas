@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "published_at": "2026-12-06T02:16:59.308146Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Thirteen lights: the Army executes the Fort Hood gunman",
+  "caption": "Survivors and victims' families watch from a viewing area at Fort Hood, Texas, where the Army executed former Maj. Nidal Hasan by firing squad on Saturday, Dec. 5; he was pronounced dead at 1:17 p.m. It was the first U.S. military execution since 1961. Hasan killed 13 people and wounded more than 30 at the base in 2009. The thirteen lights are symbolic; the execution itself is not shown.",
+  "stories": [
+    {
+      "name": "Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "role": "focal",
+      "facts": [
+        "On Saturday, Dec. 5, the U.S. Army executed former Army Maj. Nidal Hasan by firing squad at Fort Hood, Texas, where he killed 13 people in a 2009 shooting; a doctor pronounced him dead at 1:17 p.m. Central time (NBC News, AP via PBS).",
+        "It was the first execution carried out by the U.S. military since 1961, and the first military firing-squad execution since 1945 (NBC News, AP via PBS).",
+        "About 55 witnesses, among them victims' relatives and survivors of the attack, watched from a viewing area on the base; military personnel, legal representatives and two journalists also attended (NBC News, AP via PBS).",
+        "The execution took place in an enclosed area used for storing vehicles; NBC reports a garage door opened before the witnesses (NBC News, AP via PBS).",
+        "The Supreme Court rejected Hasan's last appeal minutes before the execution; President Trump approved it this fall (NBC News, AP via PBS).",
+        "Witnesses described a solemn mood and near silence; afterward survivors and family members spoke at a museum on the base (NBC News, AP via PBS).",
+        "The 2009 attack killed 13 people and wounded more than 30 (NBC News, AP via PBS)."
+      ],
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+          "published_at": "2026-12-05T10:00:41Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
+          "published_at": "2026-12-05T15:52:19Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-05.svg",
+    "format": "svg",
+    "alt": "Seen from behind, over the shoulders of large dark silhouettes, a quiet row of witnesses stands at a rail facing a long, low, sand-coloured vehicle shed on an army base, its roll-up doors closed, with two small soldiers in dress uniform at attention. Thirteen soft gold discs of light arc across a pale blue sky, one for each person killed in the 2009 Fort Hood shooting. Represents the Army's Dec. 5 execution of Nidal Hasan; he and the execution are not shown.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

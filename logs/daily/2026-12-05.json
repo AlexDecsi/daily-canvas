@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "runs": [
+    {
+      "started_at": "2026-12-06T02:12:47.591546Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-06T02:12:47.591549Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-06T02:13:02.496812Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-06T02:13:02.612315Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-06T02:16:59.736890Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-06T02:16:59.736821Z",
+      "link_checks": [
+        {
+          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Army executes Fort Hood gunman Nidal Hasan by firing squad"
+      ],
+      "usage": {
+        "article_reads": 2,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 30
+      }
+    }
+  ]
+}
