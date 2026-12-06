@@ -49,5 +49,8 @@
         "minutes": 30
       }
     }
+  ],
+  "notes": [
+    "Deploy: first 'Publish gallery' run failed at deploy-pages ('Deployment failed, try again later'); a --failed rerun then hit 'Multiple artifacts named github-pages'. Deleted the run's two duplicate Pages artifacts and reran once; deploy succeeded and live entries.json contains 2026-12-05 (verified ~21:35 EST). Lesson: rerun of pages workflow needs stale artifacts removed first. Run time ~30 min; article reads 2, web searches 0, render rounds 4."
   ]
 }
