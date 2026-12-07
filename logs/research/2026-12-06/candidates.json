@@ -1,0 +1,1833 @@
+{
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-07T02:13:14.978476Z",
+  "items_considered": 435,
+  "candidates": [
+    {
+      "headline": "Senate Democratic leader Chuck Schumer to retire in 2028",
+      "score": 180,
+      "signals": {
+        "us_outlets": 11,
+        "intl_outlets": 2,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "MassLive",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "Politico",
+        "The Guardian",
+        "The New York Times",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Democratic leader Chuck Schumer to retire in 2028",
+          "url": "https://www.nbcboston.com/news/politics/senate-democratic-leader-chuck-schumer-to-retire-in-2028/4059849/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "\u200bDemocratic leader Chuck Schumer to retire at the end of 2028",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+          "published_at": "2026-12-06T12:25:35Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+          "url": "https://www.wbur.org/news/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader",
+          "published_at": "2026-12-06T12:28:59Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+          "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
+          "published_at": "2026-12-06T15:16:11Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "published_at": "2026-12-06T15:34:04Z"
+        },
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Senator AOC\u2019: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+          "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+          "published_at": "2026-12-06T15:38:12Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+          "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+          "published_at": "2026-12-06T17:21:36Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer in bombshell announcement will retire from Senate in 2028: \u2018It\u2019s time to pass the torch\u2019",
+          "url": "https://www.masslive.com/politics/2026/12/schumer-in-bombshell-announcement-will-retire-from-senate-in-2028-its-time-to-pass-the-torch.html",
+          "published_at": "2026-12-06T18:01:45Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T18:02:44Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer won't seek reelection in 2028",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+          "published_at": "2026-12-06T18:08:12Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer won't seek reelection in 2028, opening Senate seat race",
+          "url": "https://www.masslive.com/news/2026/12/chuck-schumer-will-not-seek-reelection-in-2028-after-decades-as-senate-leader.html",
+          "published_at": "2026-12-06T18:42:57Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Billionaire and longtime Trump friend eyes Senate bid after Schumer retirement shocker",
+          "url": "https://www.masslive.com/politics/2026/12/billionaire-and-longtime-trump-friend-eyes-senate-bid-after-schumer-retirement-shocker.html",
+          "published_at": "2026-12-06T19:00:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
+          "published_at": "2026-12-06T19:58:06Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer\u2019s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+          "published_at": "2026-12-06T20:31:20Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Chuck Schumer, Senate Democratic Leader, Won\u2019t Seek Re-Election in 2028, Ending a Nearly Half-Century Run",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "published_at": "2026-12-06T20:34:44Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
+          "url": "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement",
+          "published_at": "2026-12-06T22:41:15Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+          "published_at": "2026-12-06T22:42:13Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "A Timeline of Chuck Schumer\u2019s Long Political Career",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+          "published_at": "2026-12-06T22:43:12Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Senator Schumer announces plans to retire",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+          "published_at": "2026-12-06T22:49:06Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Why Chuck Schumer says he's not running for reelection in 2028",
+          "url": "https://www.cbsnews.com/video/why-chuck-schumer-says-hes-not-running-reelection-2028/",
+          "published_at": "2026-12-07T01:45:46Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
+          "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+          "published_at": "2026-12-07T01:46:56Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "\"There will never be another\": Dems praise Schumer upon retirement",
+          "url": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
+          "published_at": "2026-12-07T01:47:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Israel\u2019s Eisenkot Pushes to Form a Government as Deadline Looms",
+      "score": 154,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 8,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T15:05:08Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Eisenkot Pushes to Form a Government as Deadline Looms",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+          "published_at": "2026-12-06T15:05:08Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
+          "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+          "published_at": "2026-12-06T19:30:18Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's Eisenkot says he's formed a government, vote expected this week",
+          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+          "published_at": "2026-12-06T19:54:48Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+          "published_at": "2026-12-06T20:07:09Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot faces uphill battle to reset Israel\u2019s damaged relationship with US",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+          "published_at": "2026-12-06T20:20:17Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "published_at": "2026-12-06T20:46:57Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli opposition leader says he has formed a new government",
+          "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
+          "published_at": "2026-12-06T21:06:49Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://www.wcvb.com/article/israel-gadi-eisenkot-new-government-parliament/74624204",
+          "published_at": "2026-12-06T21:08:00Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+          "published_at": "2026-12-06T21:19:11Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot still has work to do before he can become prime minister.",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+          "published_at": "2026-12-06T21:53:22Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T22:51:59Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Eisenkot announces formation of new government to oust Netanyahu \u2013 as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "published_at": "2026-12-06T23:04:10Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "published_at": "2026-12-06T23:34:57Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's opposition leader seeking to oust Netanyahu says he formed new government",
+          "url": "https://abcnews.com/International/israels-centrist-opposition-leader-seeking-oust-netanyahu-formed/story?id=138707745",
+          "published_at": "2026-12-06T23:45:46Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T01:32:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "score": 111,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Bloomberg",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T17:13:38Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "published_at": "2026-12-06T17:13:38Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "A skyscraper in Saudi Arabia\u2019s capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
+          "published_at": "2026-12-06T17:20:08Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia\u2019s Capital",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-backed-houthis-hit-another-tower-in-saudi-arabia-s-capital",
+          "published_at": "2026-12-06T18:17:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+          "published_at": "2026-12-06T18:34:55Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
+          "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
+          "published_at": "2026-12-06T19:38:43Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+          "url": "https://www.wcvb.com/article/skyscraper-saudi-arabia-capital-houthi-rebels/74623145",
+          "published_at": "2026-12-06T20:21:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Yemen\u2019s Houthis Hit Saudi Skyscraper in Riyadh",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "published_at": "2026-12-06T23:01:32Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "published_at": "2026-12-07T01:05:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "U.S. military says F-16 went down in the Mideast after \u2018incorrect targeting' by another U.S. aircraft",
+      "score": 98,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CNBC",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. military says F-16 went down in the Mideast after \u2018incorrect targeting' by another U.S. aircraft",
+          "url": "https://www.nbcboston.com/news/national-international/f-16-strait-of-hormuz-military-incorrect-targeting/4060060/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "US military says F-16 went down in the Mideast after \u2018incorrect targeting\u2019 by another US aircraft",
+          "url": "https://www.wcvb.com/article/f16-fighter-jet-down-near-iran-friendly-fire/74624396",
+          "published_at": "2026-12-06T21:07:00Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. F-16 went down in the Middle East after \u2018incorrect targeting\u2019 by another American aircraft, military says",
+          "url": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+          "published_at": "2026-12-06T21:12:27Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+          "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+          "published_at": "2026-12-06T21:49:24Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Incorrect Targeting\u2019 by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html",
+          "published_at": "2026-12-06T21:51:50Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+          "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/",
+          "published_at": "2026-12-06T23:00:16Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 fighter jet went down after \u2018incorrect targeting\u2019 by US aircraft, military says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "published_at": "2026-12-06T23:12:36Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T00:45:21Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots-Bills recap: Late goal-line stand propels Pats to upset win",
+      "score": 96,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "ESPN",
+        "MassLive",
+        "NBC Boston",
+        "The Guardian",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots-Bills recap: Late goal-line stand propels Pats to upset win",
+          "url": "https://www.nbcboston.com/news/local/live-updates-patriots-bills-score-highlights-video-analysis/4060022/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots-Bills preview: Why Pats' defensive front is key to an upset",
+          "url": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/bills-week-13-preview-milton-williams-tommy-devito/4059394/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Rewind: Patriots upset Bills for second this time season with stunning win",
+          "url": "https://www.masslive.com/patriots/2026/12/live-coverage-can-patriots-sweep-josh-allen-bills-without-drake-maye.html",
+          "published_at": "2026-12-06T19:21:00Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots 26, Bills 24: New England takes down Buffalo, Josh Allen with goal-line stand",
+          "url": "https://www.boston.com/new-england-patriots/live/patriots-vs-bills-live-coverage-can-tommy-devito-lead-a-new-england-upset-against-buffalo/",
+          "published_at": "2026-12-06T20:11:04Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots Pregame: Can New England pull off upset vs. Bills?",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-pregame-can-new-england-pull-off-upset-vs-bills.html",
+          "published_at": "2026-12-06T20:58:26Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots hold off Bills in home field thriller, win 26-24",
+          "url": "https://www.wcvb.com/article/patriots-bills-dec-6-2026/74624380",
+          "published_at": "2026-12-07T00:31:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "6 takeaways as Patriots stun Buffalo Bills in massive upset win",
+          "url": "https://www.masslive.com/patriots/2026/12/6-takeaways-as-patriots-stun-buffalo-bills-in-massive-upset-win.html",
+          "published_at": "2026-12-07T00:32:18Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Tommy DeVito delivers in Patriots upset win over the Bills",
+          "url": "https://www.masslive.com/patriots/2026/12/tommy-devito-delivers-the-goods-in-patriots-upset-win-over-the-buffalo-bills.html",
+          "published_at": "2026-12-07T00:33:04Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "NFL roundup: DeVito leads Pats to thrilling win over Bills; Cardinals clinch wild victory over Eagles",
+          "url": "https://www.theguardian.com/sport/2026/dec/06/nfl-roundup-football-scores-sunday",
+          "published_at": "2026-12-07T00:49:47Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "NFL week 13: DeVito leads Patriots past Bills, Vikings roll over Panthers \u2013 as it happened",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
+          "published_at": "2026-12-07T00:58:05Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "11 takeaways from the Patriots\u2019 upset win over the Bills",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/06/new-england-patriots-bills-score-update-takeaways-highlights-nfl-football/",
+          "published_at": "2026-12-07T01:02:18Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Pats hold off Bills; Browns shock Bengals; Bears roll Jags: Main takeaways from Sunday's NFL games",
+          "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+          "published_at": "2026-12-07T01:30:30Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "45 photos from Patriots stunning win over Bills",
+          "url": "https://www.masslive.com/patriots/2026/12/45-photos-from-patriots-stunning-win-over-bills.html",
+          "published_at": "2026-12-07T01:33:05Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots Postgame: New England stuns Bills with improbable win",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-postgame-new-england-stuns-bills-with-improbable-win.html",
+          "published_at": "2026-12-07T02:05:21Z"
+        }
+      ]
+    },
+    {
+      "headline": "Israel says it killed a top Hamas militant in Gaza Strip strike",
+      "score": 95,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel says it killed a top Hamas militant in Gaza Strip strike",
+          "url": "https://www.nbcboston.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/4059847/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T12:09:25Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T12:17:02Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "published_at": "2026-12-06T14:55:35Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+          "published_at": "2026-12-06T15:45:29Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel says it killed Hamas commander in Gaza strike",
+          "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+          "published_at": "2026-12-06T22:19:02Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+          "url": "https://www.wcvb.com/article/us-military-kills-2-drug-boat-caribbean/74624595",
+          "published_at": "2026-12-06T22:28:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+          "published_at": "2026-12-06T23:24:58Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
+          "url": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/",
+          "published_at": "2026-12-06T23:41:58Z"
+        }
+      ]
+    },
+    {
+      "headline": "Attorney general Todd Blanche says he hasn't seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+      "score": 88,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NBC News",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Attorney general Todd Blanche says he hasn't seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+          "url": "https://www.nbcboston.com/news/politics/attorney-general-todd-blanche-nvidia-ceo-jensen-huang-congressional-hearing/4059945/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ\u2019s Blanche Says No Evidence Huang, Nvidia Committed Crime",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
+          "published_at": "2026-12-06T14:19:45Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Todd Blanche says he doesn\u2019t believe Jensen Huang, Nvidia broke laws: Full interview",
+          "url": "https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978",
+          "published_at": "2026-12-06T14:42:56Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Todd Blanche says he doesn\u2019t believe Jensen Huang broke any laws",
+          "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+          "published_at": "2026-12-06T15:10:46Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
+          "published_at": "2026-12-06T18:07:04Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Blanche: \"No evidence\" Jensen Huang has been offered pardon",
+          "url": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
+          "published_at": "2026-12-06T18:55:13Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Transcript: Attorney General Todd Blanche on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+          "url": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/",
+          "published_at": "2026-12-06T19:03:16Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Transcript: Hugging Face CEO Clement Delangue on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+          "url": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
+          "published_at": "2026-12-06T19:03:37Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Face the Nation: Delangue, GOP lawmaker panel",
+          "url": "https://www.cbsnews.com/video/face-the-nation-delangue-gop-lawmaker-panel/",
+          "published_at": "2026-12-06T19:03:57Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Blanche: DOJ doesn't have evidence of Nvidia breaking laws",
+          "url": "https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law/",
+          "published_at": "2026-12-06T19:56:40Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+          "published_at": "2026-12-06T20:23:06Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang\u2019s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+          "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+          "published_at": "2026-12-06T20:36:32Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers seek clearer answers from Nvidia CEO Jensen Huang",
+          "url": "https://www.cbsnews.com/news/jensen-huang-lingering-questions-affair-china-chips-60-minutes/",
+          "published_at": "2026-12-07T00:37:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+      "score": 68,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+          "url": "https://www.nbcboston.com/news/national-international/fort-hood-gunman-execution-firing-squad-2009-mass-shooting/4059671/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.nbcboston.com/news/national-international/army-execution-fort-hood-shooter-nidel-hasan-what-to-know/4059495/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Stay denied; Nidal Hasan to be executed Saturday at Fort Hood, site of 2009 massacre",
+          "url": "https://www.nbcboston.com/news/national-international/fort-hood-gunman-flown-from-kansas-to-texas-ahead-of-execution/4059397/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood shooting survivors, family members discuss execution of gunman",
+          "url": "https://www.cbsnews.com/video/fort-hood-shooting-survivors-family-members-discuss-execution-of-gunman/",
+          "published_at": "2026-12-06T14:23:14Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Barbaric and politicized\u2019: outcry after firing-squad execution of Nidal Hasan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
+          "published_at": "2026-12-06T14:32:16Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
+          "url": "https://www.pbs.org/newshour/nation/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief",
+          "published_at": "2026-12-06T16:54:49Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "The Execution: A firsthand account of Nidal Hasan's firing squad death",
+          "url": "https://www.foxnews.com/us/execution-firsthand-account-nidal-hasans-firing-squad-death",
+          "published_at": "2026-12-06T23:59:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Tornado injures at least 25 people in Arkansas as dangerous storm system pushes across South",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "CBS News",
+        "PBS NewsHour",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T18:43:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Tornado injures at least 25 people in Arkansas as dangerous storm system pushes across South",
+          "url": "https://www.wcvb.com/article/tornado-arkansas-city-storm-system-south/74623313",
+          "published_at": "2026-12-06T18:43:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
+          "published_at": "2026-12-06T20:45:04Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "url": "https://www.boston.com/news/national-news/2026/12/06/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south/",
+          "published_at": "2026-12-06T21:41:56Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Multiple tornados as storm system pushes across South",
+          "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
+          "published_at": "2026-12-07T01:46:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Fight club' with 500 spectators shut down at South Shore warehouse",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Fight club' with 500 spectators shut down at South Shore warehouse",
+          "url": "https://www.nbcboston.com/news/local/fight-club-with-500-spectators-shut-down-at-south-shore-warehouse/4059907/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Man taken to hospital after 500+ discovered in Abington 'fight club'",
+          "url": "https://www.wcvb.com/article/man-taken-to-hospital-officials-break-up-fight-club-abington/74622271",
+          "published_at": "2026-12-06T21:42:00Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Abington officials respond to \u2018fight club\u2019 gathering of hundreds of people",
+          "url": "https://www.boston.com/news/crime/2026/12/06/abington-officials-respond-to-fight-club-gathering-of-hundreds-of-people/",
+          "published_at": "2026-12-06T21:53:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "College Football Playoff bracket: Georgia earns No. 1 seed, Alabama left out",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "College Football Playoff bracket: Georgia earns No. 1 seed, Alabama left out",
+          "url": "https://www.nbcboston.com/news/sports/ncaaf/college-football-playoff-bracket-seeds-matchups-bowl-games-2026-27/4059949/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
+          "url": "https://www.wcvb.com/article/college-football-playoff-bracket-released/74623523",
+          "published_at": "2026-12-06T18:35:00Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "College Football Playoff: First look at first round",
+          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
+          "published_at": "2026-12-06T22:20:43Z"
+        }
+      ]
+    },
+    {
+      "headline": "More than 30 pilot whales stranded on Cape Cod",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "cape cod"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 30 pilot whales stranded on Cape Cod",
+          "url": "https://www.nbcboston.com/news/local/cape-cod-stranded-pilot-whales-dolphins-cold-storage-beach-ifaw/4059749/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "21 pilot whales die in Cape Cod mass stranding, rescue effort",
+          "url": "https://www.masslive.com/capecod/2026/12/21-pilot-whales-die-after-mass-stranding-on-cape-cod-beaches.html",
+          "published_at": "2026-12-06T19:54:06Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Dozens of whales stranded on Cape Cod",
+          "url": "https://www.boston.com/news/local-news/2026/12/06/dozens-of-whales-stranded-on-cape-cod/",
+          "published_at": "2026-12-06T23:29:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "New England Revolution advance to conference finals with 2-1 win over Columbus Crew",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "New England Revolution advance to conference finals with 2-1 win over Columbus Crew",
+          "url": "https://www.nbcboston.com/news/local/new-england-revolution-vs-columbus-crew-mls-playoffs/4059736/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Carles Gil's PK goal in the 89th helps Revolution beat Crew 2-1, advance to conference finals",
+          "url": "https://www.wbur.org/news/2026/12/06/carles-gils-pk-goal-in-the-89th-helps-revolution-beat-crew-2-1-advance-to-conference-finals",
+          "published_at": "2026-12-06T11:40:21Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Revolution to face Charlotte in Eastern Conference final at Gillette Stadium",
+          "url": "https://www.boston.com/sports/new-england-revolution/2026/12/06/revolution-playoff-schedule-eastern-conference-final/",
+          "published_at": "2026-12-07T02:10:19Z"
+        }
+      ]
+    },
+    {
+      "headline": "UMass places men's basketball coach Frank Martin on leave",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass places men's basketball coach Frank Martin on leave",
+          "url": "https://www.nbcboston.com/news/local/umass-placing-mens-basketball-coach-frank-martin-on-leave-report/4059247/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Wake Forest hands UMass lopsided loss in first game since Frank Martin's leave",
+          "url": "https://www.masslive.com/umassbasketball/2026/12/wake-forest-overwhelms-umass-in-first-game-since-frank-martins-leave.html",
+          "published_at": "2026-12-06T22:33:15Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "CFP rewards Wake Forest with No. 4 seed, bye over Texas; BYU gets home game",
+          "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff",
+          "published_at": "2026-12-07T01:52:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "score": 55,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "PBS NewsHour",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-06T05:15:15Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+          "published_at": "2026-12-06T05:15:15Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
+          "url": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
+          "published_at": "2026-12-06T17:52:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Iran's oil exports will dry out by the end of the year, CIA says",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+          "published_at": "2026-12-06T20:17:58Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
+          "url": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him",
+          "published_at": "2026-12-06T22:43:43Z"
+        }
+      ]
+    },
+    {
+      "headline": "House releases transcript of Jensen Huang's closed-door testimony: Here are the highlights",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House releases transcript of Jensen Huang's closed-door testimony: Here are the highlights",
+          "url": "https://www.nbcboston.com/news/national-international/jensen-huang-closed-door-testimony-house/4059517/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
+          "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086",
+          "published_at": "2026-12-06T20:28:20Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers",
+          "url": "https://www.cbsnews.com/news/the-lawmakers-pressing-nvidias-jensen-huang-for-answers-60-minutes-transcript/",
+          "published_at": "2026-12-07T00:37:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man Dies After Brooklyn Subway Attack: What We Know",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "NBC News",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-06T14:55:22Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Man Dies After Brooklyn Subway Attack: What We Know",
+          "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
+          "published_at": "2026-12-06T14:55:22Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Outrage grows over death of Brooklyn chef following subway attack",
+          "url": "https://www.nbcnews.com/news/us-news/daniel-dae-kim-mourns-chef-liang-jie-cai-subway-beating-rcna613093",
+          "published_at": "2026-12-06T17:14:20Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating",
+          "url": "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating",
+          "published_at": "2026-12-07T01:15:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "F-16 may have been downed by friendly fire, officials say",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "F-16 may have been downed by friendly fire, officials say",
+          "url": "https://www.nbcboston.com/news/national-international/f-16-strait-of-hormuz-pilot/4059525/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
+          "published_at": "2026-12-06T20:40:35Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
+          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+          "published_at": "2026-12-06T21:01:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "Celtics-Pistons recap: Jayson Tatum leads C's to NBA Cup quarterfinal win",
+      "score": 44,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics-Pistons recap: Jayson Tatum leads C's to NBA Cup quarterfinal win",
+          "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-celtics-taking-on-pistons-in-nba-cup-quarterfinals/4059550/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
+          "url": "https://www.nbcboston.com/nba/nba-cup-quarterfinals-bracket-schedule-where-to-watch/4058908/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA Cup: Quarterfinal takeaways, updates and more",
+          "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+          "published_at": "2026-12-06T21:21:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump Demands Fed Make \u2018Giant\u2019 Rate Cut Ahead of Expected Hike",
+      "score": 39,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "NBC News",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-06T16:14:51Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Demands Fed Make \u2018Giant\u2019 Rate Cut Ahead of Expected Hike",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike",
+          "published_at": "2026-12-06T16:14:51Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+          "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+          "published_at": "2026-12-06T18:09:29Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut",
+          "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
+          "published_at": "2026-12-07T00:33:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Gambian president wins third term in tight election",
+      "score": 38,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-06T18:53:33Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Gambian president wins third term in tight election",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T18:53:33Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Gambia\u2019s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "published_at": "2026-12-06T21:15:58Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Gambian President Adama Barrow secures third term",
+          "url": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+          "published_at": "2026-12-06T23:14:59Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors",
+      "score": 36,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News"
+      ],
+      "first_seen": "2026-12-06T23:37:25Z",
+      "reports": [
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors",
+          "url": "https://www.foxnews.com/outkick-sports/ex-raptors-forward-jontay-porter-admits-betting-500-million-rigging-nba-props-mafia-creditors",
+          "published_at": "2026-12-06T23:37:25Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "How ex-Raptors forward Jontay Porter bet on his games, what happened when he was caught | 60 Minutes",
+          "url": "https://www.cbsnews.com/video/jontay-porter-60-minutes-video-2026-12-06/",
+          "published_at": "2026-12-07T00:35:09Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "60 Minutes Transcript: Jontay Porter's gambling addiction",
+          "url": "https://www.cbsnews.com/news/jontay-porter-banned-from-the-nba-for-sports-gambling-speaks-out-60-minutes-transcript/",
+          "published_at": "2026-12-07T00:37:09Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "How Jontay Porter came to terms with his NBA ban",
+          "url": "https://www.cbsnews.com/news/jontay-porter-gambling-addiction-nba-60-minutes/",
+          "published_at": "2026-12-07T00:37:10Z"
+        }
+      ]
+    },
+    {
+      "headline": "Rep. Jake Auchincloss on Jensen Huang, climate, and priorities in a lame duck session",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Rep. Jake Auchincloss on Jensen Huang, climate, and priorities in a lame duck session",
+          "url": "https://www.nbcboston.com/news/politics/at-issue/rep-jake-auchincloss-interview/4059441/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448",
+          "published_at": "2026-12-06T16:43:46Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump posts pictures that appear to show Kennedy Center post-renovation",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump posts pictures that appear to show Kennedy Center post-renovation",
+          "url": "https://www.nbcboston.com/news/national-international/trump-posts-pictures-that-appear-to-show-kennedy-center-post-renovation/4059842/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+          "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+          "published_at": "2026-12-07T02:05:50Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump picks U.N. Ambassador Mike Waltz as press secretary",
+      "score": 34,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-06T05:27:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump picks U.N. Ambassador Mike Waltz as press secretary",
+          "url": "https://www.nbcboston.com/news/national-international/mike-waltz-next-white-house-press-secretary/4059601/",
+          "published_at": "2026-12-06T05:27:51Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+          "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+          "published_at": "2026-12-06T17:08:54Z"
+        }
+      ]
+    }
+  ]
+}

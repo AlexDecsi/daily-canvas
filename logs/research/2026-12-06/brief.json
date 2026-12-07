@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-07T02:14:30Z",
+  "candidates_considered": 25,
+  "rationale": "Chuck Schumer's announcement that he will not seek reelection in 2028 is the top-ranked cluster by a clear margin (score 180; 11 US outlets, 9 front pages including NPR, PBS/AP, the New York Times, CBS, Politico and Boston outlets WBUR, NBC Boston and MassLive). It is a discrete, confirmed national political event: the incoming Senate majority leader setting the end of a career in public office that began in 1974, days after he beat back a leadership challenge. Set aside: Gadi Eisenkot's bid to form an Israeli government (score 154; international and still pending a parliament vote), the Houthi-claimed strike on a Riyadh skyscraper and the F-16 loss in the Mideast (international, details still developing), the Patriots' upset of the Bills and other Boston items (less significant nationally), and the Arkansas tornado (narrower coverage). One story only: none of the others shares a scene with a New York news conference.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Chuck Schumer says he will not seek reelection in 2028",
+      "facts": [
+        "On Sunday, Dec. 6, Sen. Chuck Schumer of New York announced at a news conference in New York City that he will not seek reelection to the Senate in 2028 (NPR, AP via PBS).",
+        "Schumer, 76, first won public office in 1974 and is in his fifth Senate term, which runs through Jan. 3, 2029; NPR says his retirement will close more than a half-century in public life (NPR, AP via PBS).",
+        "Last week Senate Democrats re-elected him as their leader, the incoming majority leader, after rejecting a challenge from Sen. Chris Van Hollen of Maryland (NPR, AP via PBS).",
+        "He said it was time to pass the baton to a new generation of Democratic leaders after the party's November midterm wins, which gave Democrats 56 Senate seats (NPR, AP via PBS).",
+        "He will lead Senate Democrats in the majority in the next Congress; Sen. Brian Schatz, elected his No. 2, is seen as an early front-runner to succeed him as leader, and Rep. Alexandria Ocasio-Cortez is widely discussed as a possible contender for his seat (NPR, AP via PBS).",
+        "Schumer became Senate Democratic leader in 2017 and was the first Jewish person to lead the Senate (AP via PBS)."
+      ],
+      "people": [
+        {
+          "name": "Chuck Schumer",
+          "public_figure": true,
+          "verified_action": "Speaking to reporters at a news conference in New York City, announcing he will not seek reelection in 2028 (NPR photo caption and text; AP via PBS). Drawn as an editorial caricature from documented traits (thinning grey hair, glasses worn low on the nose, dark suit), speaking at a lectern with microphones."
+        },
+        {
+          "name": "Reporters and photographers",
+          "public_figure": false,
+          "verified_action": "Present at the news conference; AP says he spoke to reporters. Drawn generic and unrecognizable, mostly from behind, with cameras and microphones."
+        }
+      ],
+      "visual_notes": "Visual idea: a long shadow at sundown. From low among the press, Schumer speaks at a lectern bristling with microphones, set against a giant low marigold sun sinking behind a cobalt Manhattan skyline; the light throws his long shadow across the floor toward the reporters. The sunset and skyline are a clearly illustrative backdrop for the end of a half-century career and for New York, not a claim about the real venue (indoor/outdoor setting unverified). Not drawn: Van Hollen, Schatz, Ocasio-Cortez, any text, signs, seals, logos, flags or quotes.",
+      "confidence": "high: announcement, date, place (New York news conference), age, 1974 start, term end, leadership vote and 56 seats reported independently by NPR (own reporting) and the AP (via PBS).",
+      "sources": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "title": "Democratic leader Chuck Schumer to retire at the end of 2028",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+          "published_at": "2026-12-06T12:25:35Z",
+          "checked_at": "2026-12-07T02:14:00Z",
+          "checked": "article text and photo caption (press conference, Dec. 6, 2026, New York City)"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "wire": "AP",
+          "title": "Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+          "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
+          "published_at": "2026-12-06T15:16:11Z",
+          "checked_at": "2026-12-07T02:14:00Z",
+          "checked": "article text (AP, Mary Clare Jalonick, Washington dateline)"
+        }
+      ]
+    }
+  ]
+}
