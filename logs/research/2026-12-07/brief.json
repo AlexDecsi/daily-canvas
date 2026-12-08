@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-08T02:25:00Z",
+  "candidates_considered": 25,
+  "rationale": "NASA's release of the first images from the Nancy Grace Roman Space Telescope is the top-ranked cluster (score 151; 9 US outlets and 8 front pages, including NBC, NPR, PBS, CBS, ABC, Fox and the Boston Globe and WCVB). It is a discrete, confirmed national science milestone for a $4.3 billion NASA flagship, with primary NASA material plus independent reporting. Set aside: the White House's use of a $300 million TikTok settlement for D.C. projects (score 148, a close second, but the story is a funding dispute still unfolding, with legality contested and few concrete visuals that would not be speculative), the Supreme Court argument on parental rights and transgender minors (no decision yet), the fatal Brooklyn subway attack (a tragedy involving a private individual and a minor defendant), and Boston items (less significant nationally). One story only: none of the others shares a scene with the telescope unveiling.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "NASA releases the Roman Space Telescope's first images",
+      "facts": [
+        "On Monday, Dec. 7, NASA released the first seven images from the Nancy Grace Roman Space Telescope, unveiled at the American Geophysical Union's annual meeting in San Francisco (NASA release; NBC News describes a Monday news conference).",
+        "The images show the Orion Nebula, the Milky Way's core (about 300 million stars), the Carina Nebula complex, the Large Magellanic Cloud, the galaxy Fornax A and the galaxy cluster Abell 3128 (NASA, NBC); NASA also released a coronagraph test video of the star Beta Carinae.",
+        "NASA Administrator Jared Isaacman took part in the announcement and praised the team (NASA release, NBC).",
+        "Roman launched in late August aboard a SpaceX rocket and spent about three months travelling to its observing point roughly 930,000 miles from Earth (NBC; NASA gives the Aug. 30 launch date).",
+        "NBC reports the bus-size, $4.3 billion telescope has a nearly 8-foot mirror and can survey the sky about 1,000 times faster than Hubble; NASA expects full science operations by Jan. 1, 2027.",
+        "The telescope is named for Nancy Grace Roman, NASA's first chief of astronomy, appointed in 1959 (NBC)."
+      ],
+      "people": [
+        {
+          "name": "Presenter at the unveiling",
+          "public_figure": false,
+          "verified_action": "A NASA official presenting the first images at the unveiling (NASA release: unveiled at the AGU meeting; NBC: Monday news conference). Drawn small, generic and unidentified at a lectern beside the screen; not drawn as Isaacman or any specific person, since who stood where on stage was not verified."
+        },
+        {
+          "name": "Audience of scientists",
+          "public_figure": false,
+          "verified_action": "Attendees at the AGU annual meeting where the images were unveiled (NASA release). Drawn as generic, unrecognizable silhouettes from behind, looking up at the screen; crowd size not claimed."
+        }
+      ],
+      "visual_notes": "Visual idea: the universe spills out of the screen. From behind the dark heads of a seated audience, a towering projection screen glows with an illustrated, Orion-Nebula-like cloud of stars and gas that spills past the screen's edges into the dark hall; a tiny presenter at a lectern stands at its foot, and far above, the small telescope drifts in the spilled starfield. The image on screen is an illustrative rendering inspired by the released Orion image, not a reproduction; the telescope is drawn generic (tube with open aperture and a flat panel) because its exact appearance was not verified from the sources read. Not drawn: any text, logos, NASA insignia, named individuals, quotes.",
+      "confidence": "high: date, seven images and their subjects, AGU venue, Isaacman's involvement, launch and distance reported by NASA (primary) and NBC News (own reporting). Single-source items (cost, mirror size, speed vs. Hubble, Roman biography) are attributed to NBC. NPR page could not be loaded.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "published_at": "2026-12-07T20:37:09Z",
+          "checked_at": "2026-12-08T02:20:00Z",
+          "checked": "release text (RELEASE26-101, dated Dec. 7, 2026)"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "title": "See the long-awaited first images from NASA's Nancy Grace Roman Space Telescope",
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+          "published_at": "2026-12-07T20:55:38Z",
+          "checked_at": "2026-12-08T02:20:00Z",
+          "checked": "article text (Evan Bush; published 3:55 p.m. EST, updated 4:50 p.m. EST)"
+        }
+      ]
+    }
+  ]
+}

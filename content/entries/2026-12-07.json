@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "published_at": "2026-12-08T02:18:33.108419Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "NASA's Roman telescope sends its first images",
+  "caption": "NASA on Monday released the first seven images from the Nancy Grace Roman Space Telescope, including the Orion Nebula and the crowded core of the Milky Way, unveiled at a scientific meeting in San Francisco. Launched in August, the $4.3 billion telescope is built to map the sky far faster than Hubble; NASA expects full science operations by Jan. 1.",
+  "stories": [
+    {
+      "name": "NASA releases the Roman Space Telescope's first images",
+      "role": "focal",
+      "facts": [
+        "On Monday, Dec. 7, NASA released the first seven images from the Nancy Grace Roman Space Telescope, unveiled at the American Geophysical Union's annual meeting in San Francisco (NASA release; NBC News describes a Monday news conference).",
+        "The images show the Orion Nebula, the Milky Way's core (about 300 million stars), the Carina Nebula complex, the Large Magellanic Cloud, the galaxy Fornax A and the galaxy cluster Abell 3128 (NASA, NBC); NASA also released a coronagraph test video of the star Beta Carinae.",
+        "NASA Administrator Jared Isaacman took part in the announcement and praised the team (NASA release, NBC).",
+        "Roman launched in late August aboard a SpaceX rocket and spent about three months travelling to its observing point roughly 930,000 miles from Earth (NBC; NASA gives the Aug. 30 launch date).",
+        "NBC reports the bus-size, $4.3 billion telescope has a nearly 8-foot mirror and can survey the sky about 1,000 times faster than Hubble; NASA expects full science operations by Jan. 1, 2027.",
+        "The telescope is named for Nancy Grace Roman, NASA's first chief of astronomy, appointed in 1959 (NBC)."
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "published_at": "2026-12-07T20:37:09Z"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "See the long-awaited first images from NASA's Nancy Grace Roman Space Telescope",
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+          "published_at": "2026-12-07T20:55:38Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-07.svg",
+    "format": "svg",
+    "alt": "Editorial illustration: from behind the dark, rim-lit heads of a seated audience, a huge projection screen shows an illustrated glowing nebula of magenta, rose and apricot gas with a bright cluster of young stars and dark pillars of dust. Plumes of teal and pink gas spill over the screen's edges into the hall, a small space telescope with solar panels floats beside it, and a presenter gestures up at the screen. Represents NASA's Dec. 7 release of the Roman Space Telescope's first images.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

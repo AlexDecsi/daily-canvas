@@ -1,0 +1,1828 @@
+{
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-08T02:12:51.795023Z",
+  "items_considered": 584,
+  "candidates": [
+    {
+      "headline": "WATCH: NASA unveils Nancy Grace Roman Space Telescope's first images of the cosmos",
+      "score": 151,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 1,
+        "front_pages": 8,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "Fox News",
+        "NASA",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-07T19:53:16Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: NASA unveils Nancy Grace Roman Space Telescope's first images of the cosmos",
+          "url": "https://www.pbs.org/newshour/science/watch-live-nasa-unveils-nancy-grace-roman-space-telescopes-first-images-of-the-cosmos",
+          "published_at": "2026-12-07T19:53:16Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "In Single New Image, NASA\u2019s Roman Captures Galaxy in Flux",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+          "published_at": "2026-12-07T20:32:40Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "NASA\u2019s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+          "published_at": "2026-12-07T20:34:40Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "NASA\u2019s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+          "published_at": "2026-12-07T20:36:13Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "NASA\u2019s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+          "published_at": "2026-12-07T20:36:30Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "published_at": "2026-12-07T20:37:09Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "See the long-awaited first images from NASA\u2019s Nancy Grace Roman Space Telescope",
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+          "published_at": "2026-12-07T20:55:38Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T21:42:06Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "published_at": "2026-12-07T21:57:52Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "NASA releases first deep-space photos from 'extraordinary' new Roman telescope",
+          "url": "https://www.foxnews.com/science/nasa-releases-first-deep-space-photos-from-extraordinary-new-roman-telescope",
+          "published_at": "2026-12-07T22:15:30Z"
+        },
+        {
+          "publisher": "NASA",
+          "group": "nasa",
+          "kind": "press",
+          "wire": false,
+          "title": "NASA\u2019s Roman Space Telescope First Images Revealed",
+          "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+          "published_at": "2026-12-07T23:12:16Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "NASA's Roman telescope returns jaw-dropping first images from space",
+          "url": "https://www.wcvb.com/article/nasa-nancy-grace-roman-telescope-returns-first-images-from-space/74632415",
+          "published_at": "2026-12-07T23:58:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: What stands out most in new space images",
+          "url": "https://abcnews.com/video/138735802/",
+          "published_at": "2026-12-08T00:52:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "NASA releases first breathtaking images from Roman Space Telescope",
+          "url": "https://www.cbsnews.com/video/nasa-releases-first-breathtaking-images-roman-space-telescope/",
+          "published_at": "2026-12-08T01:12:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "See spectacular images from NASA's newest space telescope",
+          "url": "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/",
+          "published_at": "2026-12-08T01:29:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "NASA unveils stunning \"first light\" images from the Roman Space Telescope",
+          "url": "https://www.cbsnews.com/video/nasa-unveils-first-images-from-roman-space-telescope/",
+          "published_at": "2026-12-08T01:31:38Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "NASA\u2019s Roman telescope delivers its jaw-dropping first images",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/nasa-roman-telescope-universe-images/",
+          "published_at": "2026-12-08T01:34:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "White House tapping $300 million TikTok settlement to fund Trump\u2019s arch and other projects",
+      "score": 148,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "ESPN",
+        "MassLive",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-07T16:19:06Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "White House tapping $300 million TikTok settlement to fund Trump\u2019s arch and other projects",
+          "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
+          "published_at": "2026-12-07T16:19:06Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration used $300 million TikTok settlement to fund D.C. makeover",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/trump-tiktok-settlement-funding-dc-makeover/",
+          "published_at": "2026-12-07T16:30:37Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T20:59:09Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrat to meet with Trump, sparking speculation of party switch, White House job",
+          "url": "https://www.masslive.com/politics/2026/12/democrat-who-angered-party-to-meet-with-trump-sparking-speculation-of-gop-turn.html",
+          "published_at": "2026-12-07T21:36:45Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+          "published_at": "2026-12-07T21:38:10Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump faces congressional backlash over using TikTok funds for memorials",
+          "url": "https://thehill.com/homenews/administration/6264496-trump-tiktok-settlement-arch/",
+          "published_at": "2026-12-07T22:59:40Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump adds empty presidential portrait to White House colonnade teasing 2028 successor",
+          "url": "https://thehill.com/homenews/administration/6264571-trump-adds-empty-portrait/",
+          "published_at": "2026-12-07T23:02:51Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Knicks owner gifts Trump championship ring during White House visit without players",
+          "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
+          "published_at": "2026-12-07T23:35:56Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+          "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
+          "published_at": "2026-12-07T23:40:48Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "New York Knicks owner James Dolan presents Donald Trump NBA championship ring",
+          "url": "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan",
+          "published_at": "2026-12-07T23:44:46Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+          "published_at": "2026-12-07T23:46:04Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Government using $300 million from TikTok settlement for Trump's D.C. makeover",
+          "url": "https://www.cbsnews.com/video/government-using-300-million-tiktok-settlement-for-trumps-dc-makeover/",
+          "published_at": "2026-12-08T00:20:06Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Knicks' Dolan gives Trump championship ring; staffers still waiting",
+          "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+          "published_at": "2026-12-08T00:41:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ settlement funds funneled into Trump D.C. remodeling projects",
+          "url": "https://www.cbsnews.com/video/doj-settlement-funds-funneled-trump-dc-remodeling-projects/",
+          "published_at": "2026-12-08T01:08:20Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+          "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+          "published_at": "2026-12-08T01:12:37Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's arch, D.C. makeover funded by TikTok settlement with DOJ",
+          "url": "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/",
+          "published_at": "2026-12-08T01:14:53Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump used DOJ's TikTok settlement funds to fund D.C. makeover projects",
+          "url": "https://www.cbsnews.com/video/trump-used-dojs-tiktok-settlement-funds-fund-dc-makeover-projects/",
+          "published_at": "2026-12-08T01:25:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he\u2019s \u2018entitled\u2019 to use TikTok settlement money for triumphal arch",
+          "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+          "published_at": "2026-12-08T01:38:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court weighs parental rights case related to transgender youth care",
+      "score": 113,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "MassLive",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-07T10:27:20Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs parental rights case related to transgender youth care",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-hears-case-parental-rights-dispute-laws-transgender-runaways/4060356/",
+          "published_at": "2026-12-07T10:27:20Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs laws for runaway youth",
+          "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/",
+          "published_at": "2026-12-07T18:00:58Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US supreme court weighs challenge to trans youth protection law",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
+          "published_at": "2026-12-07T18:07:49Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Justices Seem Receptive to Parental Rights in Case Over Trans Minors",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+          "published_at": "2026-12-07T19:43:35Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to hear fight over Arizona voting laws",
+          "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+          "published_at": "2026-12-07T19:47:29Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court hears case on parental rights, transgender minors",
+          "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/",
+          "published_at": "2026-12-07T19:48:21Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+          "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+          "published_at": "2026-12-07T20:14:20Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Estimates of AR-15s in America vary by millions. Here\u2019s why the Supreme Court cares",
+          "url": "https://www.masslive.com/news/2026/12/how-many-ar-15s-are-in-america-nobody-knows-for-sure-and-the-supreme-court-may-care.html",
+          "published_at": "2026-12-07T20:30:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Justices seem receptive to parental rights in case over trans minors",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/supreme-court-parental-rights-transgender-minors/",
+          "published_at": "2026-12-07T21:45:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/supreme-court-arguments-protecting-transgender-youth/",
+          "published_at": "2026-12-07T23:00:45Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
+          "published_at": "2026-12-07T23:50:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighing whether parents can challenge Washington laws on runaway youth",
+          "url": "https://www.cbsnews.com/video/supreme-court-weighing-whether-parents-can-challenge-washington-laws-on-runaway-youth/",
+          "published_at": "2026-12-08T01:44:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Outrage grows over death of Brooklyn chef following subway attack",
+      "score": 112,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "Boston.com",
+        "CBS News",
+        "Fox News",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-07T05:15:49Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Outrage grows over death of Brooklyn chef following subway attack",
+          "url": "https://www.nbcboston.com/news/national-international/outrage-death-brooklyn-chef-following-subway-attack/4060176/",
+          "published_at": "2026-12-07T05:15:49Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Thousands honor chef killed in NYC subway attack",
+          "url": "https://abcnews.com/video/138718611/",
+          "published_at": "2026-12-07T14:59:52Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Charges against 17-year-old in subway attack of NYC chef upgraded to murder",
+          "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+          "published_at": "2026-12-07T19:43:23Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A 17 year old is indicted on murder charges in the Chinese chef\u2019s NYC subway beating death",
+          "url": "https://www.bostonglobe.com/2026/12/07/world/new-york-subway-beating-china-protest/",
+          "published_at": "2026-12-07T20:02:31Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fatal beating of chef on subway platform rekindles passengers\u2019 fears",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/fatal-beating-chef-subway-platform-rekindles-passengers-fears/",
+          "published_at": "2026-12-07T20:47:21Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T22:39:30Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T23:00:49Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A 17 year old is indicted on murder charges in the Chinese chef\u2019s NYC subway beating death",
+          "url": "https://www.boston.com/news/crime/2026/12/07/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/",
+          "published_at": "2026-12-07T23:10:12Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Two teens charged with murder over killing of chef in New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+          "published_at": "2026-12-07T23:15:05Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Family of immigrant chef killed in NYC subway attack speaks out",
+          "url": "https://www.cbsnews.com/news/jie-cai-liang-family-nyc-subway-attack-visas/",
+          "published_at": "2026-12-07T23:36:35Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
+          "url": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways",
+          "published_at": "2026-12-07T23:45:31Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC finally responds to NYC chef\u2019s murder 12 days after attack following Daniel Penny callout",
+          "url": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
+          "published_at": "2026-12-08T00:30:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Teens charged with murder in alleged NYC subway beating death of immigrant",
+          "url": "https://www.cbsnews.com/video/teens-charged-murder-alleged-nyc-subway-beating-death-immigrant/",
+          "published_at": "2026-12-08T00:59:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "13-year-old suspect in Jacky Liang Brooklyn subway beating had 2 other open cases",
+          "url": "https://www.foxnews.com/us/13-year-old-suspect-jacky-liang-brooklyn-subway-beating-2-other-open-cases",
+          "published_at": "2026-12-08T01:07:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia's top lawyer didn't \u2018know what Jensen was thinking' taking his devices to China",
+      "score": 92,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NBC News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-07T05:56:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's top lawyer didn't \u2018know what Jensen was thinking' taking his devices to China",
+          "url": "https://www.nbcboston.com/news/national-international/nvidia-lawyer-jensen-huang-china/4060722/",
+          "published_at": "2026-12-07T05:56:51Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s top lawyer told lawmakers he can\u2019t explain why Jensen Huang took personal devices to China",
+          "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+          "published_at": "2026-12-07T21:28:13Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/nvidia-congressional-panel-jensen-huang/",
+          "published_at": "2026-12-07T21:56:24Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Huang's Testimony Was Not Credible, Says Sen. Scott",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/jensen-huang-s-testimony-was-not-credible-scott-says-video",
+          "published_at": "2026-12-07T22:52:18Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Sen. Scott on Possible Govt. Shutdown, Nvidia's CEO",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/sen-scott-on-possible-govt-shutdown-nvidia-s-ceo-video",
+          "published_at": "2026-12-07T23:04:33Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+          "published_at": "2026-12-08T00:00:31Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Top Lawyer Says He Wonders if Affair Colored Jensen Huang\u2019s Decisions",
+          "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+          "published_at": "2026-12-08T01:53:29Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Takeaways from Nvidia general counsel Tim Teter's House interview",
+          "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
+          "published_at": "2026-12-08T02:04:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump Threatens Ukraine Aid Cuts If US Government Shuts Down",
+      "score": 77,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Bloomberg",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-07T18:52:58Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Threatens Ukraine Aid Cuts If US Government Shuts Down",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+          "published_at": "2026-12-07T18:52:58Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn\u2019t avert shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+          "published_at": "2026-12-07T21:01:51Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump threatens removal of US troops from around the world if government shuts down",
+          "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
+          "published_at": "2026-12-07T21:51:27Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
+          "published_at": "2026-12-07T22:59:26Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. aid cuts threaten HIV treatment and research in South Africa",
+          "url": "https://www.pbs.org/newshour/show/u-s-aid-cuts-threaten-hiv-treatment-and-research-in-south-africa",
+          "published_at": "2026-12-07T23:30:02Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Hegseth readies memo to suspend all Ukraine support if government shuts down",
+          "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/",
+          "published_at": "2026-12-08T01:03:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "The 2027 Golden Globe nominations are here. See the complete list",
+      "score": 72,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T08:20:37Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The 2027 Golden Globe nominations are here. See the complete list",
+          "url": "https://www.nbcboston.com/entertainment/entertainment-news/the-2027-golden-globe-nominations-complete-list/4060242/",
+          "published_at": "2026-12-07T08:20:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Matt Damon\u2019s \u2018The Odyssey\u2019 leads 2027 Golden Globe nominations. See the full list.",
+          "url": "https://www.bostonglobe.com/2026/12/07/arts/golden-globes-nominations/",
+          "published_at": "2026-12-07T14:17:24Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+          "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T15:58:57Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "'The Odyssey' leads Golden Globe nominations",
+          "url": "https://www.nbcnews.com/video/golden-globes-nominations-announced-with-the-odyssey-leading-274777157644",
+          "published_at": "2026-12-07T16:18:39Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'",
+          "url": "https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything",
+          "published_at": "2026-12-07T19:46:27Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Snubs and surprises from this year's Golden Globe nominations",
+          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T21:19:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "score": 70,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Los Angeles Times",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-07T15:21:07Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T15:21:07Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+          "published_at": "2026-12-07T16:01:51Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Seven-day countdown for Israel\u2019s parliament to vote on Eisenkot government officially under way \u2013 as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+          "published_at": "2026-12-07T17:50:13Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s Eisenkot faces battle in vote to unseat Netanyahu",
+          "url": "https://www.bostonglobe.com/2026/12/07/world/israels-eisenkot-faces-battle-vote-unseat-netanyahu/",
+          "published_at": "2026-12-07T22:48:55Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Israeli army chief Eisenkot says his unexpected coalition can oust Netanyahu",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-07/former-israeli-army-chief-gadi-eisenkot-says-his-coalition-may-have-votes-to-oust-netanyahu",
+          "published_at": "2026-12-07T22:58:26Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up",
+          "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up",
+          "published_at": "2026-12-07T23:53:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump to receive Knicks championship ring, jersey after historic win",
+      "score": 68,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "MassLive",
+        "NBC News",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-07T20:30:21Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump to receive Knicks championship ring, jersey after historic win",
+          "url": "https://www.masslive.com/politics/2026/12/trump-to-receive-knicks-championship-ring-jersey-after-historic-win.html",
+          "published_at": "2026-12-07T20:30:21Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "President Trump receives NBA championship ring, jersey from Knicks owner",
+          "url": "https://www.nbcnews.com/sports/nba/president-trump-nba-championship-ring-jersey-knicks-james-dolan-rcna613381",
+          "published_at": "2026-12-07T20:42:12Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Knicks owner gifts Trump an NBA championship ring and jersey \u2014 without the players",
+          "url": "https://www.wcvb.com/article/knicks-trump-nba-championship-ring-jersey-no-players/74633587",
+          "published_at": "2026-12-07T22:36:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Knicks owner James Dolan brushes off critics, delivers player-grade title ring to Donald Trump",
+          "url": "https://www.foxnews.com/outkick-sports/knicks-owner-james-dolan-brushes-off-critics-delivers-player-grade-title-ring-donald-trump",
+          "published_at": "2026-12-07T22:39:56Z"
+        }
+      ]
+    },
+    {
+      "headline": "MBTA chief faces heated questioning on Blue Hill Ave. bus lane project",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "mbta"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-07T08:02:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "MBTA chief faces heated questioning on Blue Hill Ave. bus lane project",
+          "url": "https://www.nbcboston.com/news/local/mbta-chief-to-meet-with-boston-city-council-on-blue-hill-ave-bus-lane-project/4060234/",
+          "published_at": "2026-12-07T08:02:51Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston City Council, Eng meet Monday for \u2018working session\u2019 on MBTA\u2019s Blue Hill Ave. redesign",
+          "url": "https://www.wbur.org/news/2026/12/07/boston-city-council-blue-hill-avenue-eng-mbta-working-session",
+          "published_at": "2026-12-07T12:31:19Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Three cheers for 3 a.m.? Boston City Council weighing proposal to keep bars open an hour later.",
+          "url": "https://www.bostonglobe.com/2026/12/07/metro/boston-bars-3-am-open/",
+          "published_at": "2026-12-07T15:03:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Updated Patriots playoff odds after New England's upset win over Bills",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T09:47:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Updated Patriots playoff odds after New England's upset win over Bills",
+          "url": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/updated-playoff-odds-chances-cleveland-browns-afc/4060336/",
+          "published_at": "2026-12-07T09:47:04Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Can the Patriots follow the Bills upset with another? Experts release early Vikings-Patriots predictions and odds",
+          "url": "https://www.masslive.com/betting/2026/12/can-the-patriots-follow-the-bills-upset-with-another-experts-release-early-vikings-patriots-predictions-and-odds.html",
+          "published_at": "2026-12-07T21:16:15Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "These five less-heralded Patriots helped them pull off Sunday\u2019s upset win over the Bills",
+          "url": "https://www.bostonglobe.com/2026/12/07/sports/patriots-bills-unsung-players/",
+          "published_at": "2026-12-07T21:43:21Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Someone easily could have been killed': Bricks rain down on Boston sidewalk",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-07T11:47:44Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Someone easily could have been killed': Bricks rain down on Boston sidewalk",
+          "url": "https://www.nbcboston.com/news/local/someone-easily-could-have-been-killed-bricks-rain-down-on-boston-sidewalk/4060408/",
+          "published_at": "2026-12-07T11:47:44Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Bricks plunge from facade of commercial building in downtown Boston: \u2018Somebody could have been killed\u2019",
+          "url": "https://www.bostonglobe.com/2026/12/07/metro/bricks-facade-fall-boston-building/",
+          "published_at": "2026-12-07T21:28:04Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Brick fa\u00e7ade collapses onto downtown Boston sidewalk",
+          "url": "https://www.wcvb.com/article/brick-facade-collapses-downtown-boston-pearl-street/74631201",
+          "published_at": "2026-12-07T22:41:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Beach Boys\u2019 icon cause of death revealed",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "MassLive",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-07T23:04:44Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Beach Boys\u2019 icon cause of death revealed",
+          "url": "https://www.masslive.com/entertainment/2026/12/beach-boys-icon-cause-of-death-revealed-was-dealing-with-ailments-for-years.html",
+          "published_at": "2026-12-07T23:04:44Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Beach Boys co-founder Mike Love's cause of death revealed: report",
+          "url": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-loves-cause-death-revealed-report",
+          "published_at": "2026-12-08T01:37:15Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Beach Boys' Mike Love's cause of death confirmed. Here's what his death certificate says",
+          "url": "https://www.wcvb.com/article/malibu-mike-love-cause-of-death-report/74634955",
+          "published_at": "2026-12-08T01:48:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "One day after a judge cleared the way for Kennedy Center closure, Trump posts a drastic rendering of a remade building",
+      "score": 63,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T17:00:21Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "One day after a judge cleared the way for Kennedy Center closure, Trump posts a drastic rendering of a remade building",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/trump-kennedy-center-renovations-images/",
+          "published_at": "2026-12-07T17:00:21Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Trump bestows Kennedy Center Honors Medallions on this year's awardees",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-bestows-kennedy-center-honors-medallions-on-this-years-awardees",
+          "published_at": "2026-12-07T20:00:57Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Attends Off-Site Kennedy Center Gala After Building Closes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-heralds-kennedy-center-honorees-ahead-of-off-site-gala",
+          "published_at": "2026-12-07T20:53:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Kennedy Center Honors move across town as the venue is closed for repairs",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/kennedy-center-honors/",
+          "published_at": "2026-12-07T21:02:37Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says Kennedy Center construction will start soon",
+          "url": "https://www.cbsnews.com/news/trump-kennedy-center-construction-renovation-renderings/",
+          "published_at": "2026-12-08T01:30:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump demands \u2018giant' Fed rate cut, days before an expected hike",
+      "score": 62,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "CNBC",
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-07T07:56:27Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump demands \u2018giant' Fed rate cut, days before an expected hike",
+          "url": "https://www.nbcboston.com/news/national-international/trump-demands-fed-rate-cut-before-expected-hike/4060219/",
+          "published_at": "2026-12-07T07:56:27Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Fed is expected to raise interest rates. Here's what it could mean for your credit card debt",
+          "url": "https://www.cnbc.com/select/how-a-fed-rate-hike-could-affect-your-credit-card-debt/",
+          "published_at": "2026-12-07T12:00:01Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+          "published_at": "2026-12-07T18:39:32Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+          "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+          "published_at": "2026-12-07T20:42:19Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
+          "url": "https://www.wcvb.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
+          "published_at": "2026-12-08T00:53:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T09:44:28Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+          "published_at": "2026-12-07T09:44:28Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Buffalo grocery store gunman faces death penalty trial in killing of 10 Black people",
+          "url": "https://www.nbcnews.com/news/us-news/new-york-grocery-store-gunman-faces-federal-death-penalty-trial-rcna613250",
+          "published_at": "2026-12-07T12:37:22Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "New York gunman showed \u2018no mercy\u2019 in killing 10 Black people, prosecutor says in death penalty case",
+          "url": "https://www.bostonglobe.com/2026/12/07/nation/new-york-grocery-shooting-trial/",
+          "published_at": "2026-12-07T20:07:29Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case",
+          "url": "https://www.pbs.org/newshour/nation/new-york-gunman-showed-no-mercy-in-killing-10-black-people-prosecutor-says-in-death-penalty-case",
+          "published_at": "2026-12-07T20:57:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "score": 62,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Boston.com",
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T11:28:46Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:28:46Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Search for missing plane resumes more than 12 years after disappearance",
+          "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
+          "published_at": "2026-12-07T12:08:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "url": "https://www.bostonglobe.com/2026/12/07/world/malaysia-resumes-search-mh370/",
+          "published_at": "2026-12-07T20:23:30Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "url": "https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
+          "published_at": "2026-12-07T21:01:43Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "url": "https://www.boston.com/news/world-news/2026/12/07/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years/",
+          "published_at": "2026-12-08T00:57:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "Sen. Chuck Schumer says he won't run for reelection in 2028",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NPR"
+      ],
+      "first_seen": "2026-12-07T06:11:14Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Sen. Chuck Schumer says he won't run for reelection in 2028",
+          "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307",
+          "published_at": "2026-12-07T06:11:14Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "published_at": "2026-12-07T12:09:08Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What Sen. Chuck Schumer's decision not to run for reelection means for the Senate",
+          "url": "https://www.cbsnews.com/video/why-sen-chuck-schumer-wont-seek-reelection-in-2028/",
+          "published_at": "2026-12-08T00:06:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "Tesla, SpaceX won't merge after failing to agree to terms",
+      "score": 51,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "Bloomberg",
+        "CNBC",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T14:37:41Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Tesla, SpaceX won't merge after failing to agree to terms",
+          "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
+          "published_at": "2026-12-07T14:37:41Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+          "url": "https://www.bostonglobe.com/2026/12/07/business/tesla-spacex-end-merger/",
+          "published_at": "2026-12-07T18:05:56Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
+          "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+          "published_at": "2026-12-07T19:34:54Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "published_at": "2026-12-07T21:44:32Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Bloomberg Businessweek Daily Podcast: SpaceX-Tesla Talks Stall",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/businessweek-daily-podcast-spacex-tesla-talks-stall-video",
+          "published_at": "2026-12-07T22:43:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+      "score": 50,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T20:18:42Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+          "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T20:18:42Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Two Cleveland Guardians pitchers convicted in gambling conspiracy",
+          "url": "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy",
+          "published_at": "2026-12-07T22:13:02Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy",
+          "url": "https://www.bostonglobe.com/2026/12/07/sports/clase-ortiz-gambling-conviction/",
+          "published_at": "2026-12-07T22:41:48Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "2 Guardians pitchers convicted in gambling conspiracy case",
+          "url": "https://www.cbsnews.com/news/cleveland-guardians-pitcher-emmanuel-clase-bribes-luiz-ortiz/",
+          "published_at": "2026-12-07T23:54:09Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy",
+          "url": "https://www.bostonglobe.com/2026/12/07/business/cleveland-guardians-pitchers-emmanuel-clase-luis-ortiz-convicted-gambling-conspiracy/",
+          "published_at": "2026-12-08T00:27:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T05:09:54Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry",
+          "url": "https://www.nbcboston.com/news/national-international/trump-officials-ban-synthetic-kratom/4060693/",
+          "published_at": "2026-12-07T05:09:54Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry",
+          "url": "https://www.bostonglobe.com/2026/12/07/business/trump-synthetic-kratom-ban/",
+          "published_at": "2026-12-07T16:00:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "3 hurt, including state strooper, in back-to-back crashes in Middleborough",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T06:57:14Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "3 hurt, including state strooper, in back-to-back crashes in Middleborough",
+          "url": "https://www.nbcboston.com/news/local/middleborough-crashes-route-44-closure-hurt-three-including-a-state-trooper/4060207/",
+          "published_at": "2026-12-07T06:57:14Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Motorists, state trooper sent to hospital after pair of crashes in Middleborough",
+          "url": "https://www.bostonglobe.com/2026/12/07/metro/middleborough-crashes-on-route-44/",
+          "published_at": "2026-12-07T17:28:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "Healey set to lead Democratic Governors Association in presidential election year",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "healey",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-07T07:52:24Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Healey set to lead Democratic Governors Association in presidential election year",
+          "url": "https://www.nbcboston.com/news/local/healey-set-to-lead-democratic-governors-association-in-presidential-election-year/4060221/",
+          "published_at": "2026-12-07T07:52:24Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Healey set to lead DGA in presidential election year",
+          "url": "https://www.wbur.org/news/2026/12/07/healey-democratic-governors-association-2028-chair",
+          "published_at": "2026-12-07T11:05:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Video shows moment boat explodes after running aground in Fairhaven",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-07T11:41:14Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Video shows moment boat explodes after running aground in Fairhaven",
+          "url": "https://www.nbcboston.com/news/local/fairhaven-boat-explosion-video/4060393/",
+          "published_at": "2026-12-07T11:41:14Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Video shows boat exploding in lithium-ion battery fire after running aground in Fairhaven",
+          "url": "https://www.bostonglobe.com/2026/12/07/metro/boat-explodes-in-mass-after-lithium-ion-battery-catches-fire/",
+          "published_at": "2026-12-07T22:07:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ahead of regaining top House role, Richard Neal talks about approach to Trump, tariffs and health subsidies",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-07T16:30:27Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Ahead of regaining top House role, Richard Neal talks about approach to Trump, tariffs and health subsidies",
+          "url": "https://www.wbur.org/news/2026/12/07/richard-neal-massachusetts-ways-and-means-healthcare-tariffs",
+          "published_at": "2026-12-07T16:30:27Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trade, health care top US Rep. Richard Neal\u2019s busy to-do list as Democrats retake Congress",
+          "url": "https://www.bostonglobe.com/2026/12/07/business/richard-neal-ways-means-committee-chair/",
+          "published_at": "2026-12-07T19:51:26Z"
+        }
+      ]
+    }
+  ]
+}

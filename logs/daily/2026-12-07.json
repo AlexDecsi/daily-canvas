@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "runs": [
+    {
+      "started_at": "2026-12-08T02:12:47.002151Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-08T02:12:47.002156Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-08T02:12:51.814338Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-08T02:12:51.939543Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-08T02:18:33.436413Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-08T02:18:33.436372Z",
+      "link_checks": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "NASA releases the Roman Space Telescope's first images"
+      ],
+      "usage": {
+        "article_reads": 3,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 30
+      }
+    }
+  ]
+}
