@@ -349,3 +349,5 @@ No changes made; nothing scheduled.
 - `daily.py due` now compares published entries with the live `entries.json` and reports any that are missing; an unreachable site skips the check.
 - `ops/scheduled-task-prompt.md` now re-runs the publish workflow when that happens. The live scheduled task was **not** updated: the app's safety check blocked the change, so it needs the owner's approval.
 - 3 new tests; 60 pass.
+
+- 2026-12-07 (agent, nightly run): correction to run records only. The 2026-12-07 entry's usage field says 30 minutes; the actual run took about 7 minutes by the system clock (21:12–21:19 EST). The brief's prepared_at was also corrected from an estimated 02:25Z to 02:15Z. Published artwork and caption unchanged.
