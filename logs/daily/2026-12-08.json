@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "runs": [
+    {
+      "started_at": "2026-12-09T02:21:24.092227Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-09T02:21:24.092233Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-09T02:21:29.796529Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-09T02:21:29.936724Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-09T02:26:17.969479Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-09T02:26:17.969229Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.nbcboston.com/news/politics/aoc-running-for-senate-2028/4060953/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Ocasio-Cortez says she will run for Senate in 2028"
+      ],
+      "usage": {
+        "article_reads": 8,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 32
+      }
+    }
+  ]
+}

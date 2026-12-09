@@ -1,0 +1,2108 @@
+{
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-09T02:21:29.770337Z",
+  "items_considered": 634,
+  "candidates": [
+    {
+      "headline": "Rep. Alexandria Ocasio-Cortez running for Senate in 2028, forgoing presidential run",
+      "score": 199,
+      "signals": {
+        "us_outlets": 12,
+        "intl_outlets": 2,
+        "front_pages": 8,
+        "boston_local": [
+          "boston",
+          "massachusetts",
+          "new england",
+          "vermont"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "Los Angeles Times",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "Politico",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-08T08:19:35Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Rep. Alexandria Ocasio-Cortez running for Senate in 2028, forgoing presidential run",
+          "url": "https://www.nbcboston.com/news/politics/aoc-running-for-senate-2028/4060953/",
+          "published_at": "2026-12-08T08:19:35Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Ocasio-Cortez to run for Senate in 2028, a decision that shapes presidential primary",
+          "url": "https://www.latimes.com/politics/story/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-senate-in-2028-to-replace-schumer",
+          "published_at": "2026-12-08T13:47:09Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "published_at": "2026-12-08T13:58:43Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC says she'll run for Senate in New York in 2028",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+          "published_at": "2026-12-08T14:26:06Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
+          "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html",
+          "published_at": "2026-12-08T14:35:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC is forgoing the 2028 presidential race to run for Senate. Here are three takeaways from her decision.",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/alexandria-ocasio-cortez-jd-vance-2028/",
+          "published_at": "2026-12-08T15:00:30Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+          "published_at": "2026-12-08T15:43:55Z"
+        },
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018I think she cruises\u2019: AOC starts to clear the New York Senate field",
+          "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479",
+          "published_at": "2026-12-08T16:19:18Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://abcnews.com/Politics/alexandria-ocasio-cortez-run-senate-2028/story?id=138750754",
+          "published_at": "2026-12-08T17:26:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC is running ... for Senate. Progressive superstar will forgo presidential run for 2028 Senate campaign.",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/alexandria-ocascio-cortez-2028-senate-race/",
+          "published_at": "2026-12-08T17:30:47Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC\u2019s Senate Run Could Set Up Pricey New York Democratic Primary",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html",
+          "published_at": "2026-12-08T18:14:17Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Ocasio-Cortez Won\u2019t Run for President in 2028. Where Will Progressives Turn?",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+          "published_at": "2026-12-08T18:25:25Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T19:31:06Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC says she\u2019s running for Senate in New York. Like any interesting person, she has Massachusetts ties.",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/aoc-senate-massachusetts-boston-ties/",
+          "published_at": "2026-12-08T19:45:33Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC will run for Senate in 2028. Which Democrats might run for president?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president",
+          "published_at": "2026-12-08T19:50:32Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+          "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T20:07:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+          "published_at": "2026-12-08T20:58:31Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC is Running for Senate. Who Could Replace Her in the House?",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html",
+          "published_at": "2026-12-08T21:18:37Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T21:24:03Z"
+        },
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC\u2019s Senate bid has the progressive left scrambling",
+          "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440",
+          "published_at": "2026-12-08T21:26:50Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
+          "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement",
+          "published_at": "2026-12-08T21:35:55Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html",
+          "published_at": "2026-12-08T22:16:31Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC\u2019s Decision to Run for Senate Lets Down Some of NYC\u2019s Democratic Socialists",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html",
+          "published_at": "2026-12-08T22:46:18Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html",
+          "published_at": "2026-12-08T23:19:36Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-alexandria-ocasio-cortez-announces-2028-bid-for-senate",
+          "published_at": "2026-12-08T23:45:48Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Fetterman: Ossoff 'crazy not to run' for president after Ocasio-Cortez opts for 2028 Senate bid",
+          "url": "https://thehill.com/homenews/campaign/6267492-fetterman-urges-ossoff-presidential-bid/",
+          "published_at": "2026-12-08T23:52:44Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+          "published_at": "2026-12-09T00:06:09Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Yonkers mayor eyes Senate run following Ocasio-Cortez announcement",
+          "url": "https://thehill.com/homenews/campaign/6267558-ocasio-cortez-seeks-schumer-seat/",
+          "published_at": "2026-12-09T00:36:55Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez foregoes presidential run for a Senate spot",
+          "url": "https://www.cbsnews.com/video/alexandria-ocasio-cortez-foregoes-presidential-run-senate-spot/",
+          "published_at": "2026-12-09T00:50:13Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ocasio-Cortez announces Senate bid to replace Schumer",
+          "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
+          "published_at": "2026-12-09T01:08:49Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What AOC's Senate run could mean for the Democratic party",
+          "url": "https://www.cbsnews.com/video/what-aocs-senate-run-could-mean-for-the-democratic-party/",
+          "published_at": "2026-12-09T01:35:13Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "How AOC Decided to Run for Senate Instead of for President",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+          "published_at": "2026-12-09T02:04:06Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Yonkers mayor eyes Senate run following Ocasio-Cortez announcement",
+          "url": "https://thehill.com/homenews/campaign/6267653-mike-spano-senate-run/",
+          "published_at": "2026-12-09T02:04:23Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats \u2013 US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+          "published_at": "2026-12-09T02:07:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
+      "score": 181,
+      "signals": {
+        "us_outlets": 12,
+        "intl_outlets": 1,
+        "front_pages": 8,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "Los Angeles Times",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T08:02:18Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-weighs-proof-of-citizenship-to-register-to-vote-in-arizona/4060924/",
+          "published_at": "2026-12-08T08:02:18Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+          "published_at": "2026-12-08T10:00:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+          "published_at": "2026-12-08T11:57:52Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court hears fight over Arizona voting laws",
+          "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+          "published_at": "2026-12-08T17:49:39Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US supreme court seems split on GOP voter purges of suspected non-citizens",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+          "published_at": "2026-12-08T18:40:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs Arizona laws aimed at curbing noncitizen voting",
+          "url": "https://www.cbsnews.com/news/supreme-court-arizona-proof-of-citizenship-non-citizens/",
+          "published_at": "2026-12-08T19:41:12Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to weigh Trump's \"third-country\" deportation policy",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+          "published_at": "2026-12-08T19:44:24Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+          "published_at": "2026-12-08T19:52:32Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
+          "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
+          "published_at": "2026-12-08T20:04:59Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs the future of citizenship-related voter purges",
+          "url": "https://www.axios.com/2026/12/08/supreme-court-voter-roll-purges-citizenship-arizona",
+          "published_at": "2026-12-08T20:24:38Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
+          "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
+          "published_at": "2026-12-08T20:38:29Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "US Seeks to End Navarro Contempt Case, Avoid Supreme Court Showdown",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-seeks-to-end-navarro-contempt-case-avoid-supreme-court-showdown",
+          "published_at": "2026-12-08T20:46:48Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs GOP's bid to require new voters to show proof of citizenship",
+          "url": "https://www.latimes.com/politics/story/2026-12-08/supreme-court-proof-citizenship-new-voters-arizona-law",
+          "published_at": "2026-12-08T20:54:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018I am devastated\u2019: N.H. Supreme Court orders new trial in David Meehan youth center abuse case",
+          "url": "https://www.bostonglobe.com/2026/12/08/metro/nh-david-meehan-ydc-abuse-new-trial/",
+          "published_at": "2026-12-08T21:56:41Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Justices grapple with Arizona proof of citizenship requirement and voter purges",
+          "url": "https://abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839",
+          "published_at": "2026-12-08T22:25:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court wrestles with Arizona law requiring citizenship proof and voter-roll purges",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/supreme-court-wrestles-with-arizona-law-requiring-citizenship-proof-voter-roll-purges/",
+          "published_at": "2026-12-08T22:51:29Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+          "published_at": "2026-12-08T22:56:49Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "How a Supreme Court case could make it harder to register to vote",
+          "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+          "published_at": "2026-12-08T23:40:29Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs proof-of-citizenship rules, 90-day voter roll purges",
+          "url": "https://www.wcvb.com/article/supreme-court-weighs-proof-of-citizenship-rules-90-day-voter-roll-purges/74643682",
+          "published_at": "2026-12-09T01:01:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Legal expert on Trump's use of $300 million from TikTok settlement for D.C. makeover",
+          "url": "https://www.cbsnews.com/video/legal-expert-on-who-controls-settlement-funds-won-by-government/",
+          "published_at": "2026-12-09T01:39:23Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+          "published_at": "2026-12-09T01:48:55Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump's White House messaging reboot starts with a new press secretary",
+      "score": 142,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "ESPN",
+        "Fox News",
+        "Los Angeles Times",
+        "MassLive",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-08T10:20:06Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's White House messaging reboot starts with a new press secretary",
+          "url": "https://www.axios.com/2026/12/08/trump-mike-waltz-white-house-comms",
+          "published_at": "2026-12-08T10:20:06Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's communications director to leave White House in new year",
+          "url": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
+          "published_at": "2026-12-08T20:07:35Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Steven Cheung, Trump\u2019s communications director, will leave the White House",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/steven-cheung-trump-communications-leaving/",
+          "published_at": "2026-12-08T20:25:10Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "One of Trump\u2019s fiercest defenders announces White House exit",
+          "url": "https://www.masslive.com/politics/2026/12/one-of-trumps-fiercest-defenders-announces-white-house-exit.html",
+          "published_at": "2026-12-08T20:35:07Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump ally Dana White apologized to Obama after White House UFC fight. Here\u2019s why.",
+          "url": "https://www.masslive.com/politics/2026/12/trump-ally-dana-white-apologized-to-obama-after-white-house-ufc-fight-heres-why.html",
+          "published_at": "2026-12-08T21:00:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Steven Cheung to step down as Trump\u2019s White House communications director",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+          "published_at": "2026-12-08T21:08:57Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Steven Cheung, Trump\u2019s Communications Director, Will Leave the White House",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+          "published_at": "2026-12-08T21:44:13Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Steven Cheung to exit as White House communications director",
+          "url": "https://www.latimes.com/politics/story/2026-12-08/steven-cheung-to-exit-as-white-house-communications-director",
+          "published_at": "2026-12-08T22:00:31Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Steven Cheung to step down as Trump's White House communications director",
+          "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T22:03:43Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Dana White says he called Barack Obama to apologize after UFC fighter insulted former first lady",
+          "url": "https://www.nbcnews.com/politics/white-house/dana-white-says-called-obama-apologize-fighter-insulted-michelle-obama-rcna613591",
+          "published_at": "2026-12-08T23:19:31Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "White House reporters brace for incoming press secretary Mike Waltz, following Trump's surprise appointment",
+          "url": "https://www.foxnews.com/media/white-house-reporters-brace-incoming-press-secretary-mike-waltz-following-trumps-surprise-appointment",
+          "published_at": "2026-12-09T01:00:57Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Steven Cheung, Trump communications director, to depart White House",
+          "url": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/",
+          "published_at": "2026-12-09T01:03:20Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "UFC's White says he apologized to the Obamas for Hokit insult",
+          "url": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
+          "published_at": "2026-12-09T01:33:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Former White House Situation Room director on Jensen Huang's security clearance",
+          "url": "https://www.cbsnews.com/video/larry-pfeiffer-on-jensen-huangs-security-clearance/",
+          "published_at": "2026-12-09T01:48:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, indictment alleges",
+      "score": 122,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-08T12:34:21Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, indictment alleges",
+          "url": "https://www.nbcboston.com/news/national-international/chinese-ceo-megaspeed-nvidia-ai-chips-indictment/4061141/",
+          "published_at": "2026-12-08T12:34:21Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T18:58:15Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China\u2019s Spy Agency",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+          "published_at": "2026-12-08T20:01:35Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published_at": "2026-12-08T20:05:39Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/megaspeed-ceo-diverted-nvidia-ai-chips-china/",
+          "published_at": "2026-12-08T20:33:38Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese CEO diverted AI chips on Megaspeed's behalf, US says",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/chinese-ceo-diverted-ai-chips-on-megaspeed-s-behalf-video",
+          "published_at": "2026-12-08T22:15:46Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Executives at Nvidia customer were in contact with China\u2019s spy agency",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/executives-nvidia-customer-contact-china-spy-agency/",
+          "published_at": "2026-12-08T22:30:18Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "published_at": "2026-12-08T22:41:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+          "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china",
+          "published_at": "2026-12-08T23:50:28Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese CEO charged with smuggling Nvidia chips",
+          "url": "https://www.nbcnews.com/nightly-news/video/chinese-ceo-charged-with-smuggling-nvidia-chips-274907205741",
+          "published_at": "2026-12-08T23:57:27Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+          "published_at": "2026-12-09T00:23:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ charges 3 men with conspiring to divert Nvidia chips to China for Megaspeed",
+          "url": "https://www.cbsnews.com/video/doj-charges-3-men-with-conspiring-to-divert-nvidia-chips-to-china/",
+          "published_at": "2026-12-09T00:45:04Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China",
+          "url": "https://www.cbsnews.com/video/trump-administration-makes-strongest-allegations-yet-nvidia-chips-illegally-sent-china/",
+          "published_at": "2026-12-09T00:55:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Executive charged with diverting Nvidia tech to China",
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+          "published_at": "2026-12-09T02:07:56Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nancy Pelosi\u2019s farewell",
+      "score": 102,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Los Angeles Times",
+        "PBS NewsHour",
+        "Politico",
+        "The Boston Globe",
+        "The Hill",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T10:45:00Z",
+      "reports": [
+        {
+          "publisher": "Politico",
+          "group": "politico",
+          "kind": "news",
+          "wire": false,
+          "title": "Nancy Pelosi\u2019s farewell",
+          "url": "https://www.politico.com/video/2026/12/08/nancy-pelosis-farewell-2250206",
+          "published_at": "2026-12-08T10:45:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Speaker Emerita Nancy Pelosi gives farewell speech on the House floor",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-speaker-emerita-nancy-pelosi-gives-farewell-speech-on-the-house-floor",
+          "published_at": "2026-12-08T21:37:57Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch live: Pelosi gives farewell speech from House floor",
+          "url": "https://thehill.com/homenews/house/6266744-watch-live-nancy-pelosi-farewell-speech-house-floor/",
+          "published_at": "2026-12-08T23:30:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Pelosi\u2019s farewell address caps nearly 40 years in Congress",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/nancy-pelosi-farewell-address/",
+          "published_at": "2026-12-09T00:46:24Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Pelosi's farewell address caps nearly 40 years in Congress",
+          "url": "https://www.wcvb.com/article/pelosis-farewell-address-caps-decades-in-congress/74644851",
+          "published_at": "2026-12-09T01:19:00Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "'Shatter the marble ceiling': Pelosi says farewell after a historic four decades in Congress",
+          "url": "https://www.latimes.com/politics/story/2026-12-08/pelosi-says-farewell-after-four-decades-in-congress",
+          "published_at": "2026-12-09T01:45:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: Nancy Pelosi delivers farewell address from House floor",
+          "url": "https://www.cbsnews.com/video/nancy-pelosi-delivers-farewell-address-house-floor/",
+          "published_at": "2026-12-09T01:48:34Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Pelosi calls for \"transformational\" action in farewell speech",
+          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
+          "published_at": "2026-12-09T01:55:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "NYPD sends 100 additional officers to patrol city\u2019s subways after killing of chef",
+      "score": 89,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T20:30:12Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "NYPD sends 100 additional officers to patrol city\u2019s subways after killing of chef",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+          "published_at": "2026-12-08T20:30:12Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "NYPD and National Guard increase subway presence after fatal attack on Chinese chef",
+          "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
+          "published_at": "2026-12-08T21:18:15Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/nypd-national-guard-subway-fatal-attack/",
+          "published_at": "2026-12-08T21:22:01Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
+          "url": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
+          "published_at": "2026-12-08T21:29:54Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
+          "url": "https://www.wcvb.com/article/nypd-national-guard-new-york-subway-safety-fatal-attack-chef/74641926",
+          "published_at": "2026-12-09T00:51:00Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
+          "url": "https://www.nbcnews.com/video/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-liang-274914885859",
+          "published_at": "2026-12-09T01:15:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "House GOP, Senate Lack Stopgap Deal",
+      "score": 88,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "harvard"
+        ]
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "NBC News",
+        "PBS NewsHour",
+        "The Hill",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T21:09:43Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "House GOP, Senate Lack Stopgap Deal",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/balance-of-power-early-edition-12-8-2026-video",
+          "published_at": "2026-12-08T21:09:43Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "House GOP seeks to jam Senate as shutdown odds rise",
+          "url": "https://thehill.com/homenews/house/6267436-house-races-senate-stopgap/",
+          "published_at": "2026-12-08T23:24:01Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "House and Senate pursue different strategies to avoid government shutdown",
+          "url": "https://www.wcvb.com/article/house-senate-differing-to-strategies-avoid-shutdown/74643529",
+          "published_at": "2026-12-08T23:34:00Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers scramble to avoid federal government shutdown",
+          "url": "https://www.nbcnews.com/nightly-news/video/lawmakers-scramble-to-avoid-federal-government-shutdown-274906693561",
+          "published_at": "2026-12-08T23:48:29Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+          "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+          "published_at": "2026-12-08T23:55:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "A far-right party will lead a German state for the first time since the Nazi era",
+      "score": 80,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-08T12:29:28Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "published_at": "2026-12-08T12:29:28Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "published_at": "2026-12-08T15:45:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.bostonglobe.com/2026/12/08/world/germany-far-right-alternative/",
+          "published_at": "2026-12-08T15:47:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "published_at": "2026-12-08T16:11:22Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "German migrant organisations call for protection as far-right premier elected",
+          "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+          "published_at": "2026-12-08T16:25:30Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of \u2018profound turning point\u2019 \u2013 as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "published_at": "2026-12-08T16:27:37Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "For the first time since Nazi Germany, the far right will run a German state",
+          "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+          "published_at": "2026-12-08T16:48:18Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T16:56:50Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published_at": "2026-12-08T17:18:32Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T17:47:05Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+          "published_at": "2026-12-08T20:22:01Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Far-right party takes power in a German state for the first time since World War II",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/far-right-party-takes-power-german-state-first-time-since-world-war-ii/",
+          "published_at": "2026-12-08T23:17:54Z"
+        }
+      ]
+    },
+    {
+      "headline": "Frank Miller, creator of \u2018Batman: The Dark Knight Returns\u2019 and \u2018Sin City,\u2019 dies at 69",
+      "score": 79,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NBC News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-08T16:45:34Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Frank Miller, creator of \u2018Batman: The Dark Knight Returns\u2019 and \u2018Sin City,\u2019 dies at 69",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
+          "published_at": "2026-12-08T16:45:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Comic book icon Frank Miller, creator of \u2018Sin City\u2019 and \u2018Batman: The Dark Knight Returns\u2019, has died",
+          "url": "https://www.bostonglobe.com/2026/12/08/arts/frank-miller-comic-book-icon-obituary/",
+          "published_at": "2026-12-08T18:15:07Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T19:15:56Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Frank Miller, Comic Book Force Behind \u2018Sin City,\u2019 Batman and More, Has Died",
+          "url": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+          "published_at": "2026-12-08T22:25:48Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Frank Miller, acclaimed comic book artist, dead at 69",
+          "url": "https://www.cbsnews.com/video/frank-miller-acclaimed-comic-book-artist-dead-at-69/",
+          "published_at": "2026-12-09T00:45:45Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+          "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/",
+          "published_at": "2026-12-09T00:47:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "James Taylor's western Massachusetts home burns down",
+      "score": 75,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NBC Boston",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-08T11:02:57Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "James Taylor's western Massachusetts home burns down",
+          "url": "https://www.nbcboston.com/news/local/james-taylor-lenox-house-fire/4061007/",
+          "published_at": "2026-12-08T11:02:57Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+          "url": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T22:02:35Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
+          "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
+          "published_at": "2026-12-08T22:25:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Singer James Taylor and his family safe after devastating fire destroys Berkshires home",
+          "url": "https://www.bostonglobe.com/2026/12/08/metro/james-taylor-massachusetts-home-burns/",
+          "published_at": "2026-12-08T22:28:37Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
+          "url": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
+          "published_at": "2026-12-08T23:01:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "score": 73,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-08T14:32:57Z",
+      "reports": [
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+          "published_at": "2026-12-08T14:32:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/federal-reserve-interest-rates/",
+          "published_at": "2026-12-08T17:49:50Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+          "published_at": "2026-12-08T20:47:32Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed Faces Trump\u2019s Wrath With Another Interest Rate Hike on Tap",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/fed-faces-trump-s-wrath-with-another-interest-rate-hike-on-tap",
+          "published_at": "2026-12-08T21:04:02Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
+          "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+          "published_at": "2026-12-09T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Massive fire destroys historic church building in Fitchburg",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T05:24:26Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Massive fire destroys historic church building in Fitchburg",
+          "url": "https://www.nbcboston.com/news/local/fitchburg-church-fire-house-of-restoration/4060858/",
+          "published_at": "2026-12-08T05:24:26Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "'A real tragedy': Massive fire destroys historic Mass. church with towering steeple",
+          "url": "https://www.wcvb.com/article/massive-fire-at-a-fitchburg-church/74637712",
+          "published_at": "2026-12-08T22:49:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018It\u2019s a huge loss\u2019: Fitchburg church sustains major structural damage in overnight fire",
+          "url": "https://www.bostonglobe.com/2026/12/08/metro/fitchburg-church-fire/",
+          "published_at": "2026-12-09T00:35:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "Weymouth woman killed in hit-and-run crash; no arrests",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-08T10:28:58Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Weymouth woman killed in hit-and-run crash; no arrests",
+          "url": "https://www.nbcboston.com/news/local/weymouth-ma-hit-and-run-crash-woman-killed/4061011/",
+          "published_at": "2026-12-08T10:28:58Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Weymouth woman, 72, killed in hit-and-run crash, police say",
+          "url": "https://www.bostonglobe.com/2026/12/08/metro/weymouth-hit-and-run-fatal/",
+          "published_at": "2026-12-08T17:55:31Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman faces charges after South Hadley hit-and-run injures teen",
+          "url": "https://www.masslive.com/news/2026/12/woman-faces-charges-after-south-hadley-hit-and-run-injures-teen.html",
+          "published_at": "2026-12-09T02:01:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "What's next for the debate over a Kraft-backed data center proposal in Sutton",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-08T12:16:27Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "What's next for the debate over a Kraft-backed data center proposal in Sutton",
+          "url": "https://www.wbur.org/news/2026/12/08/sutton-massachusetts-data-center-moratorium-kraft",
+          "published_at": "2026-12-08T12:16:27Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Sutton select board votes to move ahead with moratorium on data centers",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/sutton-kraft-data-center-moratorium/",
+          "published_at": "2026-12-09T01:42:24Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Sutton selectmen vote for 19-month moratorium on data centers as $16B Kraft Group proposal looms",
+          "url": "https://www.masslive.com/centralmass/2026/12/sutton-board-backs-19-month-data-center-moratorium-as-kraft-project-looms.html",
+          "published_at": "2026-12-09T02:14:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+      "score": 66,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CNBC",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-08T20:51:52Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/canada-school-shooting-chatgpt/",
+          "published_at": "2026-12-08T20:51:52Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+          "url": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings",
+          "published_at": "2026-12-08T22:37:54Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+          "published_at": "2026-12-09T00:37:21Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+          "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+          "published_at": "2026-12-09T00:43:18Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+          "published_at": "2026-12-09T01:05:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "Celtics at Hawks preview: A spot in the NBA Cup title game is on the line",
+      "score": 62,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-08T15:46:44Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics at Hawks preview: A spot in the NBA Cup title game is on the line",
+          "url": "https://www.bostonglobe.com/2026/12/08/sports/celtics-hawks-nba-cup-preview/",
+          "published_at": "2026-12-08T15:46:44Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Where to watch Celtics vs. Hawks NBA In-Season Tournament for free",
+          "url": "https://www.masslive.com/tv/2026/12/where-to-watch-celtics-vs-hawks-nba-cup-semifinals-for-free-today.html",
+          "published_at": "2026-12-08T21:45:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Whether it be the competition or the cash, Celtics players say there\u2019s value in the NBA Cup",
+          "url": "https://www.bostonglobe.com/2026/12/08/sports/celtics-hawks-nba-cup-jayson-tatum/",
+          "published_at": "2026-12-08T23:55:52Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi upgrades $55 NBA Cup promo code \u201cMASSLIVE1\u201d for Celtics-Hawks live odds",
+          "url": "https://www.masslive.com/betting/2026/12/kalshi-upgrades-55-nba-cup-promo-code-masslive1-for-celtics-hawks-live-odds.html",
+          "published_at": "2026-12-09T01:30:49Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Follow live: Tatum, Celtics battling with Hawks in NBA Cup semifinal",
+          "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
+          "published_at": "2026-12-09T02:03:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
+      "score": 60,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T23:47:22Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
+          "published_at": "2026-12-08T23:47:22Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Republicans defeat attempt to block US-Saudi nuclear deal",
+          "url": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
+          "published_at": "2026-12-08T23:48:17Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+          "published_at": "2026-12-09T00:07:34Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "US Senate turns away effort to reject President Trump\u2019s nuclear deal with Saudi Arabia",
+          "url": "https://www.wcvb.com/article/senate-rejects-effort-to-reject-trump-nuclear-deal-saudi-arabia/74644817",
+          "published_at": "2026-12-09T00:14:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+          "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+          "published_at": "2026-12-09T00:29:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "Should Boston extend last call at bars until 3 a.m.?",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-08T08:01:38Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Should Boston extend last call at bars until 3 a.m.?",
+          "url": "https://www.nbcboston.com/news/politics/should-boston-extend-last-call-at-bars-until-3-a-m/4061354/",
+          "published_at": "2026-12-08T08:01:38Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Could Boston bars stay open until 3 a.m. permanently?",
+          "url": "https://www.masslive.com/boston/2026/12/boston-considers-extending-bar-hours-to-3-am-after-summer-boom.html",
+          "published_at": "2026-12-08T22:12:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Snowport scam\u2019: Pasta stand in hot water after selling $20 fettuccine bowl using store-bought Ragu sauce",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-08T15:27:08Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Snowport scam\u2019: Pasta stand in hot water after selling $20 fettuccine bowl using store-bought Ragu sauce",
+          "url": "https://www.bostonglobe.com/2026/12/08/lifestyle/ragu-snowport-cheese-sauce-video/",
+          "published_at": "2026-12-08T15:27:08Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Is this cheese wheel pasta a \u2018Snowport scam\u2019? Viral video shows stand using Ragu",
+          "url": "https://www.masslive.com/boston/2026/12/viral-video-showing-snowport-pasta-stand-using-ragu-in-sauce-sparks-backlash.html",
+          "published_at": "2026-12-08T21:57:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "Former Patriots tight end Rob Gronkowski advances to next stage of Pro Football Hall of Fame voting process",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "NBC News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-08T18:21:36Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Patriots tight end Rob Gronkowski advances to next stage of Pro Football Hall of Fame voting process",
+          "url": "https://www.bostonglobe.com/2026/12/08/sports/rob-gronkowski-hall-of-fame/",
+          "published_at": "2026-12-08T18:21:36Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Eli Manning, Ben Roethlisberger and Rob Gronkowski advance in Pro Football Hall of Fame voting",
+          "url": "https://www.nbcnews.com/sports/nfl/eli-manning-ben-roethlisberger-rob-gronkowski-football-hall-fame-rcna613604",
+          "published_at": "2026-12-08T23:36:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump administration says D.C. golf course will close for 4 years as part of redevelopment",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T19:16:26Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration says D.C. golf course will close for 4 years as part of redevelopment",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/trump-dc-golf-course/",
+          "published_at": "2026-12-08T19:16:26Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration says DC golf course will close for 4 years as part of redevelopment",
+          "url": "https://www.wcvb.com/article/dc-golf-course-closes-4-years-redevelopment/74645370",
+          "published_at": "2026-12-09T02:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Chilly start, warmer finish on Wednesday. Our next potential rainmaker arrives late Thursday.",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T20:25:17Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Chilly start, warmer finish on Wednesday. Our next potential rainmaker arrives late Thursday.",
+          "url": "https://www.bostonglobe.com/2026/12/08/metro/boston-massachusetts-forecast-rain-storm/",
+          "published_at": "2026-12-08T20:25:17Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Video: Wednesday sunshine, warmer next week",
+          "url": "https://www.wcvb.com/article/video-wednesday-sunshine-warmer-next-week/74645000",
+          "published_at": "2026-12-09T00:32:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "From London to New York, here is a look at some iconic Christmas trees",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-08T23:54:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "From London to New York, here is a look at some iconic Christmas trees",
+          "url": "https://www.wcvb.com/article/iconic-christmas-trees-from-around-the-world/74644067",
+          "published_at": "2026-12-08T23:54:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Want LEGO sets under the tree this Christmas? Here\u2019s exactly when to order",
+          "url": "https://www.masslive.com/shopping-deals/2026/12/want-lego-sets-under-the-tree-this-christmas-heres-exactly-when-to-order.html",
+          "published_at": "2026-12-09T01:38:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "score": 46,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-08T12:18:11Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T12:18:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Hegseth prepared to halt Ukraine support if government shuts down",
+          "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+          "published_at": "2026-12-08T14:23:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump threatens to halt foreign aid if the government shuts down",
+          "url": "https://www.bostonglobe.com/2026/12/08/nation/trump-government-shut-down/",
+          "published_at": "2026-12-08T16:06:16Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Zelensky urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/russia-ukraine-trump-zelensky/",
+          "published_at": "2026-12-08T21:23:27Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers react to Trump's threat of blocking foreign aid if government shuts down",
+          "url": "https://www.cbsnews.com/video/lawmakers-react-to-trumps-threat-of-blocking-foreign-aid-if-government-shuts-down/",
+          "published_at": "2026-12-09T00:40:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "House releases short-term bill to avert a holiday shutdown",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-08T18:31:23Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House releases short-term bill to avert a holiday shutdown",
+          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+          "published_at": "2026-12-08T18:31:23Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "House GOP releases $1.15 trillion defense policy bill",
+          "url": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/",
+          "published_at": "2026-12-09T01:02:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House unveils bill to avoid shutdown as Senate eyes broader deal",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+          "published_at": "2026-12-09T01:21:24Z"
+        }
+      ]
+    }
+  ]
+}

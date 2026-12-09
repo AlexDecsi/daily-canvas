@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "published_at": "2026-12-09T02:26:17.407703Z",
+      "status": "published",
+      "prelaunch": false,
+      "title": "Ocasio-Cortez announces a 2028 Senate run",
+      "caption": "On Dec. 8, Rep. Alexandria Ocasio-Cortez announced in a video posted on social media that she will run in 2028 for the New York Senate seat Chuck Schumer is giving up, ending speculation that she would run for president. Her announcement came two days after Schumer said he would retire. The beam to the Capitol is symbolic.",
+      "stories": [
+        {
+          "name": "Ocasio-Cortez says she will run for Senate in 2028",
+          "role": "focal",
+          "facts": [
+            "On Tuesday, Dec. 8, Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced in a video posted on social media that she intends to run for the U.S. Senate in 2028 (CBS News; AP via NBC Boston).",
+            "She is seeking the seat of Senate Democratic leader Chuck Schumer, who said on Sunday, Dec. 6, that he will not seek reelection in 2028 (CBS News; AP).",
+            "The decision means she will not run for president in 2028, ending speculation that she was preparing a White House bid (AP via NBC Boston; CBS News).",
+            "In the video she recalled first winning her House seat eight years ago as a working-class waitress and said she does not take support for granted (CBS News).",
+            "Ocasio-Cortez, 37, has represented parts of the Bronx and Queens since 2019; Rep. Pat Ryan endorsed her, and Republicans including John Catsimatidis said they were weighing runs (CBS News)."
+          ],
+          "sources": [
+            {
+              "publisher": "CBS News",
+              "title": "Alexandria Ocasio-Cortez announces Senate bid to replace Chuck Schumer",
+              "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
+              "published_at": "2026-12-08T13:24:00Z"
+            },
+            {
+              "publisher": "NBC Boston",
+              "title": "Rep. Alexandria Ocasio-Cortez running for Senate in 2028, forgoing presidential run",
+              "url": "https://www.nbcboston.com/news/politics/aoc-running-for-senate-2028/4060953/",
+              "published_at": "2026-12-08T08:19:35Z"
+            },
+            {
+              "publisher": "NPR",
+              "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+              "published_at": "2026-12-08T20:58:31Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-12-08.svg",
+        "format": "svg",
+        "alt": "Editorial illustration: over the dark shoulder of a viewer, a hand raises a large phone into a teal and coral dusk sky. On the glowing screen, Alexandria Ocasio-Cortez, drawn with long dark hair, red lipstick and gold hoop earrings, speaks to camera in a video with a progress bar. Light from the screen beams across the sky to a distant U.S. Capitol dome reflected in a pool. Represents her Dec. 8 video announcing a 2028 Senate run.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r4"
+      },
+      "backfill": {
+        "is_backfill": false,
+        "reason": null
+      }
+    },
+    {
       "date": "2026-12-07",
       "published_at": "2026-12-08T02:18:33.108419Z",
       "status": "published",

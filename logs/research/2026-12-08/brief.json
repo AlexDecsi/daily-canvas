@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
+  "prepared_at": "2026-12-09T02:35:00Z",
+  "candidates_considered": 25,
+  "rationale": "Rep. Alexandria Ocasio-Cortez's announcement that she will run for Chuck Schumer's Senate seat in 2028, rather than for president, is the top-ranked cluster (score 199; 12 US outlets, 8 front pages, plus Boston Globe and NBC Boston coverage). It is a discrete, confirmed national political decision and the direct sequel to Schumer's Dec. 6 retirement. Set aside: the Supreme Court argument over Arizona's voter-citizenship laws (score 181, but only an argument; no ruling), the new White House press secretary and Steven Cheung's departure (staff changes with little to draw), the Nvidia chip-diversion case and Pelosi's farewell (lower ranked), and Boston items including the James Taylor house fire and Fitchburg church fire (local, lower significance). One story only: no other candidate shares a scene with the announcement video.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Ocasio-Cortez says she will run for Senate in 2028",
+      "facts": [
+        "On Tuesday, Dec. 8, Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced in a video posted on social media that she intends to run for the U.S. Senate in 2028 (CBS News; AP via NBC Boston).",
+        "She is seeking the seat of Senate Democratic leader Chuck Schumer, who said on Sunday, Dec. 6, that he will not seek reelection in 2028 (CBS News; AP).",
+        "The decision means she will not run for president in 2028, ending speculation that she was preparing a White House bid (AP via NBC Boston; CBS News).",
+        "In the video she recalled first winning her House seat eight years ago as a working-class waitress and said she does not take support for granted (CBS News).",
+        "Ocasio-Cortez, 37, has represented parts of the Bronx and Queens since 2019; Rep. Pat Ryan endorsed her, and Republicans including John Catsimatidis said they were weighing runs (CBS News)."
+      ],
+      "people": [
+        {
+          "name": "Alexandria Ocasio-Cortez",
+          "public_figure": true,
+          "verified_action": "Speaking directly to camera in her announcement video posted on social media on Dec. 8 (CBS News: 'said in a video posted on social media'; AP: 'in a video announcing her candidacy'). Drawn as an editorial caricature from documented traits (long dark brown hair, red lipstick, gold hoop earrings), head and shoulders, speaking, inside a phone screen. The video's real setting was not verified, so the background inside the video is kept plain."
+        },
+        {
+          "name": "Viewer holding the phone",
+          "public_figure": false,
+          "verified_action": "Generic, unidentified hand holding a phone playing the video; it stands for the public watching a video posted on social media. No person, place or number of viewers is claimed."
+        }
+      ],
+      "visual_notes": "Visual idea: the announcement arrives on a phone. Low, over-the-shoulder close-up of a hand raising a large phone into a teal-to-coral dusk sky; on the glowing vertical screen Ocasio-Cortez speaks to camera, and the screen's light throws a long beam across the sky toward a small, distant U.S. Capitol dome on the horizon (symbolic of the Senate seat; clearly illustrative, not a location claim). Not drawn: any text, captions, logos, platform branding, flags, Schumer, other candidates, crowds.",
+      "confidence": "high: announcement date, video format, Schumer's seat and the decision not to run for president are reported independently by CBS News (own reporting, Washington dateline) and the Associated Press (via NBC Boston). NPR page loaded only its first paragraph (consistent); Guardian and NYT could not be fetched. The restaurant detail in an NYT headline was not verified and is not drawn.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "title": "Alexandria Ocasio-Cortez announces Senate bid to replace Chuck Schumer",
+          "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
+          "published_at": "2026-12-08T13:24:00Z",
+          "checked_at": "2026-12-09T02:30:00Z",
+          "checked": "article text (Washington dateline; datePublished 08:24 EST)"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": "AP",
+          "title": "Rep. Alexandria Ocasio-Cortez running for Senate in 2028, forgoing presidential run",
+          "url": "https://www.nbcboston.com/news/politics/aoc-running-for-senate-2028/4060953/",
+          "published_at": "2026-12-08T08:19:35Z",
+          "checked_at": "2026-12-09T02:25:00Z",
+          "checked": "article text (AP, Joey Cappelletti)"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+          "published_at": "2026-12-08T20:58:31Z",
+          "checked_at": "2026-12-09T02:30:00Z",
+          "checked": "first paragraph only (rest of page did not extract)"
+        }
+      ]
+    }
+  ]
+}
