@@ -351,3 +351,5 @@ No changes made; nothing scheduled.
 - 3 new tests; 60 pass.
 
 - 2026-12-07 (agent, nightly run): correction to run records only. The 2026-12-07 entry's usage field says 30 minutes; the actual run took about 7 minutes by the system clock (21:12–21:19 EST). The brief's prepared_at was also corrected from an estimated 02:25Z to 02:15Z. Published artwork and caption unchanged.
+
+- 2026-12-08 (agent, nightly run): correction to run records only. The usage field said 32 minutes; by the system clock the run took about 5 minutes from prepare to finalize (21:21–21:26 EST). The brief's prepared_at/checked_at were estimates that fell after the real time and were corrected to 02:22–02:23Z. Repeat of the 2026-12-07 issue: estimate times from the clock, not from memory. Published artwork and caption unchanged.

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "mode": "live (scheduled run, ~9:07 p.m. Boston time)",
-  "prepared_at": "2026-12-09T02:35:00Z",
+  "prepared_at": "2026-12-09T02:23:00Z",
   "candidates_considered": 25,
   "rationale": "Rep. Alexandria Ocasio-Cortez's announcement that she will run for Chuck Schumer's Senate seat in 2028, rather than for president, is the top-ranked cluster (score 199; 12 US outlets, 8 front pages, plus Boston Globe and NBC Boston coverage). It is a discrete, confirmed national political decision and the direct sequel to Schumer's Dec. 6 retirement. Set aside: the Supreme Court argument over Arizona's voter-citizenship laws (score 181, but only an argument; no ruling), the new White House press secretary and Steven Cheung's departure (staff changes with little to draw), the Nvidia chip-diversion case and Pelosi's farewell (lower ranked), and Boston items including the James Taylor house fire and Fitchburg church fire (local, lower significance). One story only: no other candidate shares a scene with the announcement video.",
   "stories": [
@@ -37,7 +37,7 @@
           "title": "Alexandria Ocasio-Cortez announces Senate bid to replace Chuck Schumer",
           "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
           "published_at": "2026-12-08T13:24:00Z",
-          "checked_at": "2026-12-09T02:30:00Z",
+          "checked_at": "2026-12-09T02:23:00Z",
           "checked": "article text (Washington dateline; datePublished 08:24 EST)"
         },
         {
@@ -48,7 +48,7 @@
           "title": "Rep. Alexandria Ocasio-Cortez running for Senate in 2028, forgoing presidential run",
           "url": "https://www.nbcboston.com/news/politics/aoc-running-for-senate-2028/4060953/",
           "published_at": "2026-12-08T08:19:35Z",
-          "checked_at": "2026-12-09T02:25:00Z",
+          "checked_at": "2026-12-09T02:22:00Z",
           "checked": "article text (AP, Joey Cappelletti)"
         },
         {
@@ -58,7 +58,7 @@
           "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
           "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
           "published_at": "2026-12-08T20:58:31Z",
-          "checked_at": "2026-12-09T02:30:00Z",
+          "checked_at": "2026-12-09T02:23:00Z",
           "checked": "first paragraph only (rest of page did not extract)"
         }
       ]
