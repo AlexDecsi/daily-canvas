@@ -1,0 +1,996 @@
+{
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-10T19:03:49.902643Z",
+  "items_considered": 215,
+  "candidates": [
+    {
+      "headline": "Fed hikes interest rate and signals more to come despite pressure from Trump",
+      "score": 96,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-09T11:10:02Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed hikes interest rate and signals more to come despite pressure from Trump",
+          "url": "https://www.nbcboston.com/news/national-international/trump-emailed-federal-reserve-officials-urging-rate-cuts-wednesday-expected-hike/4061552/",
+          "published_at": "2026-12-09T11:10:02Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+          "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T19:12:42Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T21:02:37Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T21:05:59Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed raises rates, sees more to come in '27",
+          "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+          "published_at": "2026-12-09T21:45:42Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "What consumers can expect from the Fed rate hike",
+          "url": "https://www.bostonglobe.com/2026/12/09/business/fed-rate-hike-inflation-consumer/",
+          "published_at": "2026-12-09T21:58:41Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "published_at": "2026-12-09T22:49:18Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Why the Fed raised interest rates despite White House pressure",
+          "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+          "published_at": "2026-12-09T23:55:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Why the Fed increased interest rates despite Trump's protests",
+          "url": "https://www.cbsnews.com/video/why-fed-increased-interest-rates-despite-trumps-protests/",
+          "published_at": "2026-12-10T00:59:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed raises rates despite Trump's push for cuts",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+          "published_at": "2026-12-10T01:27:54Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court seems unlikely to block Trump's third-country deportation policy",
+      "score": 74,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Los Angeles Times",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T05:02:27Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court seems unlikely to block Trump's third-country deportation policy",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-deportations-third-countries/4061420/",
+          "published_at": "2026-12-09T05:02:27Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "published_at": "2026-12-09T12:10:33Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's third-country deportations sent one woman to Sierra Leone",
+          "url": "https://www.wbur.org/hereandnow/2026/12/09/third-country-deportation-sierra-leone",
+          "published_at": "2026-12-09T17:06:37Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court considers Trump's third-country deportations",
+          "url": "https://www.wbur.org/hereandnow/2026/12/09/scotus-third-country-deportations",
+          "published_at": "2026-12-09T17:07:21Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court questions 24-hour notice for migrants deported to third countries",
+          "url": "https://www.latimes.com/politics/story/2026-12-09/justices-question-24-hour-notice-for-migrants-being-deported-to-third-countries",
+          "published_at": "2026-12-09T18:38:23Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court weighs Trump's third-country deportations",
+          "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
+          "published_at": "2026-12-09T23:35:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Russian bombardments continue in Ukraine as Trump threatens to pull U.S. support",
+      "score": 59,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T17:04:05Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Russian bombardments continue in Ukraine as Trump threatens to pull U.S. support",
+          "url": "https://www.wbur.org/hereandnow/2026/12/09/russia-ukraine-trump",
+          "published_at": "2026-12-09T17:04:05Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T19:25:51Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Rubio calls Zelensky \u2018ungrateful\u2019 and offers a grim view of talks on the Russia-Ukraine war",
+          "url": "https://www.bostonglobe.com/2026/12/09/nation/rubio-calls-zelensky-ungrateful-offers-grim-view-talks-russia-ukraine-war/",
+          "published_at": "2026-12-09T22:30:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "House passes bill to avert government shutdown",
+      "score": 51,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-09T18:40:03Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes bill to avert government shutdown",
+          "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+          "published_at": "2026-12-09T18:40:03Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+          "published_at": "2026-12-09T23:08:13Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes Bill Limiting Stock Trades Across the Government",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+          "published_at": "2026-12-10T01:23:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes bill that would ban lawmakers from buying stocks",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+          "published_at": "2026-12-10T02:07:07Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes bill to ban stock purchases by lawmakers, presidents, vice presidents, Supreme Court justices",
+          "url": "https://www.nbcboston.com/news/national-international/house-passes-bill-ban-stock-purchases-lawmakers-president-vice-president-supreme-court-justices/4062396/",
+          "published_at": "2026-12-10T03:17:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "Teen held without bail in deadly Chelsea High School football game shooting",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-09T09:13:14Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Teen held without bail in deadly Chelsea High School football game shooting",
+          "url": "https://www.nbcboston.com/news/local/chelsea-high-school-football-game-shooting-arrest-update/4061507/",
+          "published_at": "2026-12-09T09:13:14Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "No bail for woman, 18, charged in fatal shooting at high school football game in Chelsea",
+          "url": "https://www.bostonglobe.com/2026/12/09/metro/gabriella-diaz-chelsea-thanksgiving-shooting/",
+          "published_at": "2026-12-09T22:22:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "score": 42,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-09T10:33:42Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T10:33:42Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Houthis hit Saudi Arabia\u2019s Kingdom Tower in latest attack on Riyadh",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published_at": "2026-12-09T19:00:14Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "published_at": "2026-12-09T19:27:05Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+          "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark",
+          "published_at": "2026-12-09T23:50:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+      "score": 39,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-09T18:58:47Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+          "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+          "published_at": "2026-12-09T18:58:47Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "FBI Director Kash Patel makes rare visit to Russia, AG Todd Blanche confirms",
+          "url": "https://abcnews.com/Politics/fbi-director-kash-patel-made-rare-visit-russia/story?id=138800441",
+          "published_at": "2026-12-09T22:44:11Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+          "published_at": "2026-12-09T23:21:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nicky Hilton's nanny ordered the $55 lobster salad. Etiquette experts are split on who was rude",
+      "score": 35,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "NBC Boston",
+        "NBC News"
+      ],
+      "first_seen": "2026-12-09T05:08:25Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nicky Hilton's nanny ordered the $55 lobster salad. Etiquette experts are split on who was rude",
+          "url": "https://www.nbcboston.com/news/national-international/nicky-hilton-nanny-lobster-salad-etiquette-experts/4062180/",
+          "published_at": "2026-12-09T05:08:25Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Nicky Hilton\u2019s lobster salad comment sparks online etiquette debate & other stories",
+          "url": "https://abcnews.com/video/138801067/",
+          "published_at": "2026-12-09T22:34:48Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nicky Hilton apologizes for \u2018insensitive\u2019 comments about nanny\u2019s $54 lobster salad",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778",
+          "published_at": "2026-12-10T02:46:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston City Council advances push for a later last call at bars",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "massachusetts",
+          "michelle wu"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T07:05:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston City Council advances push for a later last call at bars",
+          "url": "https://www.nbcboston.com/news/politics/boston-city-council-advances-push-for-a-later-last-call-at-bars/4062289/",
+          "published_at": "2026-12-09T07:05:50Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Deeply disappointed': City councilor calls for reform at Boston Public Schools",
+          "url": "https://www.nbcboston.com/news/politics/deeply-disappointed-city-councilor-calls-for-reform-at-boston-public-schools/4062358/",
+          "published_at": "2026-12-09T11:13:59Z"
+        }
+      ]
+    },
+    {
+      "headline": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+      "score": 33,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "The Guardian",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T16:55:04Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T16:55:04Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Princess Diana\u2019s iconic black \u2018revenge dress\u2019 sells at auction for $7.2 million",
+          "url": "https://www.wbur.org/news/2026/12/09/princess-diana-revenge-dress-sold-auction",
+          "published_at": "2026-12-09T18:28:27Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T19:29:10Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Diana's dress auction 'exceeded expectation on every level'",
+          "url": "https://www.bbc.co.uk/news/videos/c699elz23379o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T19:51:07Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Diana's 'revenge dress' sold for recording-setting $5.8m at New York City auction - video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
+          "published_at": "2026-12-09T21:02:27Z"
+        }
+      ]
+    },
+    {
+      "headline": "South Shore Hospital resumes accepting ambulances after IT issue",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T05:30:39Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "South Shore Hospital resumes accepting ambulances after IT issue",
+          "url": "https://www.nbcboston.com/news/local/south-shore-hospital-not-accepting-ambulances-due-to-it-issue-fire-officials-say/4062252/",
+          "published_at": "2026-12-09T05:30:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "Firefighter hurt battling Plymouth house fire",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T06:14:25Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Firefighter hurt battling Plymouth house fire",
+          "url": "https://www.nbcboston.com/news/local/plymouth-ma-fire-stagecoach-circle/4061425/",
+          "published_at": "2026-12-09T06:14:25Z"
+        }
+      ]
+    },
+    {
+      "headline": "Market Basket runs into opposition for proposed store south of Boston",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T06:40:19Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Market Basket runs into opposition for proposed store south of Boston",
+          "url": "https://www.nbcboston.com/boston-business-journal/market-basket-runs-into-opposition-for-proposed-store-south-of-boston/4061462/",
+          "published_at": "2026-12-09T06:40:19Z"
+        }
+      ]
+    },
+    {
+      "headline": "5 things to do this weekend, including the Cultural Survival Bazaar and a tea blending workshop",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T10:00:19Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "5 things to do this weekend, including the Cultural Survival Bazaar and a tea blending workshop",
+          "url": "https://www.wbur.org/news/2026/12/09/weekend-cultural-survival-bazaar-tea-blending-workshop-boston",
+          "published_at": "2026-12-09T10:00:19Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston's artist residency returns, with a new mandate to work with community groups",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T10:00:39Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston's artist residency returns, with a new mandate to work with community groups",
+          "url": "https://www.wbur.org/news/2026/12/09/boston-artist-in-residence-program-returns",
+          "published_at": "2026-12-09T10:00:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston artist uses a rotary phone to collect Black migration stories",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T10:00:41Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston artist uses a rotary phone to collect Black migration stories",
+          "url": "https://www.wbur.org/news/2026/12/09/southern-census-rotary-phone-black-migration-stories",
+          "published_at": "2026-12-09T10:00:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "So many people are giving to a Mass. family's toy drive, they need a U-Haul",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T10:25:55Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "So many people are giving to a Mass. family's toy drive, they need a U-Haul",
+          "url": "https://www.nbcboston.com/news/local/needham-mass-holiday-toy-drive/4062242/",
+          "published_at": "2026-12-09T10:25:55Z"
+        }
+      ]
+    },
+    {
+      "headline": "$53M Harvard Medical School morgue scandal legal settlement approved, lawyers say",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "harvard"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T10:50:50Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "$53M Harvard Medical School morgue scandal legal settlement approved, lawyers say",
+          "url": "https://www.nbcboston.com/news/local/harvard-medical-school-morgue-scandal-settlement-update/4062286/",
+          "published_at": "2026-12-09T10:50:50Z"
+        }
+      ]
+    },
+    {
+      "headline": "After an unusually early breakdown, the polar vortex is now stronger. What does that mean for us?",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-09T12:00:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "After an unusually early breakdown, the polar vortex is now stronger. What does that mean for us?",
+          "url": "https://www.bostonglobe.com/2026/12/09/metro/after-an-unusually-early-breakdown-polar-vortex-now-stronger-what-does-that-mean-us/",
+          "published_at": "2026-12-09T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "A third of Mass. high schools have no athletic trainer on staff, data shows",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T12:18:38Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "A third of Mass. high schools have no athletic trainer on staff, data shows",
+          "url": "https://www.wbur.org/news/2026/12/09/massachusetts-high-school-sports-athletic-trainer-data-mgb",
+          "published_at": "2026-12-09T12:18:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Snowport pasta sauce drama: Viral video sparks debate over $20 dish",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T12:38:03Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Snowport pasta sauce drama: Viral video sparks debate over $20 dish",
+          "url": "https://www.nbcboston.com/news/local/snowport-pasta-sauce-drama-viral-video-sparks-debate-over-20-dish/4061586/",
+          "published_at": "2026-12-09T12:38:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Should we be trying to sell?' Data center proposal worries Sutton residents",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-09T12:53:13Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Should we be trying to sell?' Data center proposal worries Sutton residents",
+          "url": "https://www.nbcboston.com/news/local/should-we-be-trying-to-sell-data-center-proposal-worries-sutton-residents/4061403/",
+          "published_at": "2026-12-09T12:53:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "MIT lab will host next-level Google quantum computing system",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "mit"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T13:09:48Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "MIT lab will host next-level Google quantum computing system",
+          "url": "https://www.wbur.org/news/2026/12/09/mit-lab-quantum-computing-qsl",
+          "published_at": "2026-12-09T13:09:48Z"
+        }
+      ]
+    },
+    {
+      "headline": "Massachusetts made a promise to the Mashpee Wampanoag. It must keep it.",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-09T19:42:14Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Massachusetts made a promise to the Mashpee Wampanoag. It must keep it.",
+          "url": "https://www.bostonglobe.com/2026/12/09/opinion/mashpee-wampanoag-gambling/",
+          "published_at": "2026-12-09T19:42:14Z"
+        }
+      ]
+    },
+    {
+      "headline": "Advocates question why Gov. Healey denied commutation recommendations",
+      "score": 32,
+      "signals": {
+        "us_outlets": 1,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "healey"
+        ]
+      },
+      "independent_outlets": [
+        "WBUR"
+      ],
+      "first_seen": "2026-12-09T19:43:58Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Advocates question why Gov. Healey denied commutation recommendations",
+          "url": "https://www.wbur.org/news/2026/12/09/advocates-gov-healey-denied-commutation-recommendations",
+          "published_at": "2026-12-09T19:43:58Z"
+        }
+      ]
+    }
+  ]
+}

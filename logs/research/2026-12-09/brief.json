@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "mode": "backfill (missed day; made on 2026-12-10 after the scheduled runs failed to start because the Claude app's sign-in had expired)",
+  "prepared_at": "2026-12-10T19:05:00Z",
+  "candidates_considered": 25,
+  "rationale": "The Federal Reserve's rate hike is the top-ranked cluster (score 96; 5 US outlets, 2 international, 5 front pages, plus Boston Globe and NBC Boston coverage). It is a confirmed national decision with direct effects on borrowing costs, made in the face of public pressure from the president. Set aside: the Supreme Court argument over third-country deportations (score 74; an argument, no ruling), Rubio's comments on Zelensky and Ukraine (international, lower ranked), the House stopgap bill to avert a shutdown (still needs the Senate; lower ranked), the Chelsea High School shooting arraignment (local; a tragedy involving a minor, little that can be drawn responsibly), and the Houthi strike on a Riyadh skyscraper (international, not a US lead). One story only: the press conference scene is clearest on its own. Backfill check: all sources are dated Dec. 9 (Boston time) and confirmed from page metadata on Dec. 10; only facts reported on Dec. 9 are used.",
+  "stories": [
+    {
+      "role": "focal",
+      "name": "Fed raises interest rates and signals more hikes in 2027",
+      "facts": [
+        "On Wednesday, Dec. 9, the Federal Reserve raised its benchmark rate by a quarter percentage point to a range of 4% to 4.25%, its second hike this year (CBS News; The Guardian; BBC News).",
+        "The rate-setting committee's vote was unanimous; it said inflation remains elevated and the hike supports a return to its 2% goal (CBS News; The Guardian).",
+        "Fed chair Kevin Warsh explained the decision at a press conference, saying inflation has stayed too high even though growth and the job market are strong (CBS News; BBC News).",
+        "New projections show most officials expect two or three more hikes by the end of 2027; just one official foresees a lower rate (The Guardian; BBC News).",
+        "President Trump, who had written to Fed officials urging cuts, criticized the hike in a Truth Social post that afternoon (CBS News; BBC News; The Guardian)."
+      ],
+      "people": [
+        {
+          "name": "Kevin Warsh",
+          "public_figure": true,
+          "verified_action": "Speaking at the Fed's press conference on Dec. 9 to explain the rate decision (CBS News: 'Speaking at a press conference to discuss the decision'; BBC quotes him from it). Drawn as a restrained editorial caricature from documented traits only: tall, lean build, dark hair graying, dark suit, white shirt and tie, standing behind a lectern and speaking. No likeness beyond these traits is claimed."
+        },
+        {
+          "name": "Reporters and photographers",
+          "public_figure": false,
+          "verified_action": "Generic, unidentified press seen from behind and in silhouette, some raising cameras, as at any press conference. No number of people is claimed."
+        }
+      ],
+      "visual_notes": "Visual idea: one more step up. From low behind the silhouetted press, Warsh speaks at a small lectern at the foot of a monumental stripped-classical marble staircase that climbs up and to the right; the top solid step glows vermilion (the quarter-point hike) and two faint dashed outline steps continue above it (the projected 2027 hikes, clearly symbolic). A cool spotlight cone falls on the lectern; long shadows. Not drawn: Trump, any text, numbers, logos, Fed seal, flags, signs or quotes.",
+      "confidence": "high: rate size, new range, unanimous vote, press conference and projections are reported independently by CBS News, The Guardian and BBC News (own reporting; none is a wire copy). Trump's emails are reported as described by Warsh (BBC) and as fact by CBS; they are mentioned in the caption only as context.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "title": "Fed raises interest rates (FOMC meeting, December 2026)",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+          "published_at": "2026-12-09T19:01:00Z",
+          "checked_at": "2026-12-10T19:04:00Z",
+          "checked": "article text; page metadata datePublished 14:01 EST, updated 8:27 PM EST Dec. 9"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "published_at": "2026-12-09T22:49:18Z",
+          "checked_at": "2026-12-10T19:04:00Z",
+          "checked": "article text; page metadata"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+          "published_at": "2026-12-09T21:02:37Z",
+          "checked_at": "2026-12-10T19:04:00Z",
+          "checked": "article text; page metadata"
+        }
+      ]
+    }
+  ]
+}
