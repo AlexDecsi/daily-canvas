@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "published_at": "2026-12-11T02:16:51.728512Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Eisenkot replaces Netanyahu as Israel's prime minister",
+  "caption": "Israel's Knesset voted 58 to 50 on Dec. 10 to approve a government led by Gadi Eisenkot, a former military chief, who was sworn in as supporters cheered. Benjamin Netanyahu, who led Israel for 19 of the last 30 years, watched from the chamber and vowed to lead the opposition. The diverse coalition includes an ultra-Orthodox party that had long backed Netanyahu.",
+  "stories": [
+    {
+      "name": "Knesset votes in Gadi Eisenkot as Israel's prime minister, ousting Netanyahu",
+      "role": "focal",
+      "facts": [
+        "On Thursday, Dec. 10, Israel's parliament, the Knesset, approved a new government led by Gadi Eisenkot by 58 votes to 50 (CBS News; ABC News). CBS reports 12 abstentions.",
+        "Eisenkot was sworn in after the vote and took the prime minister's seat (CBS News; ABC News); supporters cheered when he was announced as prime minister (CBS News).",
+        "The vote ends Benjamin Netanyahu's long rule (PBS: 19 of the last 30 years). He was in the Knesset that day, watched Eisenkot's remarks and spoke against the new coalition (PBS NewsHour; ABC News photo caption); he vowed to lead the opposition (CBS News).",
+        "The coalition is a diverse mix of left, right, secular and religious parties, including the ultra-Orthodox United Torah Judaism under a last-minute deal (CBS News; PBS NewsHour).",
+        "Eisenkot, a former military chief of staff, spoke with President Trump after taking office (CBS News; ABC News); Trump had already praised him (PBS NewsHour)."
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Israeli lawmakers oust Prime Minister Netanyahu",
+          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+          "published_at": "2026-12-11T00:39:11Z"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+          "published_at": "2026-12-11T01:51:54Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+          "published_at": "2026-12-10T23:55:59Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-10.svg",
+    "format": "svg",
+    "alt": "Editorial illustration of the curved Knesset chamber before a carved sandstone wall. Gadi Eisenkot, bald with gray sides and in a dark suit, stands at the government table in a shaft of warm light while lawmakers around him applaud. In the shadowed right foreground, a silver-haired Benjamin Netanyahu, seen from behind in profile, sits watching. It represents the Dec. 10 vote that made Eisenkot prime minister. The light shaft is symbolic.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

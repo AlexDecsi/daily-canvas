@@ -1,0 +1,1771 @@
+{
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-11T02:12:45.909411Z",
+  "items_considered": 615,
+  "candidates": [
+    {
+      "headline": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+      "score": 148,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "Los Angeles Times",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T19:37:42Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
+          "published_at": "2026-12-10T19:37:42Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot wins vote to become Israel\u2019s prime minister, unseating Benjamin Netanyahu",
+          "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+          "published_at": "2026-12-10T20:49:16Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot wins vote to become Israel\u2019s prime minister, unseating Benjamin Netanyahu",
+          "url": "https://www.bostonglobe.com/2026/12/10/world/israel-politics/",
+          "published_at": "2026-12-10T21:02:09Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu ousted as Gadi Eisenkot becomes Israel's prime minister",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-10/netanyahu-ousted-as-gadi-eisenkot-becomes-israels-prime-minister",
+          "published_at": "2026-12-10T21:04:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Read Gadi Eisenkot\u2019s Speech to Israel\u2019s Parliament",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+          "published_at": "2026-12-10T21:54:55Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+          "published_at": "2026-12-10T22:22:52Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu\u2019s Ouster as Israel\u2019s Prime Minister Gives Democrats Hope, and Some Caution",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+          "published_at": "2026-12-10T22:26:24Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "published_at": "2026-12-10T22:55:10Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel\u2019s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+          "published_at": "2026-12-10T23:36:17Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+          "published_at": "2026-12-10T23:55:59Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:11:25Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:12:22Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu voted out as Israel\u2019s Prime Minister",
+          "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
+          "published_at": "2026-12-11T00:19:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot promises a new chapter for Israel after Netanyahu's ouster",
+          "url": "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/",
+          "published_at": "2026-12-11T00:32:16Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli lawmakers oust Prime Minister Netanyahu",
+          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+          "published_at": "2026-12-11T00:39:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump reacts after Gadi Eisenkot replaces Netanyahu as Israeli prime minister",
+          "url": "https://www.cbsnews.com/video/trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister/",
+          "published_at": "2026-12-11T00:57:56Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "World leaders welcome Eisenkot\u2019s election as Israeli prime minister after he ousts Netanyahu in Knesset vote \u2013 live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+          "published_at": "2026-12-11T01:32:51Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+          "published_at": "2026-12-11T01:51:54Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+          "published_at": "2026-12-11T02:04:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "score": 123,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "The Boston Globe",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T10:10:25Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T10:10:25Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+          "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+          "published_at": "2026-12-10T19:17:01Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+          "published_at": "2026-12-10T22:39:27Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Senator Schiff on Nvidia's Huang, Warns There Won't Be an AI Bailout",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/sen-schiff-on-nvidia-warns-there-won-t-be-ai-bailout-video",
+          "published_at": "2026-12-10T22:39:49Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "published_at": "2026-12-10T22:53:34Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Republicans Opposed to Nvidia\u2019s Jensen Huang Mark a New Divide Within the Party",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html",
+          "published_at": "2026-12-10T23:01:44Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling",
+          "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+          "published_at": "2026-12-10T23:03:46Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Jensen Huang apologizes for using poor judgment and outlines new chip sale safeguards",
+          "url": "https://www.bostonglobe.com/2026/12/10/business/jensen-huang-nvidia-congress-hearing/",
+          "published_at": "2026-12-10T23:29:14Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang Ends Closed Door Testimony",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/balance-of-power-late-edition-12-10-2026-video",
+          "published_at": "2026-12-10T23:44:30Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia CEO Jensen Huang grilled by lawmakers",
+          "url": "https://www.nbcnews.com/nightly-news/video/nvidia-ceo-jensen-huang-grilled-by-lawmakers-275068485848",
+          "published_at": "2026-12-10T23:48:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang faces another closed-door grilling on Capitol Hill",
+          "url": "https://www.cbsnews.com/video/jensen-huang-faces-another-closed-door-grilling-capitol-hill/",
+          "published_at": "2026-12-11T00:25:18Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia stock falls nearly 6% as Huang sits for House Intelligence Committee testimony",
+          "url": "https://www.cbsnews.com/video/nvidia-stock-falls-nearly-6-as-huang-sits-for-intelligence-committee-hearing/",
+          "published_at": "2026-12-11T00:35:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang faces House Intel Committee in classified hearing",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+          "published_at": "2026-12-11T00:43:56Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T01:17:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Lawmakers express disgust, frustration after Jensen Huang's latest congressional testimony",
+          "url": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/",
+          "published_at": "2026-12-11T01:22:19Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Huang's closed-door testimony fails to win over lawmakers",
+          "url": "https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/",
+          "published_at": "2026-12-11T01:50:33Z"
+        }
+      ]
+    },
+    {
+      "headline": "Sarah Chihaya Has Died at 44. She Wrote \u2018Bibliophobia,\u2019 a Memoir of Depression.",
+      "score": 118,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "MassLive",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T17:31:05Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Sarah Chihaya Has Died at 44. She Wrote \u2018Bibliophobia,\u2019 a Memoir of Depression.",
+          "url": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
+          "published_at": "2026-12-10T17:31:05Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, who wrote the masterpiece eulogy \u2018American Pie,\u2019 has died",
+          "url": "https://www.bostonglobe.com/2026/12/10/nation/don-mclean-died-american-pie/",
+          "published_at": "2026-12-10T21:32:56Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Legendary \u2018American Pie\u2019 singer Don McLean dead at 81",
+          "url": "https://www.masslive.com/entertainment/2026/12/legendary-american-pie-singer-dead-at-81-enduring-legacy-will-continue-to-inspire.html",
+          "published_at": "2026-12-10T22:12:49Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T22:16:10Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81",
+          "url": "https://www.pbs.org/newshour/arts/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81",
+          "published_at": "2026-12-10T22:25:21Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+          "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+          "published_at": "2026-12-10T22:34:31Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, Singer-Songwriter Famed for \u2018American Pie,\u2019 Has Died",
+          "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+          "published_at": "2026-12-10T22:50:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, \"American Pie\" singer-songwriter, dies at 81",
+          "url": "https://www.cbsnews.com/video/don-mclean-american-pie-singer-songwriter-dies-81/",
+          "published_at": "2026-12-11T00:49:54Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, singer of American Pie, dies at 81",
+          "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T01:06:31Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "From the archives: Don McLean on \"American Pie\" and what's behind the song (2017)",
+          "url": "https://www.cbsnews.com/video/from-archives-don-mclean-american-pie-whats-behind-song-2017/",
+          "published_at": "2026-12-11T01:09:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Don McLean, \"American Pie\" singer, dies at 81",
+          "url": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
+          "published_at": "2026-12-11T01:09:24Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Singer-songwriter Don McLean dies at 81",
+          "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963",
+          "published_at": "2026-12-11T01:15:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort",
+      "score": 87,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T20:14:24Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort",
+          "url": "https://www.bostonglobe.com/2026/12/10/sports/college-sports-bill-house-blocks/",
+          "published_at": "2026-12-10T20:14:24Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House blocks Trump-backed legislation aiming to overhaul college sports",
+          "url": "https://www.pbs.org/newshour/politics/house-blocks-trump-backed-legislation-aiming-to-overhaul-college-sports",
+          "published_at": "2026-12-10T21:48:59Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "College Sports Bill Falters in the House, Likely Sealing Its Fate",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
+          "published_at": "2026-12-10T22:10:23Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+          "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
+          "published_at": "2026-12-10T22:53:40Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes Measure to Limit Trump\u2019s Power to Continue War With Iran",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+          "published_at": "2026-12-10T22:56:15Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes Iran war powers resolution for fourth time",
+          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+          "published_at": "2026-12-10T23:20:38Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": true,
+          "title": "House sends permitting bill changes to Trump's desk",
+          "url": "https://thehill.com/newsletters/energy-environment/6273477-house-sends-permitting-bill-changes-to-trumps-desk/",
+          "published_at": "2026-12-10T23:23:30Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US House passes fourth war powers resolution in effort to end Iran war",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "published_at": "2026-12-10T23:43:53Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Head of Nuclear Watchdog Calls War With Iran a \u2018Waste of Time\u2019",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
+          "published_at": "2026-12-11T01:00:16Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict \u2013 US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+          "published_at": "2026-12-11T01:50:48Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mass. school cellphone ban, social media restrictions head to governor's desk",
+      "score": 85,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "healey",
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T06:38:34Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. school cellphone ban, social media restrictions head to governor's desk",
+          "url": "https://www.nbcboston.com/news/local/mass-cell-phone-ban-schools-social-media/4062402/",
+          "published_at": "2026-12-10T06:38:34Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. bill barring young kids from social media includes a crucial element: Even those with their parents\u2019 permission are banned",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/massachusetts-social-media-ban-legislation/",
+          "published_at": "2026-12-10T21:00:39Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Wellesley officials say schools are safe, after \u2018racist and disturbing\u2019 social media content circulated among students",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/wellesley-schools-safe/",
+          "published_at": "2026-12-10T22:34:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "No phones in school, no social media under 14: Mass. lawmakers approve sweeping bill",
+          "url": "https://www.masslive.com/politics/2026/12/school-cell-phone-ban-social-media-restrictions-headed-to-gov-healeys-desk.html",
+          "published_at": "2026-12-10T22:45:41Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "State House lawmakers advance bell-to-bell cellphone ban in Massachusetts schools",
+          "url": "https://www.wcvb.com/article/lawmakers-weigh-bell-to-bell-cellphone-ban-in-massachusetts-schools/74664623",
+          "published_at": "2026-12-10T23:10:00Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. bill to restrict kids\u2019 social media use and ban phones in schools advances amid First Amendment concerns",
+          "url": "https://www.boston.com/news/local-news/2026/12/10/mass-bill-to-restrict-kids-social-media-use-and-ban-phones-in-schools-advances-amid-first-amendment-concerns/",
+          "published_at": "2026-12-11T00:56:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Martha\u2019s Vineyard ER doctor pleads not guilty to indecent assault charge; defense lawyer slams DA",
+      "score": 76,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T20:33:27Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Martha\u2019s Vineyard ER doctor pleads not guilty to indecent assault charge; defense lawyer slams DA",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/marthas-vineyard-er-doctor-arraigned/",
+          "published_at": "2026-12-10T20:33:27Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Markle, Meghan\u2019s father, pleads not guilty to child sexual abuse material charges",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+          "published_at": "2026-12-10T23:04:50Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Markle faces trial after pleading not guilty to child abuse material charges",
+          "url": "https://www.wcvb.com/article/thomas-markle-pleads-not-guilty-child-sex-abuse-material-charges/74669172",
+          "published_at": "2026-12-10T23:14:00Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+          "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T23:23:08Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Doctor arraigned on charge he indecently assaulted nurse on Martha's Vineyard",
+          "url": "https://www.wcvb.com/article/doctor-arraigned-on-charge-he-indecently-assaulted-nurse-on-marthas-vineyard/74666779",
+          "published_at": "2026-12-10T23:25:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+          "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
+          "published_at": "2026-12-10T23:43:04Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:57:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "score": 69,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-10T22:23:33Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+          "url": "https://www.bostonglobe.com/2026/12/10/business/ai-cyberattack-state-unemployment-systems/",
+          "published_at": "2026-12-10T22:23:33Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Cyberattacks hit unemployment claims and government payroll systems in multiple states",
+          "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states",
+          "published_at": "2026-12-10T23:18:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspected AI cyberattacks hit state unemployment websites",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+          "published_at": "2026-12-10T23:45:31Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "State unemployment sites hacked",
+          "url": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997",
+          "published_at": "2026-12-11T00:10:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Latest on suspected AI cyberattacks against state unemployment websites",
+          "url": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/",
+          "published_at": "2026-12-11T01:08:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Arrest made in deadly hit-and-run crash in Weymouth",
+      "score": 68,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T09:08:29Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Arrest made in deadly hit-and-run crash in Weymouth",
+          "url": "https://www.nbcboston.com/news/local/weymouth-hit-and-run-arrest-update/4062494/",
+          "published_at": "2026-12-10T09:08:29Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Weymouth man charged in hit-and-run crash that killed 72-year-old woman",
+          "url": "https://www.boston.com/news/crime/2026/12/10/weymouth-man-charged-in-hit-and-run-crash-that-killed-72-year-old-woman/",
+          "published_at": "2026-12-10T17:52:04Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Weymouth man stayed at scene of fatal pedestrian crash, but denied being driver, report says",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/weymouth-hit-and-run-fatal-crash-arrest/",
+          "published_at": "2026-12-10T20:48:08Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man, 82, arraigned in fatal wrong-way crash in Boston",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/antone-carvalho-wrong-way-crash/",
+          "published_at": "2026-12-10T20:54:22Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Family remembers Mass. woman killed in hit-and-run; Damaged SUV found in storage",
+          "url": "https://www.wcvb.com/article/arrest-fatal-hit-and-run-weymouth-washington-street-dec-7/74662817",
+          "published_at": "2026-12-10T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots-Vikings live updates: All eyes on Tommy DeVito vs. Minnesota defense",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T05:45:11Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots-Vikings live updates: All eyes on Tommy DeVito vs. Minnesota defense",
+          "url": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/vikings-live-updates-tommy-devito-kirk-cousins/4062873/",
+          "published_at": "2026-12-10T05:45:11Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "'Where are the cutlets?': Patriots fans back DeVito against tough Vikings team",
+          "url": "https://www.wcvb.com/article/patriots-fans-bring-cutlets-team-spirit-to-tailgate-ahead-of-big-vikings-matchup/74669044",
+          "published_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots wide receiver Kyle Williams a healthy scratch for first time against Vikings",
+          "url": "https://www.bostonglobe.com/2026/12/10/sports/patriots-vikings-kyle-williams/",
+          "published_at": "2026-12-11T01:47:05Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "It\u2019s Tommy DeVito and the Patriots against the fearsome Vikings defense. Follow live updates.",
+          "url": "https://www.bostonglobe.com/2026/12/10/sports/patriots-vikings-live-score/",
+          "published_at": "2026-12-11T02:10:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+      "score": 67,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "NBC News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-10T14:42:14Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+          "url": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+          "published_at": "2026-12-10T14:42:14Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione state murder case can proceed, judge rules",
+          "url": "https://www.axios.com/2026/12/10/luigi-mangione-judge-decides-state-murder-case",
+          "published_at": "2026-12-10T15:01:02Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione must face state murder trial, New York court rules",
+          "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T17:31:39Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution",
+          "url": "https://www.bostonglobe.com/2026/12/10/nation/luigi-mangione-state-murder-case/",
+          "published_at": "2026-12-10T19:39:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
+          "url": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/",
+          "published_at": "2026-12-10T20:05:03Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Mangione's state murder case will continue, judge rules, rejecting double jeopardy argument",
+          "url": "https://www.cbsnews.com/video/mangiones-state-murder-case-will-continue-judge-rules-rejecting-double-jeopardy-argument/",
+          "published_at": "2026-12-11T00:44:21Z"
+        }
+      ]
+    },
+    {
+      "headline": "PHOTO: Cape Air flight's landing gear collapses, leaving plane balanced on its nose",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "logan airport",
+          "maine"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T10:01:04Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "PHOTO: Cape Air flight's landing gear collapses, leaving plane balanced on its nose",
+          "url": "https://www.nbcboston.com/news/local/photo-cape-air-flights-landing-gear-collapses-leaving-plane-balanced-on-its-nose/4062527/",
+          "published_at": "2026-12-10T10:01:04Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Cape Air plane has rough landing at Logan Airport; nose gear collapses, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/cape-air-logan-landing-issue/",
+          "published_at": "2026-12-10T16:23:56Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Plane left on its nose after front gear collapses while landing at Logan",
+          "url": "https://www.wcvb.com/article/cape-air-landing-issue-logan-airport/74663697",
+          "published_at": "2026-12-11T00:31:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "All clear at UMass Amherst after campus alert over tripod mistaken for gun",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-10T12:01:36Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "All clear at UMass Amherst after campus alert over tripod mistaken for gun",
+          "url": "https://www.nbcboston.com/news/local/dangerous-situation-umass-amherst-issues-campus-alert-after-report-of-man-with-rifle/4062636/",
+          "published_at": "2026-12-10T12:01:36Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018No ongoing threat on campus\u2019: Camera tripod mistaken for rifle during scare at UMass Amherst",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/umass-amherst-camera-tripod/",
+          "published_at": "2026-12-10T21:52:35Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass Amherst campus returns to normal after emergency alert confusion",
+          "url": "https://www.masslive.com/westernmass/2026/12/umass-amherst-campus-returns-to-normal-after-emergency-alert-confusion.html",
+          "published_at": "2026-12-11T00:06:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Union votes no confidence in Boston School Committee after closures",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-10T12:36:49Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Union votes no confidence in Boston School Committee after closures",
+          "url": "https://www.nbcboston.com/news/local/union-votes-no-confidence-in-boston-school-committee-after-closures/4062379/",
+          "published_at": "2026-12-10T12:36:49Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Teachers say they've lost confidence in the Boston School Committee",
+          "url": "https://www.wbur.org/news/2026/12/10/teachers-say-theyve-lost-confidence-in-the-boston-school-committee",
+          "published_at": "2026-12-10T15:21:06Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Teachers Union votes no confidence in appointed School Committee amid Wu-council split",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/boston-teachers-union-school-board-wu/",
+          "published_at": "2026-12-10T18:44:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots-Vikings forecast: Chilly night at Gillette for prime time matchup",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T13:22:27Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots-Vikings forecast: Chilly night at Gillette for prime time matchup",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/patriots-vikings-game-weather-forecast/",
+          "published_at": "2026-12-10T13:22:27Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch Vikings vs. Patriots Thursday Night Football game today for FREE (12/10)",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-vikings-vs-patriots-thursday-night-football-game-today-for-free-1210.html",
+          "published_at": "2026-12-10T23:00:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots host Vikings in big Thursday night matchup",
+          "url": "https://www.wcvb.com/article/patriots-host-vikings-tonight-at-gillette-with-tommy-devito-making-3rd-start/74661188",
+          "published_at": "2026-12-11T01:11:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year",
+      "score": 63,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "CNBC",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-10T07:54:37Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year",
+          "url": "https://www.nbcboston.com/news/national-international/time-person-of-the-year-2026-dario-amodei-anthropic-ceo/4062451/",
+          "published_at": "2026-12-10T07:54:37Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+          "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+          "published_at": "2026-12-10T21:12:47Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: What to know about Time's 2026 Person of the Year selection process",
+          "url": "https://abcnews.com/video/138830203/",
+          "published_at": "2026-12-10T22:02:10Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Anthropic's Dario Amodei says AI \"unpredictable\" compared to other tech",
+          "url": "https://www.cbsnews.com/video/anthropic-ceo-dario-amodei-some-tech-leaders-dont-understand-the-nature-of-ai-systems/",
+          "published_at": "2026-12-11T01:10:29Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Dario Amodei: AI \"unpredictable\" compared to other kinds of tech",
+          "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/",
+          "published_at": "2026-12-11T01:10:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "FBI jobs portal hack compromised personal info of 100,000 people, lawmaker says",
+      "score": 63,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T12:26:57Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "FBI jobs portal hack compromised personal info of 100,000 people, lawmaker says",
+          "url": "https://www.nbcboston.com/news/national-international/fbi-jobs-portal-hack-compromised-personal-information/4062677/",
+          "published_at": "2026-12-10T12:26:57Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+          "published_at": "2026-12-10T21:53:45Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Hack of FBI jobs portal compromised personal information on at least 100,000 people, lawmaker says",
+          "url": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/",
+          "published_at": "2026-12-10T21:56:35Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "At least 100,000 were compromised in recent hack of FBI, lawmaker says",
+          "url": "https://www.bostonglobe.com/2026/12/10/nation/least-100000-were-compromised-recent-hack-fbi-lawmaker-says/",
+          "published_at": "2026-12-10T23:00:30Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+          "url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+          "published_at": "2026-12-11T00:47:37Z"
+        }
+      ]
+    },
+    {
+      "headline": "How much crime is there on the New York City subway?",
+      "score": 56,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Fox News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T16:46:44Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "How much crime is there on the New York City subway?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T16:46:44Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T17:31:39Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+          "published_at": "2026-12-10T19:32:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death",
+          "url": "https://www.bostonglobe.com/2026/12/10/nation/nyc-subway-beating-two-minors-in-court/",
+          "published_at": "2026-12-10T19:36:36Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder",
+          "url": "https://www.foxnews.com/media/stephen-smith-says-he-cant-wait-leave-new-york-city-after-jacky-liang-subway-murder",
+          "published_at": "2026-12-11T01:30:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Owl caught in Brookline dies from apparent rodenticide poisoning, MassWildlife says",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-10T08:03:57Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Owl caught in Brookline dies from apparent rodenticide poisoning, MassWildlife says",
+          "url": "https://www.nbcboston.com/news/local/owl-caught-in-brookline-dies-from-apparent-rodenticide-poisoning-masswildlife-says/4062937/",
+          "published_at": "2026-12-10T08:03:57Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Barred owl captured in Brookline dies after suspected rodenticide poisoning",
+          "url": "https://www.wcvb.com/article/brookline-barred-owl-dies-suspected-rodenticide/74669617",
+          "published_at": "2026-12-11T01:46:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "What's being done to address Haverhill's water supply emergency?",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-10T11:26:35Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What's being done to address Haverhill's water supply emergency?",
+          "url": "https://www.nbcboston.com/news/local/haverhill-water-supply-issues-project-updates/4062529/",
+          "published_at": "2026-12-10T11:26:35Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Methuen may help Haverhill with emergency water supply, as permanent solution costs climb",
+          "url": "https://www.masslive.com/news/2026/12/permanent-haverhill-water-supply-solution-may-cost-26m-as-city-closer-to-emergency-deal.html",
+          "published_at": "2026-12-10T22:38:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Bodycam footage shows Mass. State Police trooper's OUI arrest",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-10T12:46:08Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Bodycam footage shows Mass. State Police trooper's OUI arrest",
+          "url": "https://www.nbcboston.com/news/local/bodycam-footage-shows-mass-state-police-troopers-oui-arrest/4062384/",
+          "published_at": "2026-12-10T12:46:08Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Police release body camera footage of traffic stop involving state trooper charged with drunk driving",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/state-trooper-drunk-driving-video-footage/",
+          "published_at": "2026-12-10T18:21:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump administration strips ABA's authority to accredit law schools",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NPR"
+      ],
+      "first_seen": "2026-12-10T16:24:06Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration strips ABA's authority to accredit law schools",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+          "published_at": "2026-12-10T16:24:06Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "What Trump\u2019s move against law school accreditor means for Mass. universities",
+          "url": "https://www.masslive.com/education/2026/12/how-trumps-move-to-strip-aba-accreditation-authority-could-impact-mass-universities.html",
+          "published_at": "2026-12-10T21:24:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "Author Salman Rushdie\u2019s attacker gets 10 more years tacked onto prison term",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-10T20:03:07Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Author Salman Rushdie\u2019s attacker gets 10 more years tacked onto prison term",
+          "url": "https://www.bostonglobe.com/2026/12/10/nation/salman-rushdie-stabbing-sentencing/",
+          "published_at": "2026-12-10T20:03:07Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
+          "published_at": "2026-12-10T20:06:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Salman Rushdie's attacker sentenced to another 10 years in prison",
+          "url": "https://www.cbsnews.com/news/salman-rushdie-attacker-hadi-matar-federal-prison-sentence/",
+          "published_at": "2026-12-10T23:35:08Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Salman Rushdie's attacker gets 10 more years in federal prison added to sentence",
+          "url": "https://www.pbs.org/newshour/nation/salman-rushdies-attacker-gets-10-more-years-in-federal-prison-added-to-sentence",
+          "published_at": "2026-12-10T23:44:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fire that destroyed James Taylor\u2019s home in Berkshires believed accidental as community rallies behind family",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-10T21:05:18Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Fire that destroyed James Taylor\u2019s home in Berkshires believed accidental as community rallies behind family",
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/berkshires-lenox-resident-support-james-taylor/",
+          "published_at": "2026-12-10T21:05:18Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "James Taylor's Berkshires home gone; officials share early investigation results",
+          "url": "https://www.masslive.com/westernmass/2026/12/james-taylor-fire-not-suspicious-investigators-say.html",
+          "published_at": "2026-12-10T21:28:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "WATCH: Top questions about looming government shutdown answered",
+      "score": 46,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "ESPN"
+      ],
+      "first_seen": "2026-12-10T17:00:06Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Top questions about looming government shutdown answered",
+          "url": "https://abcnews.com/video/138819778/",
+          "published_at": "2026-12-10T17:00:06Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What's behind the government funding fight ahead of a looming shutdown",
+          "url": "https://www.cbsnews.com/video/whats-behind-government-funding-fight-ahead-looming-shutdown/",
+          "published_at": "2026-12-11T00:30:17Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
+          "url": "https://www.cbsnews.com/video/progress-made-in-avoiding-government-shutdown-as-senate-to-vote-on-house-passed-funding-bill/",
+          "published_at": "2026-12-11T00:51:00Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. House votes against moving forward with PCSA, likely dooming bill",
+          "url": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
+          "published_at": "2026-12-11T01:02:14Z"
+        }
+      ]
+    },
+    {
+      "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "score": 45,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-10T11:20:41Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T11:20:41Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump made honorary FBI agent as he visits Quantico",
+          "url": "https://abcnews.com/Politics/trump-named-honorary-fbi-agent-visits-quantico-source/story?id=138811509",
+          "published_at": "2026-12-10T18:52:38Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "President Trump is now an FBI Special Agent. What does that mean?",
+          "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T18:59:39Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
+          "published_at": "2026-12-10T21:17:02Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-10",
+  "runs": [
+    {
+      "started_at": "2026-12-11T02:12:39.434643Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-11T02:12:39.434647Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-11T02:12:45.934078Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-11T02:12:46.069694Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-11T02:16:52.469393Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-11T02:16:52.469306Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Knesset votes in Gadi Eisenkot as Israel's prime minister, ousting Netanyahu"
+      ],
+      "usage": {
+        "article_reads": 6,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 5
+      }
+    }
+  ]
+}

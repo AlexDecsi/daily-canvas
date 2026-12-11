@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-10",
+ "mode": "live",
+ "prepared_at": "2026-12-11T02:14:00Z",
+ "candidates_considered": 25,
+ "rationale": "Israel's change of government is the top-ranked cluster by a wide margin (score 148; 9 US outlets, 2 international, 7 front pages, including The New York Times, CBS, ABC, NBC, PBS and The Boston Globe). International, but US outlets lead with it and it bears directly on US policy (the new coalition commits to Trump's Gaza plan; Trump spoke with Eisenkot). Set aside: Nvidia's pay cut for Jensen Huang and the closed-door hearing (score 123; strong but second), Don McLean's death (cluster mixed with another obituary; lower news weight), the House blocking the college sports bill (score 87), the Massachusetts school phone ban heading to Gov. Healey (score 85; strong local story but not yet signed, and it would not fit the Knesset scene), and the state unemployment-system cyberattacks (developing, cause unconfirmed). One story only: the Knesset scene is clearest alone. The Tel Aviv street celebration is reported by ABC only, so it is not drawn.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Knesset votes in Gadi Eisenkot as Israel's prime minister, ousting Netanyahu",
+   "facts": [
+    "On Thursday, Dec. 10, Israel's parliament, the Knesset, approved a new government led by Gadi Eisenkot by 58 votes to 50 (CBS News; ABC News). CBS reports 12 abstentions.",
+    "Eisenkot was sworn in after the vote and took the prime minister's seat (CBS News; ABC News); supporters cheered when he was announced as prime minister (CBS News).",
+    "The vote ends Benjamin Netanyahu's long rule (PBS: 19 of the last 30 years). He was in the Knesset that day, watched Eisenkot's remarks and spoke against the new coalition (PBS NewsHour; ABC News photo caption); he vowed to lead the opposition (CBS News).",
+    "The coalition is a diverse mix of left, right, secular and religious parties, including the ultra-Orthodox United Torah Judaism under a last-minute deal (CBS News; PBS NewsHour).",
+    "Eisenkot, a former military chief of staff, spoke with President Trump after taking office (CBS News; ABC News); Trump had already praised him (PBS NewsHour)."
+   ],
+   "people": [
+    {
+     "name": "Gadi Eisenkot",
+     "public_figure": true,
+     "verified_action": "In the Knesset chamber on Dec. 10, sworn in as prime minister after the 58-50 vote and taking the prime minister's seat, while supporters cheered (CBS News; ABC News). Drawn standing at the government table in light, from documented traits only: bald crown with short gray hair at the sides, dark suit, white shirt. No likeness beyond these traits is claimed."
+    },
+    {
+     "name": "Benjamin Netanyahu",
+     "public_figure": true,
+     "verified_action": "Present in the Knesset chamber on Dec. 10 and watching Eisenkot's remarks (PBS NewsHour; ABC News photo caption). Drawn seated in the foreground, seen from behind and in profile, watching, with a stern expression; from documented traits only: swept-back silver-white hair, heavy build, dark suit. No speech, gesture or exit is drawn."
+    },
+    {
+     "name": "Lawmakers",
+     "public_figure": false,
+     "verified_action": "Generic, unidentified members of the Knesset in the chamber; some applauding, matching CBS's report that supporters cheered. No number of people and no individual identity is claimed."
+    }
+   ],
+   "visual_notes": "Visual idea: the light changes sides. An over-the-shoulder view from behind a seated, shadowed Netanyahu (large, cool blue, right foreground) across the curved plenum to Eisenkot, standing in a warm shaft of light at the government table while lawmakers around him applaud; behind them, a carved Jerusalem-stone relief wall like the Knesset plenum's. The light shaft is illustrative. Not drawn: text, flags, signs, vote numbers, crowds outside, Trump.",
+   "confidence": "high: the vote, its result (58-50), the swearing-in and Netanyahu's ouster are reported independently by CBS News (Dov Lieber, Tel Aviv), ABC News (Jordana Miller and Jamie Dorrington) and PBS NewsHour (Nick Schifrin); none credits a wire for its text. The Guardian and BBC pages could not be read by the fetch tool and are not used as sources.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "Israeli lawmakers oust Prime Minister Netanyahu",
+     "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+     "published_at": "2026-12-11T00:39:11Z",
+     "checked_at": "2026-12-11T02:13:00Z",
+     "checked": "article text; page says updated 7:39 PM EST Dec. 10"
+    },
+    {
+     "publisher": "ABC News",
+     "group": "abc",
+     "kind": "news",
+     "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+     "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+     "published_at": "2026-12-11T01:51:54Z",
+     "checked_at": "2026-12-11T02:14:00Z",
+     "checked": "article text; page shows Dec. 10, 2026, 6:57 PM"
+    },
+    {
+     "publisher": "PBS NewsHour",
+     "group": "pbs",
+     "kind": "news",
+     "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+     "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+     "published_at": "2026-12-10T23:55:59Z",
+     "checked_at": "2026-12-11T02:14:00Z",
+     "checked": "broadcast transcript; page shows Dec. 10, 2026 6:55 PM EST"
+    }
+   ]
+  }
+ ]
+}
