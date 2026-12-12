@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-11",
+  "published_at": "2026-12-12T02:17:40.751863Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "The Senate passes a stopgap bill, averting a shutdown",
+  "caption": "On Friday night the Senate voted 82-14 to pass a House-approved short-term funding bill, hours before government funding ran out at midnight. It keeps most agencies funded through March 19 and goes to President Trump, who signaled he would sign it. A bigger year-end package stalled, largely over Democrats' push to bar funding for offensive operations in the Iran war.",
+  "stories": [
+    {
+      "name": "Senate passes stopgap bill, averting a government shutdown",
+      "role": "focal",
+      "facts": [
+        "On Friday night, Dec. 11, the Senate gave final passage to a House-passed short-term funding bill, 82-14, hours before funding was due to run out at midnight (NBC News; CBS News; ABC News).",
+        "The bill funds most of the federal government through March 19, 2027, mostly at current levels, and also includes two full-year spending bills for the legislative branch and for military construction and Veterans Affairs (NBC News; CBS News; ABC News).",
+        "Earlier on Friday the Senate voted by a similarly wide margin to advance the bill; final passage was held up for several hours by Sen. Rick Scott, who sought a vote on permanent daylight saving time (ABC News; CBS News).",
+        "Majority Leader John Thune had sought a larger year-end package with the defense bill, farm bill and other items; it stalled, largely over Democrats' demand to bar funding for offensive operations in the Iran war, so the Senate passed the narrower House bill (NBC News; CBS News; ABC News).",
+        "The House passed the same bill on Wednesday, 344-74 (NBC News). The bill goes to President Trump, who signaled he will sign it; none of the sources read reports that he had signed it at publication time (NBC News; CBS News; ABC News)."
+      ],
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "title": "Senate votes to avert a shutdown, sending a short-term funding bill to Trump",
+          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+          "published_at": "2026-12-11T18:04:45Z"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Senate passes House bill to avoid government shutdown, sending it to Trump",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+          "published_at": "2026-12-12T02:01:24Z"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "published_at": "2026-12-12T01:59:14Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-11.svg",
+    "format": "svg",
+    "alt": "Editorial illustration from a low angle in the Senate chamber. Senators of varied ages and skin tones stand in the well and raise their hands toward the cream marble dais, while others sit at curved mahogany desk rows to the sides beneath gallery balustrades. Behind the dais, a giant glowing clock, plainly symbolic, shows about a quarter to nine, short of the jade midnight mark. It represents the Senate's 82-14 vote on Dec. 11, 2026 to avert a shutdown.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

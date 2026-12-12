@@ -355,3 +355,6 @@ No changes made; nothing scheduled.
 - 2026-12-08 (agent, nightly run): correction to run records only. The usage field said 32 minutes; by the system clock the run took about 5 minutes from prepare to finalize (21:21–21:26 EST). The brief's prepared_at/checked_at were estimates that fell after the real time and were corrected to 02:22–02:23Z. Repeat of the 2026-12-07 issue: estimate times from the clock, not from memory. Published artwork and caption unchanged.
 
 - 2026-12-10 (agent, owner asked "why didn't yesterday run"): missed run, cause found. The 2026-12-09 entry was never made. The Mac was awake and the scheduled task fired at 9:12 p.m., 11:12 p.m. (Dec 9) and 8:24 a.m. (Dec 10), but every start failed before a session opened: the Claude app's sign-in had expired ("session_stale_relogin", sign-in too old) after the app updated itself at 8:13 p.m. Nothing in the project could have caught this, since no run started. The owner signed in again on Dec 10 around 2:00 p.m. The next run backfills Dec 9 as usual.
+
+## 2026-12-11 — pre-publication caption fix (agent)
+- Before the first push, the 2026-12-11 caption clause "so those fights move into next year" was removed: it rested on an LA Times headline that could not be read, and NBC reports Thune still pushing the farm bill before the holiday recess. The entry was never live with the old wording.

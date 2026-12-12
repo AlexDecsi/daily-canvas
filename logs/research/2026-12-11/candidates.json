@@ -1,0 +1,1928 @@
+{
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-12T02:12:45.630770Z",
+  "items_considered": 582,
+  "candidates": [
+    {
+      "headline": "Senate passes stopgap bill to keep government open",
+      "score": 203,
+      "signals": {
+        "us_outlets": 13,
+        "intl_outlets": 2,
+        "front_pages": 7,
+        "boston_local": [
+          "harvard"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "Los Angeles Times",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-11T09:07:23Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes stopgap bill to keep government open",
+          "url": "https://www.nbcboston.com/news/politics/senate-house-bill-avert-government-shutdown/4063324/",
+          "published_at": "2026-12-11T09:07:23Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "published_at": "2026-12-11T10:00:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Thune says Senate will vote on House bill to avoid shutdown",
+          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+          "published_at": "2026-12-11T14:13:51Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Advances House Stopgap Bill as US Shutdown Odds Dwindle",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/senate-advances-house-stopgap-bill-as-us-shutdown-odds-dwindle",
+          "published_at": "2026-12-11T17:32:42Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate votes to avert a shutdown, sending a short-term funding bill to Trump",
+          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+          "published_at": "2026-12-11T18:04:45Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate clears key hurdle to avert government shutdown",
+          "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
+          "published_at": "2026-12-11T18:07:37Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Advances House Stopgap Funding Bill",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
+          "published_at": "2026-12-11T19:03:18Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate moves closer to averting US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T19:48:16Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Moves Closer to Avoiding Shutdown",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/balance-of-power-early-edition-12-11-2026-video",
+          "published_at": "2026-12-11T21:01:46Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate OKs bill to avert shutdown, pushing key decisions into next year",
+          "url": "https://www.latimes.com/politics/story/2026-12-11/senators-poised-to-vote-on-bill-to-avert-shutdown-pushing-key-decisions-into-next-year",
+          "published_at": "2026-12-11T22:38:39Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate expected to pass bill to prevent government shutdown",
+          "url": "https://www.cbsnews.com/video/senate-expected-to-pass-bill-to-prevent-government-shutdown-1/",
+          "published_at": "2026-12-11T22:44:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate races to avoid government shutdown as other major bills remain unresolved",
+          "url": "https://www.wcvb.com/article/senate-races-to-avoid-government-shutdown-other-major-bills-remain-unresolved/74681417",
+          "published_at": "2026-12-11T23:14:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown",
+          "published_at": "2026-12-11T23:55:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Latest on congressional efforts to avoid government shutdown",
+          "url": "https://www.cbsnews.com/video/latest-on-congressional-efforts-to-avoid-government-shutdown/",
+          "published_at": "2026-12-12T00:22:50Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes bill to avoid government shutdown hours before deadline",
+          "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+          "published_at": "2026-12-12T01:58:02Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes short-term spending bill to avert government shutdown \u2013 US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "published_at": "2026-12-12T01:58:02Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+          "published_at": "2026-12-12T01:58:21Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "published_at": "2026-12-12T01:59:14Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+          "published_at": "2026-12-12T01:59:25Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "US Senate passes short-term measure to avoid government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+          "published_at": "2026-12-12T02:00:15Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
+          "url": "https://www.wcvb.com/article/senate-key-step-to-avert-midnight-government-shutdown/74678376",
+          "published_at": "2026-12-12T02:01:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes House bill to avoid government shutdown",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+          "published_at": "2026-12-12T02:01:24Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes stopgap bill to keep government open, sends to Trump\u2019s desk for signature",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/government-shutdown-senators-work-to-avert/",
+          "published_at": "2026-12-12T02:02:14Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: Senate passes bill to avoid government shutdown",
+          "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+          "published_at": "2026-12-12T02:04:57Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+          "published_at": "2026-12-12T02:05:02Z"
+        }
+      ]
+    },
+    {
+      "headline": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+      "score": 160,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-11T20:51:10Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+          "published_at": "2026-12-11T20:51:10Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "19 year-old's deadly shooting at Milwaukee mosque was 'targeted attack,' police say",
+          "url": "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/",
+          "published_at": "2026-12-11T22:20:42Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "The mosque is a large, primarily Black congregation in the Old North Milwaukee neighborhood.",
+          "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/the-mosque-is-a-large-primarily-black-congregation-in-the-old-north-milwaukee-neighborhood",
+          "published_at": "2026-12-11T22:50:38Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Gunman in Milwaukee Islamic center shooting is dead, wore white supremacist symbols, police say",
+          "url": "https://www.cbsnews.com/video/watch-authorities-hold-press-conference-on-milwaukee-islamic-center-shooting/",
+          "published_at": "2026-12-11T22:58:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "What we know about the Milwaukee Islamic center shooting",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+          "published_at": "2026-12-11T22:58:23Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Video shows the moments gunshots are heard from inside Milwaukee Islamic center",
+          "url": "https://www.nbcnews.com/video/video-shows-the-moments-gunshots-are-heard-from-inside-milwaukee-islamic-center-275140165898",
+          "published_at": "2026-12-11T23:03:07Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after \u2018targeted attack on the Muslim community\u2019 \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+          "published_at": "2026-12-11T23:12:29Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "19-year-old man kills one and injures another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/milwaukee-islamic-center-shooting-updates/",
+          "published_at": "2026-12-11T23:21:22Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "One person dead and another injured in \u2018targeted attack\u2019 on Milwaukee mosque",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "published_at": "2026-12-11T23:37:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Live Video Streamed Out to the World During Milwaukee Mosque Attack",
+          "url": "https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html",
+          "published_at": "2026-12-11T23:43:35Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Deadly shooting at Milwaukee Islamic center was a \u2018targeted attack,' police say",
+          "url": "https://www.wcvb.com/article/milwaukee-muslim-center/74679936",
+          "published_at": "2026-12-11T23:47:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Armed bystander shot gunman in Milwaukee Islamic center shooting, saving lives, police says",
+          "url": "https://www.cbsnews.com/video/armed-bystander-shot-gunman-in-milwaukee-islamic-center-shooting-saving-lives-police-says/",
+          "published_at": "2026-12-11T23:48:02Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Mamdani: NYPD will boost patrols around mosques after Milwaukee shooting",
+          "url": "https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols/",
+          "published_at": "2026-12-11T23:53:55Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee Shooting Follows Over 70 Attacks or Threats on U.S. Mosques in 2026",
+          "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+          "published_at": "2026-12-11T23:56:42Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+          "url": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack",
+          "published_at": "2026-12-11T23:57:25Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "One killed, another injured in targeted attack on Milwaukee\u2019s Islamic Da\u2019wa Center",
+          "url": "https://www.nbcnews.com/nightly-news/video/one-killed-another-injured-in-targeted-attack-on-milwaukee-s-islamic-da-wa-center-275143237858",
+          "published_at": "2026-12-11T23:58:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about deadly Milwaukee Islamic center shooting",
+          "url": "https://www.cbsnews.com/video/what-to-know-about-deadly-milwaukee-islamic-center-shooting/",
+          "published_at": "2026-12-12T00:07:21Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "The \u2018targeted attack\u2019 in Milwaukee recalls a 2012 shooting.",
+          "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/the-targeted-attack-in-milwaukee-recalls-a-2012-shooting",
+          "published_at": "2026-12-12T00:21:48Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+          "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+          "published_at": "2026-12-12T00:44:16Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T01:25:30Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+          "published_at": "2026-12-12T01:42:29Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
+          "url": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/",
+          "published_at": "2026-12-12T01:45:14Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What we know about the deadly Milwaukee Islamic Da\u2019wa Center shooting",
+          "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+          "published_at": "2026-12-12T01:57:09Z"
+        }
+      ]
+    },
+    {
+      "headline": "Pentagon lacks authority to punish Mark Kelly for video to troops, court rules",
+      "score": 113,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "Boston.com",
+        "CBS News",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T16:22:58Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Pentagon lacks authority to punish Mark Kelly for video to troops, court rules",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/pete-hegseth-mark-kelly-pentagon-video/",
+          "published_at": "2026-12-11T16:22:58Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
+          "url": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
+          "published_at": "2026-12-11T16:57:48Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Pentagon can't punish Mark Kelly over video, appeals court rules",
+          "url": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
+          "published_at": "2026-12-11T17:19:40Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Mark Kelly can\u2019t be punished for telling service members to ignore illegal orders, court rules",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment",
+          "published_at": "2026-12-11T18:06:01Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court upholds ruling Hegseth can't punish Kelly for unlawful orders video",
+          "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147",
+          "published_at": "2026-12-11T20:20:23Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court rules Pentagon can\u2019t punish Mark Kelly for urging troops to refuse illegal orders",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/appeals-court-rules-pentagon-cant-punish-mark-kelly-urging-troops-refuse-illegal-orders/",
+          "published_at": "2026-12-11T21:41:08Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Kelly compares Hegseth to '12-year-old playing Army' after ruling",
+          "url": "https://thehill.com/policy/defense/6276090-mark-kelly-pete-hegseth-first-amendment-case/",
+          "published_at": "2026-12-11T22:38:28Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Pentagon\u2019s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+          "published_at": "2026-12-11T22:56:59Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
+          "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
+          "published_at": "2026-12-11T23:22:50Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
+          "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+          "published_at": "2026-12-11T23:36:52Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court rules Pentagon can\u2019t punish Mark Kelly for urging troops to refuse illegal orders",
+          "url": "https://www.boston.com/news/politics/2026/12/11/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders/",
+          "published_at": "2026-12-12T01:44:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "Putin, Zelenskyy Back Trump \u2018Holiday Ceasefire\u2019 Plan After Calls",
+      "score": 96,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "CNBC",
+        "Fox News",
+        "NBC News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T17:16:45Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin, Zelenskyy Back Trump \u2018Holiday Ceasefire\u2019 Plan After Calls",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
+          "published_at": "2026-12-11T17:16:45Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
+          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+          "published_at": "2026-12-11T18:05:32Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+          "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+          "published_at": "2026-12-11T18:23:20Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+          "published_at": "2026-12-11T21:05:26Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/trump-says-putin-agreed-2-holiday-ceasefires-with-ukraine-finalized-prisoner-exchange/",
+          "published_at": "2026-12-11T21:15:39Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says Putin agreed to two holiday cease-fires with Ukraine and finalized a prisoner exchange",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/trump-putin-call-russia-ukraine-war/",
+          "published_at": "2026-12-11T21:18:08Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T22:08:16Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Says Russia, Ukraine Have Agreed to a Holiday Ceasefire",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
+          "published_at": "2026-12-11T22:43:42Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+          "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+          "published_at": "2026-12-12T00:23:59Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court to Weigh Trump\u2019s Power to Tap Acting US Attorneys",
+      "score": 90,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T20:54:39Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to Weigh Trump\u2019s Power to Tap Acting US Attorneys",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/supreme-court-to-weigh-trump-s-power-to-tap-acting-us-attorneys",
+          "published_at": "2026-12-11T20:54:39Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
+          "published_at": "2026-12-11T20:59:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
+          "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+          "published_at": "2026-12-11T21:29:51Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
+          "published_at": "2026-12-11T22:10:18Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Will Review Trump\u2019s U.S. Attorney Appointments",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+          "published_at": "2026-12-11T22:44:54Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+          "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+          "published_at": "2026-12-12T00:45:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Federal ban on hemp-derived THC products takes effect Friday. What to know",
+      "score": 87,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-11T07:33:26Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal ban on hemp-derived THC products takes effect Friday. What to know",
+          "url": "https://www.nbcboston.com/news/national-international/federal-ban-hemp-derived-thc-products-takes-effect-friday/4063080/",
+          "published_at": "2026-12-11T07:33:26Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "A federal THC ban is a buzzkill for customers and businesses",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+          "published_at": "2026-12-11T10:00:00Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about the new US ban on popular hemp products",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T16:54:17Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+          "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+          "published_at": "2026-12-11T17:42:11Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/hemp-product-ban/",
+          "published_at": "2026-12-11T17:42:24Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+          "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+          "published_at": "2026-12-11T19:25:30Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What the new hemp ban means for THC-infused products",
+          "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+          "published_at": "2026-12-11T21:02:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Millions of this popular blender were just recalled \u2014 find out if you have one",
+      "score": 68,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "MassLive",
+        "NBC News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-11T15:35:40Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Millions of this popular blender were just recalled \u2014 find out if you have one",
+          "url": "https://www.nbcnews.com/select/shopping/nutribullet-recall-2026-rcna614068",
+          "published_at": "2026-12-11T15:35:40Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 31 million Nutribullet blenders voluntarily recalled",
+          "url": "https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010",
+          "published_at": "2026-12-11T15:49:07Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 31 million Nutribullet blenders recalled due to burn and laceration hazards",
+          "url": "https://www.bostonglobe.com/2026/12/11/business/nutribullet-recall-blender/",
+          "published_at": "2026-12-11T17:28:52Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "31.5M blenders sold at Walmart, Amazon recalled after hundreds report burns, cuts",
+          "url": "https://www.masslive.com/business/2026/12/315m-blenders-sold-at-walmart-amazon-recalled-after-hundreds-report-burns-cuts.html",
+          "published_at": "2026-12-11T20:31:48Z"
+        }
+      ]
+    },
+    {
+      "headline": "Women\u2019s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage",
+      "score": 68,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ESPN",
+        "NBC News",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-11T17:42:24Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Women\u2019s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage",
+          "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt",
+          "published_at": "2026-12-11T17:42:24Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. to face Sweden, Ireland and the Philippines at Women\u2019s World Cup",
+          "url": "https://www.nbcnews.com/sports/soccer/us-face-sweden-ireland-philippines-womens-world-cup-rcna613998",
+          "published_at": "2026-12-11T17:42:40Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Women\u2019s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden \u2013 as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+          "published_at": "2026-12-11T18:33:02Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "US draws Sweden, Ireland, and the Philippines in its 2027 Women\u2019s World Cup group",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/us-womens-world-cup-draw/",
+          "published_at": "2026-12-11T18:35:51Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "How the USWNT stacks up against its group stage opponents",
+          "url": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
+          "published_at": "2026-12-11T22:00:23Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+          "published_at": "2026-12-11T22:05:31Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "The United States draws a tough assignment for 2027 Women\u2019s World Cup",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/soccer-womens-world-cup-united-state-draw/",
+          "published_at": "2026-12-11T23:50:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
+      "score": 67,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "Fox News",
+        "NBC News",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T19:10:13Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
+          "url": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
+          "published_at": "2026-12-11T19:10:13Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway",
+          "url": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway",
+          "published_at": "2026-12-12T00:55:25Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+          "published_at": "2026-12-12T01:03:36Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "What We Know About Liang Jiecai\u2019s Fatal Subway Attack",
+          "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
+          "published_at": "2026-12-12T01:07:13Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge declines to release girl involved in NYC subway clash",
+          "url": "https://www.boston.com/news/national-news/2026/12/11/judge-declines-to-release-girl-involved-in-nyc-subway-clash/",
+          "published_at": "2026-12-12T01:11:46Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge Keeps Teen Girl Charged in Subway Attack in Custody",
+          "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html",
+          "published_at": "2026-12-12T01:21:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Hunter apparently mistakes dog for deer, shoots it in East Bridgewater",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-11T11:12:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Hunter apparently mistakes dog for deer, shoots it in East Bridgewater",
+          "url": "https://www.nbcboston.com/news/local/hunter-apparently-mistakes-dog-for-deer-shoots-it-in-east-bridgewater/4063141/",
+          "published_at": "2026-12-11T11:12:51Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Hunter charged after shooting a woman\u2019s dog in East Bridgewater woods, police say",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/dog-shot-by-hunter-east-bridgewater/",
+          "published_at": "2026-12-11T16:59:21Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Hunter faces charge after dog is shot in East Bridgewater",
+          "url": "https://www.wcvb.com/article/east-bridgewater-police-investigate-dog-shot-in-suspected-hunting-incident/74676769",
+          "published_at": "2026-12-12T00:27:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Punch the monkey, who gained global fame for cuddling a stuffed orangutan, has died",
+      "score": 64,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T06:47:41Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Punch the monkey, who gained global fame for cuddling a stuffed orangutan, has died",
+          "url": "https://www.nbcboston.com/news/national-international/punch-the-monkey-who-gained-global-fame-for-cuddling-a-stuffed-orangutan-has-died/4063066/",
+          "published_at": "2026-12-11T06:47:41Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+          "url": "https://www.bostonglobe.com/2026/12/11/world/punch-monkey-died/",
+          "published_at": "2026-12-11T18:56:43Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Punch, the lonely monkey who won global fame, has died",
+          "url": "https://www.bostonglobe.com/2026/12/11/world/punch-lonely-monkey-who-won-global-fame-has-died/",
+          "published_at": "2026-12-11T20:45:40Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+          "published_at": "2026-12-11T21:35:47Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Tributes pour in after death of Punch the monkey in Japan",
+          "url": "https://www.cbsnews.com/video/tributes-pour-in-after-death-of-punch-the-monkey-in-japan/",
+          "published_at": "2026-12-12T01:13:11Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
+          "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/",
+          "published_at": "2026-12-12T01:46:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Wake Forest moving forward without Michigan-bound coach Jake Dickert for College Football Playoff",
+      "score": 63,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-11T19:09:04Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Wake Forest moving forward without Michigan-bound coach Jake Dickert for College Football Playoff",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/jake-dickert-wake-forest-michigan/",
+          "published_at": "2026-12-11T19:09:04Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Michigan signs Jake Dickert as new football coach; Wake Forest won't let him coach CFP game",
+          "url": "https://www.wcvb.com/article/michigan-signs-jake-dickert-football-coach/74681816",
+          "published_at": "2026-12-12T00:14:00Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Hale: Jake Dickert, Wake Forest and a broken CFB system",
+          "url": "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
+          "published_at": "2026-12-12T01:08:47Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor?",
+          "url": "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions",
+          "published_at": "2026-12-12T01:08:47Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Wake Forest AD says Dickert decision on CFP was his call",
+          "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+          "published_at": "2026-12-12T02:00:01Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Wake Forest QB Lopez holds 'nothing against' Dickert, respects AD's CFP call",
+          "url": "https://www.espn.com/college-football/story/_/id/50755629/wake-forest-gio-lopez-holds-jake-dickert-respects-athletic-director-cfp-decision",
+          "published_at": "2026-12-12T02:00:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "Live updates: Celtics taking on Spurs with NBA Cup at stake",
+      "score": 62,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "MassLive",
+        "NBC Boston"
+      ],
+      "first_seen": "2026-12-11T06:30:00Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: Celtics taking on Spurs with NBA Cup at stake",
+          "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-spurs-nba-cup-championship/4063358/",
+          "published_at": "2026-12-11T06:30:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Where to watch Spurs vs. Celtics NBA Cup Final for free today",
+          "url": "https://www.masslive.com/tv/2026/12/where-to-watch-spurs-vs-celtics-nba-cup-final-for-free-today.html",
+          "published_at": "2026-12-11T22:00:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA Polymarket promo code \u201cMASS\u201d upgrades $25 Cup Final deal",
+          "url": "https://www.masslive.com/betting/2026/12/nba-polymarket-promo-code-mass-upgrades-25-cup-final-deal.html",
+          "published_at": "2026-12-12T00:45:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi upgrades $55 promo code \u201cMASSLIVE1\u201d for NBA Cup Final",
+          "url": "https://www.masslive.com/betting/2026/12/kalshi-upgrades-55-promo-code-masslive1-for-nba-cup-final.html",
+          "published_at": "2026-12-12T01:01:05Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Follow live: Celtics' defense setting the tone early vs. Spurs in NBA Cup final",
+          "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights",
+          "published_at": "2026-12-12T01:48:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "UMass, Frank Martin negotiating exit after coach placed on leave",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-11T22:39:05Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass, Frank Martin negotiating exit after coach placed on leave",
+          "url": "https://www.masslive.com/umassbasketball/2026/12/umass-frank-martin-negotiating-exit-after-coach-placed-on-leave.html",
+          "published_at": "2026-12-11T22:39:05Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "UMass negotiating exit for men\u2019s basketball coach Frank Martin after audio leak",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/frank-martin-umass-basketball/",
+          "published_at": "2026-12-11T22:57:40Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Sources: Martin fired as UMass coach after leak of profanity-laced recording",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50756434/umass-fires-frank-martin-profanity-laced-audio-leak",
+          "published_at": "2026-12-12T02:00:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
+      "score": 52,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC News",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-11T20:57:13Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
+          "url": "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims",
+          "published_at": "2026-12-11T20:57:13Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Man who was inside Milwaukee Islamic Da\u2019wa Center describes hearing gunshots",
+          "url": "https://www.nbcnews.com/video/man-who-was-inside-milwaukee-islamic-da-wa-center-describes-hearing-gunshots-275134533986",
+          "published_at": "2026-12-11T21:12:53Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Witness saw cop cars 'fly by' to respond to Milwaukee Islamic Center shooting",
+          "url": "https://www.nbcnews.com/video/witness-saw-cop-cars-fly-by-to-respond-to-milwaukee-islamic-center-shooting-275136069907",
+          "published_at": "2026-12-11T21:30:56Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "2 dead after shooting at a Milwaukee Muslim community center",
+          "url": "https://www.masslive.com/news/2026/12/2-dead-after-shooting-at-a-milwaukee-muslim-community-center.html",
+          "published_at": "2026-12-11T21:43:14Z"
+        }
+      ]
+    },
+    {
+      "headline": "Eisenkot, Israel\u2019s New Prime Minister, Faces Pressure to Change Course Quickly",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CNBC",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T05:01:08Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Eisenkot, Israel\u2019s New Prime Minister, Faces Pressure to Change Course Quickly",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+          "published_at": "2026-12-11T05:01:08Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
+          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+          "published_at": "2026-12-11T14:28:19Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot\u2019s rare opportunity",
+          "url": "https://www.bostonglobe.com/2026/12/11/opinion/eisenkot-israel-gaza-netanyahu/",
+          "published_at": "2026-12-11T18:19:37Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel\u2019s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+          "published_at": "2026-12-11T19:06:10Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot\u2019s first day as PM",
+          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "published_at": "2026-12-11T21:41:24Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "5 Things to Know About Gadi Eisenkot, Israel\u2019s Next Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+          "published_at": "2026-12-11T21:41:46Z"
+        }
+      ]
+    },
+    {
+      "headline": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-11T08:13:33Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+          "url": "https://abcnews.com/Business/wireStory/democrats-ran-affordability-bring-costs-138838649",
+          "published_at": "2026-12-11T08:13:33Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+          "url": "https://www.nbcboston.com/news/national-international/democrats-affordability-bring-costs-down/4063153/",
+          "published_at": "2026-12-11T11:57:26Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+          "url": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down",
+          "published_at": "2026-12-12T00:00:20Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supporters demand justice as teen suspects appear in court facing charges for Jacky Liang's subway death",
+      "score": 51,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-11T21:32:43Z",
+      "reports": [
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Supporters demand justice as teen suspects appear in court facing charges for Jacky Liang's subway death",
+          "url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death",
+          "published_at": "2026-12-11T21:32:43Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
+          "url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
+          "published_at": "2026-12-11T22:39:05Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
+          "url": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says",
+          "published_at": "2026-12-12T00:10:13Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston plans march for slain NYC subway victim Jacky Liang",
+          "url": "https://www.wcvb.com/article/jacky-liang-boston-common-vigil/74681920",
+          "published_at": "2026-12-12T00:44:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
+      "score": 50,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Bloomberg",
+        "CNBC",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-11T15:57:13Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive",
+          "published_at": "2026-12-11T15:57:13Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes five-year farm bill, including food aid provision backed by Democrats",
+          "url": "https://www.cnbc.com/2026/12/11/house-passes-five-year-farm-bill.html",
+          "published_at": "2026-12-11T16:42:42Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Passes Farm Bill, but Its Fate Remains Uncertain",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
+          "published_at": "2026-12-11T17:04:08Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes farm bill that delays SNAP cuts for 2 years",
+          "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397",
+          "published_at": "2026-12-11T23:27:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "Potent weather system likely to bring soaking rain, gusty winds to New England late Monday",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "mass.",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-11T17:34:57Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Potent weather system likely to bring soaking rain, gusty winds to New England late Monday",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/new-england-boston-storm-forecast/",
+          "published_at": "2026-12-11T17:34:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "These maps detail a soaking rain storm heading toward New England",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/new-england-weather-forecast-storm-maps/",
+          "published_at": "2026-12-11T17:59:05Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Forecast for rain, wind prompts Impact Weather Days for Monday, Tuesday in Mass.",
+          "url": "https://www.wcvb.com/article/rain-wind-impact-weather-days-monday-tuesday-massachusetts-december-14-15/74654256",
+          "published_at": "2026-12-12T00:32:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston Calling will not return in 2027 after all",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-11T21:27:47Z",
+      "reports": [
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Calling will not return in 2027 after all",
+          "url": "https://www.boston.com/culture/music/2026/12/11/boston-calling-will-not-return-in-2027-after-all/",
+          "published_at": "2026-12-11T21:27:47Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Calling extends hiatus, pushes return to 2028",
+          "url": "https://www.masslive.com/boston/2026/12/boston-calling-extends-hiatus-will-not-return-in-2027-organizers-say.html",
+          "published_at": "2026-12-11T21:36:19Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Calling postpones festival again this year, promises a return in 2028",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/boston-calling-postpones-return-2028/",
+          "published_at": "2026-12-12T01:39:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Naval midshipmen from New England to play special roles at Army-Navy game on Saturday",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "maine",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-11T06:57:12Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Naval midshipmen from New England to play special roles at Army-Navy game on Saturday",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/naval-midshipmen-new-england-play-special-roles-army-navy-game-saturday/",
+          "published_at": "2026-12-11T06:57:12Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump to be in attendance for Army-Navy game for the third consecutive year",
+          "url": "https://www.foxnews.com/outkick-sports/trump-attendance-army-navy-game-third-consecutive-year",
+          "published_at": "2026-12-11T21:55:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Suspect arrested after fleeing traffic stop, dragging Newton police officer",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-11T09:00:28Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspect arrested after fleeing traffic stop, dragging Newton police officer",
+          "url": "https://www.nbcboston.com/news/local/newton-ma-police-officer-hit-and-run-driver-search/4063085/",
+          "published_at": "2026-12-11T09:00:28Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man arrested, accused of striking, dragging Newton police officer before driving away",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/newton-man-arrested-in-dragging-of-police-officer/",
+          "published_at": "2026-12-11T23:17:41Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018It's going to be hectic': MBTA riders brace for 9-day Blue Line shutdown",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mbta"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-11T09:09:49Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018It's going to be hectic': MBTA riders brace for 9-day Blue Line shutdown",
+          "url": "https://www.nbcboston.com/news/local/nine-day-mbta-blue-line-closure-starts-tomorrow/4063112/",
+          "published_at": "2026-12-11T09:09:49Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "The MBTA is shutting down most of the Blue Line for 9 days starting Saturday",
+          "url": "https://www.wbur.org/news/2026/12/11/mbta-blue-line-shutdown-december-shuttle-buses",
+          "published_at": "2026-12-11T12:08:18Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018Dressed like this?' Body camera footage shows arrest of Ben Franklin reenactor",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-11T11:42:46Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Dressed like this?' Body camera footage shows arrest of Ben Franklin reenactor",
+          "url": "https://www.nbcboston.com/news/local/benjamin-franklin-reenactor-arrest-body-camera/4063146/",
+          "published_at": "2026-12-11T11:42:46Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Dressed like this?\u2019: Benjamin Franklin impersonator was surprised when police arrested him in full costume, footage shows",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/benjamin-franklin-impersonator-arrest-video/",
+          "published_at": "2026-12-11T15:42:12Z"
+        }
+      ]
+    }
+  ]
+}

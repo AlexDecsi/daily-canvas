@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-11",
+  "runs": [
+    {
+      "started_at": "2026-12-12T02:12:40.520711Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-12T02:12:40.520714Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-12T02:12:45.655752Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-12T02:12:45.779571Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-12T02:17:41.576378Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-12T02:17:41.576295Z",
+      "link_checks": [
+        {
+          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Senate passes stopgap bill, averting a government shutdown"
+      ],
+      "usage": {
+        "article_reads": 10,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 22
+      }
+    }
+  ]
+}

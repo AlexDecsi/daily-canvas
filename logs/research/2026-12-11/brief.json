@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-11",
+ "mode": "live",
+ "prepared_at": "2026-12-12T02:25:00Z",
+ "candidates_considered": 25,
+ "rationale": "The Senate's final passage of the stopgap funding bill is the top-ranked cluster by a wide margin (score 203; 13 US outlets, 2 international, 7 front pages, including NBC News, CBS News, ABC News, The New York Times and The Boston Globe). It is a top US national story and it averts a government shutdown at a midnight deadline. Set aside: the Milwaukee mosque shooting (score 160; serious, but a developing crime story with a single attacker and a death, poorly suited to illustration without depicting violence, and it would not fit one scene with Congress), the court ruling on the Pentagon and Sen. Mark Kelly (score 113), the Putin/Zelenskyy holiday ceasefire reports (score 96; statements, not an agreed outcome), the Supreme Court taking up acting US attorneys (score 90), the federal hemp-THC ban (score 87). One story only: the Senate vote is clearest alone. Individual senators are not drawn as caricatures because none of the sources read describes a named senator's own vote or gesture on the floor at final passage.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Senate passes stopgap bill, averting a government shutdown",
+   "facts": [
+    "On Friday night, Dec. 11, the Senate gave final passage to a House-passed short-term funding bill, 82-14, hours before funding was due to run out at midnight (NBC News; CBS News; ABC News).",
+    "The bill funds most of the federal government through March 19, 2027, mostly at current levels, and also includes two full-year spending bills for the legislative branch and for military construction and Veterans Affairs (NBC News; CBS News; ABC News).",
+    "Earlier on Friday the Senate voted by a similarly wide margin to advance the bill; final passage was held up for several hours by Sen. Rick Scott, who sought a vote on permanent daylight saving time (ABC News; CBS News).",
+    "Majority Leader John Thune had sought a larger year-end package with the defense bill, farm bill and other items; it stalled, largely over Democrats' demand to bar funding for offensive operations in the Iran war, so the Senate passed the narrower House bill (NBC News; CBS News; ABC News).",
+    "The House passed the same bill on Wednesday, 344-74 (NBC News). The bill goes to President Trump, who signaled he will sign it; none of the sources read reports that he had signed it at publication time (NBC News; CBS News; ABC News)."
+   ],
+   "people": [
+    {
+     "name": "Senators",
+     "public_figure": false,
+     "verified_action": "Generic, unidentified senators in the Senate chamber on Friday night, Dec. 11, casting votes on final passage, which carried 82-14 with wide bipartisan support (NBC News; CBS News; ABC News). Drawn as a mixed group in the well raising their hands toward the clerks' desk below the presiding officer's dais, with a few dissenters seated; no individual identity, party, count or gesture of a named person is claimed."
+    }
+   ],
+   "visual_notes": "Visual idea: beating the clock. A low-angle view from the floor of the Senate well: senators raise their hands to vote toward the marble dais, and the wall behind the dais becomes a giant, plainly symbolic clock face whose hands sit at about nine o'clock, a few hours before the midnight deadline. The clock is illustrative, not a real fixture. Not drawn: any text, vote numbers, flags with text, named senators, Trump, a signing.",
+   "confidence": "high: final passage, the 82-14 tally, the March 19 deadline and the bill going to Trump are reported independently by NBC News (Sahil Kapur and others), CBS News (Kaia Hubbard) and ABC News (Allison Pecorin and Jay O'Brien); none credits a wire service for its text. The LA Times, BBC and Axios pages could not be read and NPR timed out; they are not used as sources.",
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "group": "nbc",
+     "kind": "news",
+     "title": "Senate votes to avert a shutdown, sending a short-term funding bill to Trump",
+     "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+     "published_at": "2026-12-11T18:04:45Z",
+     "checked_at": "2026-12-12T02:20:00Z",
+     "checked": "article text; page shows Dec. 11, 2026, 1:04 PM EST, updated 8:57 PM EST"
+    },
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "Senate passes House bill to avoid government shutdown, sending it to Trump",
+     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+     "published_at": "2026-12-12T02:01:24Z",
+     "checked_at": "2026-12-12T02:24:00Z",
+     "checked": "article text; page says updated 9:13 PM EST Dec. 11"
+    },
+    {
+     "publisher": "ABC News",
+     "group": "abc",
+     "kind": "news",
+     "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+     "published_at": "2026-12-12T01:59:14Z",
+     "checked_at": "2026-12-12T02:24:00Z",
+     "checked": "article text; page shows Dec. 11, 2026, 8:58 PM"
+    }
+   ]
+  }
+ ]
+}
