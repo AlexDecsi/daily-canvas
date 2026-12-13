@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "runs": [
+    {
+      "started_at": "2026-12-13T02:08:39.153175Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-13T02:08:39.153178Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-13T02:08:44.168108Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-13T02:08:44.264157Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-13T02:13:29.606460Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-13T02:13:29.606350Z",
+      "link_checks": [
+        {
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Blasts level a Serbian explosives factory in Baric"
+      ],
+      "usage": {
+        "article_reads": 7,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 6
+      }
+    }
+  ]
+}

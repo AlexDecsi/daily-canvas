@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-12",
+  "published_at": "2026-12-13T02:13:28.917447Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Blasts level a Serbian explosives factory",
+  "caption": "Before dawn on Saturday, a chain of explosions leveled the state-owned Prva Iskra explosives factory in Baric, on the Sava River southwest of Belgrade, killing at least 11 people. More than 1,700 sought treatment as the blasts blew out windows and tore roofs off houses, and the town was evacuated. The cause is not yet known; officials have not ruled out sabotage, and Serbia declared three days of mourning.",
+  "stories": [
+    {
+      "name": "Blasts level a Serbian explosives factory in Baric",
+      "role": "focal",
+      "facts": [
+        "Early on Saturday, Dec. 12, around 3 to 3:40 a.m. local time, a large explosion followed by a chain of smaller ones hit the state-owned Prva Iskra explosives factory in Baric, a town of about 6,000 on the Sava River southwest of Belgrade (AP via PBS/CBS; CNBC; ABC News).",
+        "At least 11 people were killed, one of them a firefighter (CNBC), and more than 1,700 people sought medical treatment, including 41 children (AP via PBS/CBS; CNBC; ABC News).",
+        "The factory complex appeared to be leveled and left smoldering; the blasts blew out windows and ripped roofs off houses in the town, and authorities ordered the settlement evacuated (AP via PBS/CBS; CNBC citing Reuters witnesses; ABC News).",
+        "The blast registered locally as a magnitude 2.8 tremor (AP via PBS; ABC News). Firefighters kept the fire from spreading to the most explosive part of the plant; residents were told not to drink tap water (AP; CNBC; ABC News).",
+        "The cause is not established. The factory director said a chain reaction followed the first detonation; the outgoing defense minister said sabotage is not ruled out, and the acting president urged against speculation. Three days of national mourning begin Sunday (AP; CNBC; ABC News)."
+      ],
+      "sources": [
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+          "published_at": "2026-12-12T16:53:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "published_at": "2026-12-12T16:45:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+          "published_at": "2026-12-13T00:09:10Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+          "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+          "published_at": "2026-12-12T10:08:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-12.svg",
+    "format": "svg",
+    "alt": "Night illustration looking down a street in Baric, Serbia. In the distance, the leveled ruins of an explosives factory burn beneath a towering, orange-lit column of smoke drifting across the sky, with faint illustrative rings for the blast wave; firefighters beside a fire engine spray water at the ruins. In the foreground, houses with blown-out windows and torn-open roofs line the street, glass and roof tiles litter the ground, and residents carrying bags walk toward the viewer as the town is evacuated.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r4"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

@@ -1,0 +1,1674 @@
+{
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-13T02:08:44.144581Z",
+  "items_considered": 436,
+  "candidates": [
+    {
+      "headline": "19-year-old man kills one and injures another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+      "score": 160,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-12T05:34:12Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "19-year-old man kills one and injures another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+          "url": "https://www.bostonglobe.com/2026/12/11/nation/milwaukee-islamic-center-shooting-updates/",
+          "published_at": "2026-12-12T05:34:12Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+          "published_at": "2026-12-12T12:40:44Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A huge blast at a Serbian explosives factory kills at least 7, injures more than 1,300, police official says",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/blast-at-serbian-explosives-factory/",
+          "published_at": "2026-12-12T12:57:02Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T14:21:38Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Details emerge of deadly Milwaukee mosque shooting \u2013 and heroic response of security guards",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+          "published_at": "2026-12-12T15:26:45Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "published_at": "2026-12-12T16:45:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+          "published_at": "2026-12-12T16:53:02Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory \u2013 as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+          "published_at": "2026-12-12T17:59:59Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+          "published_at": "2026-12-12T18:42:24Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+          "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+          "published_at": "2026-12-12T19:16:55Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+          "published_at": "2026-12-12T19:41:31Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T20:05:43Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
+          "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
+          "published_at": "2026-12-12T20:33:34Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee Mosque Shooting: What to Know About the Suspect and Investigation",
+          "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
+          "published_at": "2026-12-12T20:53:12Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+          "url": "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans",
+          "published_at": "2026-12-12T21:02:19Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T21:08:28Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/huge-blast-levels-serbian-explosives-factory-killing-least-11-injuring-more-than-1770/",
+          "published_at": "2026-12-12T21:12:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee Islamic center comes together after targeted shooting",
+          "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+          "published_at": "2026-12-12T21:24:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "'We condemn violence': Wisconsin officials react to shooting at Milwaukee Islamic Dawah Center",
+          "url": "https://www.wcvb.com/article/wisconsin-milwaukee-islamic-dawah-center-shooting-response/74684833",
+          "published_at": "2026-12-12T22:21:00Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+          "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819",
+          "published_at": "2026-12-12T23:38:58Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+          "published_at": "2026-12-13T00:09:10Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Volunteer security guard hailed as hero after deadly mosque attack",
+          "url": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
+          "published_at": "2026-12-13T00:13:42Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "19-year-old man kills 1 and wounds another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+          "url": "https://www.wcvb.com/article/milwaukee-muslim-center/74679936",
+          "published_at": "2026-12-13T00:16:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Brother of security guard killed at Milwaukee mosque: \u2018That was my baby\u2019",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+          "published_at": "2026-12-13T00:16:43Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Community honors volunteer security guard killed in attack at Islamic center",
+          "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098",
+          "published_at": "2026-12-13T00:24:14Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "published_at": "2026-12-13T01:18:17Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+          "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+          "published_at": "2026-12-13T01:38:21Z"
+        }
+      ]
+    },
+    {
+      "headline": "\u2018National Jacky Liang Day' calls for justice for chef killed in NYC subway beating",
+      "score": 127,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 6,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "Fox News",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-12T08:05:07Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018National Jacky Liang Day' calls for justice for chef killed in NYC subway beating",
+          "url": "https://www.nbcboston.com/news/local/national-jacky-liang-day-boston-common/4063588/",
+          "published_at": "2026-12-12T08:05:07Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018I could be Jacky\u2019: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+          "url": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+          "published_at": "2026-12-12T17:37:38Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "published_at": "2026-12-12T18:21:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Jacky Liang's family arrives in U.S. as supporters rally nationwide",
+          "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "published_at": "2026-12-12T19:55:04Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Killed NYC chef's family believes 'the system has failed them,' says 18-month max sentence is 'hard to accept'",
+          "url": "https://www.foxnews.com/media/killed-nyc-chefs-family-believes-system-failed-them-says-18-month-max-sentence-hard-accept",
+          "published_at": "2026-12-12T20:39:59Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang",
+          "published_at": "2026-12-12T21:01:49Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump thanks Xi for helping Jacky Liang's family travel to US for funeral",
+          "url": "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/",
+          "published_at": "2026-12-12T21:18:05Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Thousands march for chef who died after Brooklyn subway beating",
+          "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
+          "published_at": "2026-12-12T23:45:11Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T00:13:23Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani",
+          "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
+          "published_at": "2026-12-13T01:05:12Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018This could happen to any one of us\u2019: Thousands gather in Boston to mourn Chinese chef fatally beaten on NYC subway",
+          "url": "https://www.bostonglobe.com/2026/12/12/metro/boston-common-memorial-jacky-liang/",
+          "published_at": "2026-12-13T01:06:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
+      "score": 95,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "NPR",
+        "PBS NewsHour",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-12T11:45:52Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
+          "url": "https://www.wbur.org/news/2026/12/12/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature",
+          "published_at": "2026-12-12T11:45:52Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house",
+          "published_at": "2026-12-12T12:40:31Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+          "published_at": "2026-12-12T12:40:42Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Signs Temporary Spending Bill to Avert Government Shutdown",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-signs-temporary-spending-bill-to-avert-government-shutdown",
+          "published_at": "2026-12-12T18:03:49Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T18:35:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs bill that keeps the government open and averts shutdown",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+          "published_at": "2026-12-12T18:53:16Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Government shutdown averted as Trump signs short-term funding bill",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+          "published_at": "2026-12-12T19:21:21Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump signs funding bill to avoid government shutdown",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+          "published_at": "2026-12-12T22:01:53Z"
+        }
+      ]
+    },
+    {
+      "headline": "How to watch Army vs. Navy football for free today",
+      "score": 94,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "ESPN",
+        "MassLive",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-12T17:00:00Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch Army vs. Navy football for free today",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-army-vs-navy-football-for-free-today.html",
+          "published_at": "2026-12-12T17:00:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Army beats Navy in classic football game",
+          "url": "https://www.wcvb.com/article/army-beats-navy-football/74685182",
+          "published_at": "2026-12-12T23:30:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Army outduels Navy in 27-24 thriller",
+          "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/",
+          "published_at": "2026-12-13T00:55:05Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Army beats Navy in an offensive showcase game with five touchdown passes",
+          "url": "https://www.bostonglobe.com/2026/12/12/sports/college-football-army-navy/",
+          "published_at": "2026-12-13T01:56:19Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Hellums, Army beat Navy in rare offensive showcase",
+          "url": "https://www.espn.com/college-football/story/_/id/50764776/army-beats-navy-teams-combine-5-tds-showcase",
+          "published_at": "2026-12-13T01:58:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Woman stabbed, robbed at hotel in Everett",
+      "score": 83,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "boston",
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-12T10:01:48Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman stabbed, robbed at hotel in Everett",
+          "url": "https://www.nbcboston.com/news/local/everett-envision-hotel-stabbing/4063525/",
+          "published_at": "2026-12-12T10:01:48Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman stabbed, robbed at Everett hotel, police say",
+          "url": "https://www.bostonglobe.com/2026/12/12/metro/everett-hotel-stabbing-robbery/",
+          "published_at": "2026-12-12T17:58:43Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman stabbed, robbed at Everett hotel early Saturday",
+          "url": "https://www.masslive.com/news/2026/12/police-search-for-suspect-after-woman-stabbed-robbed-at-hotel-in-mass-city.html",
+          "published_at": "2026-12-12T21:07:44Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman stabbed, robbed at Mass. hotel, police say",
+          "url": "https://www.wcvb.com/article/everett-hotel-stabbing-robbery-investigation/74684227",
+          "published_at": "2026-12-12T23:15:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+      "score": 79,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "ESPN",
+        "Fox News",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-13T01:02:06Z",
+      "reports": [
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+          "url": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy",
+          "published_at": "2026-12-13T01:02:06Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio State's Jeremiah Smith wins Heisman Trophy",
+          "url": "https://www.wcvb.com/article/ohio-state-jeremiah-smith-heisman-trophy/74685486",
+          "published_at": "2026-12-13T01:08:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+          "url": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876",
+          "published_at": "2026-12-13T01:09:22Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio State\u2019s Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+          "url": "https://www.bostonglobe.com/2026/12/12/sports/heisman-trophy-jeremiah-smith/",
+          "published_at": "2026-12-13T01:23:48Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio State WR Smith adds Heisman Trophy to distinguished r\u00e9sum\u00e9",
+          "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume",
+          "published_at": "2026-12-13T01:58:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Putin Will Loom Over Trump\u2019s Miami G20 Summit From Moscow",
+      "score": 72,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-12T05:00:00Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin Will Loom Over Trump\u2019s Miami G20 Summit From Moscow",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/putin-will-loom-over-trump-s-miami-g20-summit-from-moscow",
+          "published_at": "2026-12-12T05:00:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": true,
+          "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+          "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
+          "published_at": "2026-12-12T20:15:15Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+          "published_at": "2026-12-12T20:28:14Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "published_at": "2026-12-12T21:48:48Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit",
+          "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit",
+          "published_at": "2026-12-13T00:00:36Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Vance draws Trump-Reagan economic parallels, says globalism era 'is over'",
+          "url": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
+          "published_at": "2026-12-13T00:14:08Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Vance pitches populism as \u2018economic patriotism\u2019 to business leaders at G20 summit",
+          "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+          "published_at": "2026-12-13T00:18:46Z"
+        }
+      ]
+    },
+    {
+      "headline": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-12T07:29:35Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+          "url": "https://www.bostonglobe.com/2026/12/12/nation/prosecutors-liken-killing-of-unitedhealthcare-ceo-to-act-of-terrorism/",
+          "published_at": "2026-12-12T07:29:35Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Prosecutors seek life sentence for Luigi Mangione, liken healthcare CEO killing to terrorism",
+          "url": "https://www.pbs.org/newshour/nation/prosecutors-seek-life-sentence-for-luigi-mangione-liken-healthcare-ceo-killing-to-terrorism",
+          "published_at": "2026-12-12T17:15:12Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+          "url": "https://www.wcvb.com/article/luigi-mangione-brian-thompson-prosecutors-court-filing-saturday/74684807",
+          "published_at": "2026-12-12T22:52:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "New England Revolution beat out Charlotte FC to claim spot in MLS Cup",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-12T11:08:49Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "New England Revolution beat out Charlotte FC to claim spot in MLS Cup",
+          "url": "https://www.nbcboston.com/news/local/new-england-revolution-vs-charlotte-mls-eastern-conference-final/4063513/",
+          "published_at": "2026-12-12T11:08:49Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch New England Revolutions vs. Charlotte FC streaming live for free",
+          "url": "https://www.masslive.com/tv/2026/12/you-can-watch-new-england-revolution-vs-charlotte-fc-in-the-mls-eastern-conference-final-for-free-tonight-heres-how.html",
+          "published_at": "2026-12-12T19:45:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Revolution secure berth in MLS Cup with shutout victory over Charlotte FC in Eastern Conference Final",
+          "url": "https://www.bostonglobe.com/2026/12/12/sports/revolution-charlotte-fc-mls-eastern-conference-final/",
+          "published_at": "2026-12-13T01:47:29Z"
+        }
+      ]
+    },
+    {
+      "headline": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot\u2019s first day as PM",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-12T11:50:21Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot\u2019s first day as PM",
+          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "published_at": "2026-12-12T11:50:21Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T12:44:39Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+          "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+          "published_at": "2026-12-12T16:34:15Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+          "published_at": "2026-12-12T16:35:24Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/baby-delivered-alive-critical-condition-after-israeli-strike-kills-his-parents-gaza/",
+          "published_at": "2026-12-12T17:51:52Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+          "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother",
+          "published_at": "2026-12-12T20:34:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Carney, Modi Agree to Trade and Defense Pacts in Canada-India Reset",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-12T22:33:25Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Carney, Modi Agree to Trade and Defense Pacts in Canada-India Reset",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset",
+          "published_at": "2026-12-12T22:33:25Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
+          "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+          "published_at": "2026-12-12T22:41:32Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published_at": "2026-12-12T23:22:38Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
+          "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+          "published_at": "2026-12-13T00:12:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston bomber\u2019s death sentence stands after judge finds no disqualifying juror bias",
+      "score": 53,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Guardian",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-12T16:48:23Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston bomber\u2019s death sentence stands after judge finds no disqualifying juror bias",
+          "url": "https://www.wbur.org/news/2026/12/12/boston-bombers-death-sentence-stands-after-judge-finds-no-disqualifying-juror-bias",
+          "published_at": "2026-12-12T16:48:23Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+          "published_at": "2026-12-12T17:09:59Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston Marathon bomber's death sentence upheld by judge",
+          "url": "https://www.masslive.com/news/2026/12/boston-marathon-bombers-death-sentence-stands-after-judge-finds-no-juror-bias.html",
+          "published_at": "2026-12-12T19:47:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "Devils at Bruins preview: Boston looks to slow down red-hot New Jersey",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "bruins"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-12T14:49:14Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Devils at Bruins preview: Boston looks to slow down red-hot New Jersey",
+          "url": "https://www.bostonglobe.com/2026/12/12/sports/bruins-devils-preview-december-12/",
+          "published_at": "2026-12-12T14:49:14Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch the New Jersey Devils vs. Boston Bruins for free today",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-the-new-jersey-devils-vs-boston-bruins-for-free-today.html",
+          "published_at": "2026-12-12T15:00:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Bruins fall to 18-12-1 after loss to streaking Devils",
+          "url": "https://www.masslive.com/bruins/2026/12/bruins-fall-to-devils-as-new-jersey-extends-win-streak-to-10-games.html",
+          "published_at": "2026-12-12T22:24:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Celtics take Spurs to school, hang on to win NBA Cup championship",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "ESPN",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-12T05:36:15Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Celtics take Spurs to school, hang on to win NBA Cup championship",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/",
+          "published_at": "2026-12-12T05:36:15Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Wembanyama denied in latest trophy bid as Celtics top Spurs for NBA Cup",
+          "url": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum",
+          "published_at": "2026-12-12T13:30:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Teams like the champion Celtics, players, and fans are invested in the NBA Cup: \u2018Everybody wants to win\u2019",
+          "url": "https://www.bostonglobe.com/2026/12/12/sports/celtics-nba-cup-players-fans-invested/",
+          "published_at": "2026-12-12T19:30:19Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Jayson Tatum doesn\u2019t want Celtics\u2019 NBA Cup banner in TD Garden rafters",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/12/celtics-nba-cup-banner-jayson-tatum/",
+          "published_at": "2026-12-12T23:05:07Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA Cup winners, losers and all-tourney team: Tatum, Wemby, more Year 4 standouts",
+          "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+          "published_at": "2026-12-13T00:03:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-12T06:41:59Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly",
+          "url": "https://www.nbcboston.com/news/national-international/fans-pray-at-japanese-zoo-after-punch-orphaned-monkey-dies/4063497/",
+          "published_at": "2026-12-12T06:41:59Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/punch-orphaned-monkey-dies-fans-pray-at-japanese-zoo/",
+          "published_at": "2026-12-12T09:25:38Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mass. restaurants tell diners: 'Order the lobster salad'",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "MassLive"
+      ],
+      "first_seen": "2026-12-12T17:13:06Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. restaurants tell diners: 'Order the lobster salad'",
+          "url": "https://www.masslive.com/news/2026/12/mass-restaurants-invite-diners-to-order-the-lobster-salad-amid-class-controversy.html",
+          "published_at": "2026-12-12T17:13:06Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Etiquette expert calls out Nicky Hilton for judging her nanny\u2019s lobster salad order",
+          "url": "https://www.foxnews.com/media/etiquette-expert-calls-out-nicky-hilton-judging-her-nannys-lobster-salad-order",
+          "published_at": "2026-12-12T19:00:26Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man shot while sitting in car in Everett, suspects sought",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-12T17:55:28Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Man shot while sitting in car in Everett, suspects sought",
+          "url": "https://www.masslive.com/news/2026/12/man-shot-while-sitting-in-car-in-mass-city.html",
+          "published_at": "2026-12-12T17:55:28Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man shot in Everett while sitting in his car, police say",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/man-shot-in-car-in-everett/",
+          "published_at": "2026-12-12T21:43:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "score": 48,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NPR",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-12T11:30:11Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/carles-puigdemont-arrived-in-barcelona-catalonias-failed-independence-bid/",
+          "published_at": "2026-12-12T11:30:11Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T13:56:31Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "published_at": "2026-12-12T14:05:15Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Catalan separatist leader returns to Spain after nine years in exile",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+          "published_at": "2026-12-12T14:52:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "Louisiana to decide final 2 midterm House seats in Saturday runoffs",
+      "score": 46,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-12T05:53:23Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Louisiana to decide final 2 midterm House seats in Saturday runoffs",
+          "url": "https://www.bostonglobe.com/2026/12/12/nation/louisiana-final-2-midterm-house-seats-runoffs/",
+          "published_at": "2026-12-12T05:53:23Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Live results: Firment, Moore vie for Letlow's House seat in Louisiana",
+          "url": "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/",
+          "published_at": "2026-12-12T22:00:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Live results: Louisana holds House runoff for redistricted Fields seat",
+          "url": "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/",
+          "published_at": "2026-12-12T22:00:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "The Final Midterms: What to Know About Louisiana\u2019s House Runoffs on Saturday.",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+          "published_at": "2026-12-13T01:09:50Z"
+        }
+      ]
+    },
+    {
+      "headline": "Netanyahu vows to fight Israel\u2019s new government. It might be his last stand.",
+      "score": 46,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Fox News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-12T06:06:03Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu vows to fight Israel\u2019s new government. It might be his last stand.",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/netanyahu-vows-to-fight-israels-new-government/",
+          "published_at": "2026-12-12T06:06:03Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+          "published_at": "2026-12-12T15:46:35Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu vows to fight Israel\u2019s new government. It might be his last stand.",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/netanyahu-fight-israel-new-government/",
+          "published_at": "2026-12-12T19:10:05Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+          "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+          "published_at": "2026-12-12T23:47:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ethel Caterham, world\u2019s oldest person, dies at 117, passing title to an American",
+      "score": 46,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-12T10:49:03Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Ethel Caterham, world\u2019s oldest person, dies at 117, passing title to an American",
+          "url": "https://www.bostonglobe.com/2026/12/12/world/worlds-oldest-person-dies-at-117-passing-title-to-an-american/",
+          "published_at": "2026-12-12T10:49:03Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "World\u2019s oldest person dies in UK at 117. Now the title passes to an American.",
+          "url": "https://www.boston.com/news/world-news/2026/12/12/worlds-oldest-person-dies-in-uk-at-117-now-the-title-passes-to-an-american/",
+          "published_at": "2026-12-12T12:34:10Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ethel Caterham, the world's oldest person, dies at 117",
+          "url": "https://www.pbs.org/newshour/world/ethel-caterham-the-worlds-oldest-person-dies-at-117",
+          "published_at": "2026-12-12T17:25:37Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Ethel Caterham, World\u2019s Oldest Person, Dies at 117",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+          "published_at": "2026-12-12T22:37:02Z"
+        }
+      ]
+    },
+    {
+      "headline": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CNBC",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-12T14:30:01Z",
+      "reports": [
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+          "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
+          "published_at": "2026-12-12T14:30:01Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "12 GOP-led states press ahead with Medicaid work rules despite the option for delay",
+          "url": "https://abcnews.com/Health/wireStory/12-republican-led-states-press-ahead-medicaid-work-138871217",
+          "published_at": "2026-12-12T16:59:42Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+          "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay",
+          "published_at": "2026-12-12T22:58:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CNBC",
+        "PBS NewsHour",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-12T20:42:19Z",
+      "reports": [
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+          "url": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
+          "published_at": "2026-12-12T20:42:19Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+          "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+          "published_at": "2026-12-12T21:20:19Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+          "url": "https://www.wcvb.com/article/ssa-cuts-state-unemployment-connections-amid-cyberattacks/74685274",
+          "published_at": "2026-12-13T00:01:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Chelsea\u2019s Brian Kelly returns to the MAC, taking job at Western Michigan",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ESPN",
+        "Fox News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-12T22:05:32Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Chelsea\u2019s Brian Kelly returns to the MAC, taking job at Western Michigan",
+          "url": "https://www.bostonglobe.com/2026/12/12/sports/college-football-brian-kelly-western-michigan/",
+          "published_at": "2026-12-12T22:05:32Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Brian Kelly returns to college football, gets hired by Western Michigan a year after being fired by LSU",
+          "url": "https://www.foxnews.com/outkick-sports/brian-kelly-returns-college-football-hired-western-michigan-year-after-fired-lsu",
+          "published_at": "2026-12-12T22:12:54Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Western Michigan names Brian Kelly next head coach on 5-year deal, sources say",
+          "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
+          "published_at": "2026-12-13T01:58:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Belgian Prime Minister Bart De Wever Resigns Over Budget",
+      "score": 36,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 1,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Bloomberg",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-12T11:42:20Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Belgian Prime Minister Bart De Wever Resigns Over Budget",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/belgian-prime-minister-bart-de-wever-set-to-resign-media-report",
+          "published_at": "2026-12-12T11:42:20Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+          "published_at": "2026-12-12T17:38:54Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "published_at": "2026-12-12T18:38:29Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T19:03:04Z"
+        }
+      ]
+    }
+  ]
+}

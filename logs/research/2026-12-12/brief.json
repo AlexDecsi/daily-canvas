@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-12",
+ "mode": "live",
+ "prepared_at": "2026-12-13T02:35:00Z",
+ "candidates_considered": 25,
+ "rationale": "The ranker's top cluster (score 160) merged two events: the Milwaukee mosque shooting, which happened on Dec. 11 and was already weighed and set aside in yesterday's brief, and the Prva Iskra explosives-factory blast in Baric, Serbia, which happened early on Dec. 12. The Serbian blast is the day's biggest new news event: 11 dead and more than 1,700 people seeking treatment, covered prominently by ABC News, CBS News, NBC Nightly News, PBS NewsHour, CNBC, The New York Times and The Boston Globe, so it meets the focus rule for international stories that major US outlets lead with. Set aside: the Senate stopgap bill (covered yesterday; today's signing is a follow-on), the Jeremiah Smith Heisman Trophy (score 79; a significant sports award but of lesser weight), the Celtics' NBA Cup win (Boston, but reported Dec. 11 night), Army's 27-24 win over Navy, the UnitedHealthcare CEO case filing, and the Gaza strikes. One story only: a disaster scene is clearest alone, and none of the alternatives fits it.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Blasts level a Serbian explosives factory in Baric",
+   "facts": [
+    "Early on Saturday, Dec. 12, around 3 to 3:40 a.m. local time, a large explosion followed by a chain of smaller ones hit the state-owned Prva Iskra explosives factory in Baric, a town of about 6,000 on the Sava River southwest of Belgrade (AP via PBS/CBS; CNBC; ABC News).",
+    "At least 11 people were killed, one of them a firefighter (CNBC), and more than 1,700 people sought medical treatment, including 41 children (AP via PBS/CBS; CNBC; ABC News).",
+    "The factory complex appeared to be leveled and left smoldering; the blasts blew out windows and ripped roofs off houses in the town, and authorities ordered the settlement evacuated (AP via PBS/CBS; CNBC citing Reuters witnesses; ABC News).",
+    "The blast registered locally as a magnitude 2.8 tremor (AP via PBS; ABC News). Firefighters kept the fire from spreading to the most explosive part of the plant; residents were told not to drink tap water (AP; CNBC; ABC News).",
+    "The cause is not established. The factory director said a chain reaction followed the first detonation; the outgoing defense minister said sabotage is not ruled out, and the acting president urged against speculation. Three days of national mourning begin Sunday (AP; CNBC; ABC News)."
+   ],
+   "people": [
+    {
+     "name": "Firefighters and residents of Baric",
+     "public_figure": false,
+     "verified_action": "Generic, unidentifiable firefighters fighting the factory fire with hoses, and generic residents leaving the town as the settlement was evacuated, past houses with blown-out windows and damaged roofs (AP; CNBC; ABC News). No injured or dead people are drawn; no officials are drawn."
+    }
+   ],
+   "visual_notes": "Visual idea: the night the sky turned orange. A low view from a Baric street at night: in the foreground, houses with blown-out windows and stripped roof tiles, and residents walking out of town under evacuation; in the middle ground, firefighters aim hoses toward the leveled factory; in the background, beyond the factory, a towering column of fire and smoke reflected in the Sava, with faint concentric rings in the sky as a plainly illustrative sign of the shockwave that registered as a tremor. Not drawn: casualties, injuries, officials, text, flags, the cause.",
+   "confidence": "high: the location, timing, 11 deaths, 1,700+ treated, leveled plant, damaged houses, evacuation and mourning are reported by AP (read via PBS NewsHour and CBS News, counted once), ABC News' own reporters (Haworth, Reevell, Winsor, Dorrington; Reuters/AP credited only for photos) and CNBC (no wire credit for text; cites Reuters witnesses for house damage). Injury counts differ slightly (1,700 vs 1,770 vs 'nearly 2,000'), so the caption uses 'more than 1,700'. The first-blast time differs (3:00, 3:30, 3:40 a.m.), so the caption says 'before dawn'. The BBC, NYT and Guardian pages could not be read and are not used.",
+   "sources": [
+    {
+     "publisher": "PBS NewsHour",
+     "group": "pbs",
+     "kind": "news",
+     "wire": "AP",
+     "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+     "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+     "published_at": "2026-12-12T16:53:00Z",
+     "checked_at": "2026-12-13T02:15:00Z",
+     "checked": "article text; AP byline (Jovana Gec, Justin Spike); page shows published 11:53 AM EST, updated 2:02 PM EST"
+    },
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "wire": "AP",
+     "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "published_at": "2026-12-12T16:45:00Z",
+     "checked_at": "2026-12-13T02:15:00Z",
+     "checked": "article text; dateline CBS/AP; page shows updated 11:45 AM EST"
+    },
+    {
+     "publisher": "ABC News",
+     "group": "abc",
+     "kind": "news",
+     "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+     "published_at": "2026-12-13T00:09:10Z",
+     "checked_at": "2026-12-13T02:25:00Z",
+     "checked": "article text; ABC staff byline; page shows Dec. 12, 2026, 7:09 PM"
+    },
+    {
+     "publisher": "CNBC",
+     "group": "cnbc",
+     "kind": "news",
+     "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+     "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+     "published_at": "2026-12-12T10:08:00Z",
+     "checked_at": "2026-12-13T02:25:00Z",
+     "checked": "article text; no text byline or wire credit; cites Reuters witnesses; page shows published 5:08 AM EST, updated 2:16 PM EST"
+    }
+   ]
+  }
+ ]
+}
