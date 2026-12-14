@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-13",
+  "runs": [
+    {
+      "started_at": "2026-12-14T02:12:45.332199Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-14T02:12:45.332206Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-14T02:12:59.984819Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-14T02:13:00.100957Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-14T02:16:44.320769Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-14T02:16:44.320685Z",
+      "link_checks": [
+        {
+          "url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.wcvb.com/article/philadelphia-announced-as-host-of-democratic-national-convention/74688736",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Democrats pick Philadelphia for their 2028 convention, over Boston"
+      ],
+      "usage": {
+        "article_reads": 4,
+        "web_searches": 0,
+        "render_rounds": 4,
+        "minutes": 14
+      }
+    }
+  ]
+}

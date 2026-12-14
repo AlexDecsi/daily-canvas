@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-13",
+ "mode": "live",
+ "prepared_at": "2026-12-14T02:25:00Z",
+ "candidates_considered": 25,
+ "rationale": "The ranker's top cluster (score 148) is the Democratic National Committee's choice of Philadelphia to host the 2028 national convention, reported by NBC News, CBS News, Politico, Bloomberg, The New York Times, Fox News, The Hill and The Guardian, and a Boston story too: Boston was a finalist and lost (WCVB, Boston.com). It is a national political decision with a direct New England angle, so it fits the news focus best. Set aside: the death of actor Lee Majors at 87 (score 144, widely covered, but an obituary of lesser public consequence than the choice of the next convention city), Israel's new prime minister Eisenkot (covered in the Dec. 10 entry), the D.C. golf course ruling, Louisiana House runoffs, and Monday's coming storm (a forecast, not an event). One story only: the convention choice is clearest alone, and none of the alternatives fits the same scene.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Democrats pick Philadelphia for their 2028 convention, over Boston",
+   "facts": [
+    "On Sunday, Dec. 13, the Democratic National Committee announced in a statement that Philadelphia will host the 2028 Democratic National Convention (NBC News; CBS News; WCVB).",
+    "The convention is set for Aug. 7-10, 2028, at Xfinity Mobile Arena in South Philadelphia (NBC News; CBS News).",
+    "Philadelphia beat the other finalists, which NBC News and CBS News list as Atlanta, Boston, Chicago and Denver; WCVB names Boston and Denver. NBC reports Denver was named the finalist for 2032.",
+    "DNC Chair Ken Martin's statement noted the convention will meet a few miles from Independence Hall; Pennsylvania Gov. Josh Shapiro called the city the birthplace of American democracy. The DNC cited Democrats' gains in Pennsylvania in the 2026 midterms (NBC News; CBS News; WCVB).",
+    "Philadelphia last hosted the Democratic convention in 2016. Boston's bid committee congratulated Philadelphia and thanked the DNC (WCVB)."
+   ],
+   "people": [
+    {
+     "name": "Passersby on Independence Mall",
+     "public_figure": false,
+     "verified_action": "Generic, unidentifiable people walking on the brick paths outside Independence Hall at dusk. They are ordinary setting, not a reported reaction; no officials, party leaders or delegates are drawn, since the decision was announced by written statement, not at an event."
+    }
+   ],
+   "visual_notes": "Visual idea: the spotlight lands on Philadelphia. A low, upward view of Independence Hall's brick facade and white steeple at a coral dusk; a giant, plainly illustrative searchlight beam sweeps across the sky and comes to rest on the steeple, while a few red, white and blue convention balloons drift up behind it. In the far lower left, across a diagonal split, a cool blue, dimmed Boston skyline (Custom House tower, Zakim Bridge) sits outside the beam, the finalist that missed out. Generic passersby on the brick walkway in the foreground. Not drawn: any official, the arena interior, text, signs, flags, the other finalist cities.",
+   "confidence": "high: the choice, the date of the announcement, the convention dates and arena, and Boston's status as a finalist are reported independently by NBC News (Coronell Uribe and Kamisar), CBS News (CBS Philadelphia staff) and WCVB (Hearst staff), none crediting a wire service. The finalist list differs (WCVB names two of four), so the caption names Boston only as 'among the finalists'. The Hill returned HTTP 403 and is not used.",
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "group": "nbc",
+     "kind": "news",
+     "title": "Democrats choose Philadelphia to host 2028 national convention",
+     "url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
+     "published_at": "2026-12-13T22:54:00Z",
+     "checked_at": "2026-12-14T02:20:00Z",
+     "checked": "article text; byline Raquel Coronell Uribe and Ben Kamisar; no wire credit; page shows Dec. 13, 2026, 5:54 PM EST"
+    },
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "Philadelphia will host 2028 Democratic National Convention",
+     "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/",
+     "published_at": "2026-12-13T23:40:00Z",
+     "checked_at": "2026-12-14T02:20:00Z",
+     "checked": "article text; byline Tom Ignudo, CBS Philadelphia; no wire credit; page shows updated 6:40 PM EST"
+    },
+    {
+     "publisher": "WCVB Boston",
+     "group": "wcvb",
+     "kind": "news",
+     "title": "Philadelphia announced as host of Democratic National Convention, edging out Boston",
+     "url": "https://www.wcvb.com/article/philadelphia-announced-as-host-of-democratic-national-convention/74688736",
+     "published_at": "2026-12-13T23:25:00Z",
+     "checked_at": "2026-12-14T02:20:00Z",
+     "checked": "article text; byline Imani Clement; no wire credit; page shows updated 6:25 PM EST"
+    }
+   ]
+  }
+ ]
+}
