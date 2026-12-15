@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "published_at": "2026-12-15T03:07:13.772768Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Ten Commandments stay on the classroom wall",
+  "caption": "The Supreme Court on Monday turned away challenges to Texas and Louisiana laws requiring the Ten Commandments to be displayed in every public school classroom, without explanation and with no noted dissents. The order leaves both laws in effect but does not decide their constitutionality; challengers had cited a 1980 ruling striking down a similar Kentucky law.",
+  "stories": [
+    {
+      "name": "Supreme Court lets Texas and Louisiana Ten Commandments classroom laws stand",
+      "role": "focal",
+      "facts": [
+        "On Monday, Dec. 14, the Supreme Court turned away appeals challenging Texas and Louisiana laws that require the Ten Commandments to be displayed in public school classrooms, without explanation and with no noted dissents (AP via NBC Boston; CBS News).",
+        "The decision leaves in place lower-court rulings that kept both laws in effect; it is not a ruling on the merits (CBS News; AP).",
+        "The laws require a poster or framed copy of the Ten Commandments in each classroom, in a large, easily readable font. Louisiana passed its law in 2024 and Texas in 2025 (CBS News).",
+        "In Texas, families of diverse faiths, represented in part by the ACLU, had sued; the full 5th Circuit upheld the Texas law 9-8. In Louisiana, a challenge by teacher Christopher Dier was dismissed as premature (CBS News; AP).",
+        "The ACLU and the challengers criticized the decision; Louisiana Attorney General Liz Murrill welcomed it, saying schools should follow the law (CBS News; AP)."
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Supreme Court turns away cases over Texas, Louisiana laws requiring Ten Commandments in public schools",
+          "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+          "published_at": "2026-12-14T16:12:45Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "title": "Supreme Court lets laws requiring Ten Commandments in public schools stand",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-ten-commandments-public-schools/4063927/",
+          "published_at": "2026-12-14T11:24:07Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-14.svg",
+    "format": "svg",
+    "alt": "Graphic poster of a classroom seen from the back row: dark silhouettes of two students in the foreground, a row of students at wooden desks seen from behind, and a teacher at a green chalkboard. On the right wall a wooden frame holds two rounded stone tablets with unreadable lines, lit by a shaft of golden window light. Through the window on the left, the columned Supreme Court building stands in the distance. It represents the Court letting Texas and Louisiana Ten Commandments classroom laws stand.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

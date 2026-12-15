@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-14",
+ "mode": "live",
+ "prepared_at": "2026-12-15T03:20:00Z",
+ "candidates_considered": 25,
+ "rationale": "The Supreme Court's refusal to hear challenges to the Texas and Louisiana laws requiring the Ten Commandments in public school classrooms (ranker score 120) was covered by 11 independent outlets including CBS News, the AP (via NBC Boston), NPR, The New York Times, the Los Angeles Times, PBS and The Boston Globe, and it settles, for now, a nationwide church-state question affecting millions of students. It is a concrete, completed action on the target date. Set aside: the top-scored cluster (Trump to host Israel's new prime minister in Florida next week) because it is an announcement of a future meeting with nothing yet to depict; the judge's dismissal of another effort to charge James Comey (score 160), a significant legal story but procedurally similar to earlier entries and less broadly consequential than a Supreme Court action on schools; the SJC ruling on Kalshi sports betting in Massachusetts and House Speaker Mariano's decision not to seek re-election (local, lower coverage). One story only: the classroom scene is clearest alone.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Supreme Court lets Texas and Louisiana Ten Commandments classroom laws stand",
+   "facts": [
+    "On Monday, Dec. 14, the Supreme Court turned away appeals challenging Texas and Louisiana laws that require the Ten Commandments to be displayed in public school classrooms, without explanation and with no noted dissents (AP via NBC Boston; CBS News).",
+    "The decision leaves in place lower-court rulings that kept both laws in effect; it is not a ruling on the merits (CBS News; AP).",
+    "The laws require a poster or framed copy of the Ten Commandments in each classroom, in a large, easily readable font. Louisiana passed its law in 2024 and Texas in 2025 (CBS News).",
+    "In Texas, families of diverse faiths, represented in part by the ACLU, had sued; the full 5th Circuit upheld the Texas law 9-8. In Louisiana, a challenge by teacher Christopher Dier was dismissed as premature (CBS News; AP).",
+    "The ACLU and the challengers criticized the decision; Louisiana Attorney General Liz Murrill welcomed it, saying schools should follow the law (CBS News; AP)."
+   ],
+   "people": [
+    {
+     "name": "Students and a teacher in a classroom",
+     "public_figure": false,
+     "verified_action": "Generic, unidentifiable students at desks and a teacher at the front of a classroom where a framed Ten Commandments display hangs, as the laws require. They are setting, not a reported reaction; no justices, officials, plaintiffs or named teachers are drawn."
+    }
+   ],
+   "visual_notes": "Visual idea: the Court's decision reaches the classroom wall. An over-the-shoulder view from the back row of a classroom: students' silhouettes in the foreground, a teacher at a green chalkboard, and on the wall a large framed poster with two rounded stone-tablet shapes (no legible text) caught in a warm shaft of window light. Through the tall window, the white columned facade of the U.S. Supreme Court stands in the distance, obviously illustrative. Not drawn: justices, officials, legible commandment text, signs, protests, any specific school.",
+   "confidence": "high: the Court's denial of review, the two states, and the laws' continued effect are reported independently by CBS News (Melissa Quinn, no wire credit) and the AP (Lindsay Whitehurst, carried by NBC Boston), and consistent with headlines from NPR, NYT, LA Times, PBS and the Globe. NPR timed out, the LA Times refused fetching and Axios returned 403; they are not used as read sources.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "Supreme Court turns away cases over Texas, Louisiana laws requiring Ten Commandments in public schools",
+     "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+     "published_at": "2026-12-14T16:12:45Z",
+     "checked_at": "2026-12-15T03:10:00Z",
+     "checked": "article text; byline Melissa Quinn; no wire credit; page shows updated Dec. 14, 2026, 11:12 AM EST"
+    },
+    {
+     "publisher": "NBC Boston",
+     "group": "nbc",
+     "kind": "news",
+     "wire": "AP",
+     "title": "Supreme Court lets laws requiring Ten Commandments in public schools stand",
+     "url": "https://www.nbcboston.com/news/national-international/supreme-court-ten-commandments-public-schools/4063927/",
+     "published_at": "2026-12-14T11:24:07Z",
+     "checked_at": "2026-12-15T03:15:00Z",
+     "checked": "article text; byline Lindsay Whitehurst, The Associated Press; page shows updated Dec. 14, 2026, 11:45 am"
+    }
+   ]
+  }
+ ]
+}

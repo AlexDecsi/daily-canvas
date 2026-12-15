@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "runs": [
+    {
+      "started_at": "2026-12-15T03:03:00.567637Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-15T03:03:00.567641Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-15T03:03:06.165538Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-15T03:03:06.298241Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-15T03:07:14.122207Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-15T03:07:14.122093Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-ten-commandments-public-schools/4063927/",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Supreme Court lets Texas and Louisiana Ten Commandments classroom laws stand"
+      ],
+      "usage": {
+        "article_reads": 5,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 25
+      }
+    }
+  ]
+}

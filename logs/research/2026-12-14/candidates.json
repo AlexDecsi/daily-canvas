@@ -1,0 +1,1923 @@
+{
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-15T03:03:06.141443Z",
+  "items_considered": 603,
+  "candidates": [
+    {
+      "headline": "Trump to host new Israeli PM in Florida next week",
+      "score": 189,
+      "signals": {
+        "us_outlets": 11,
+        "intl_outlets": 2,
+        "front_pages": 8,
+        "boston_local": [
+          "harvard"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "CNBC",
+        "MassLive",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T05:17:58Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T05:17:58Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "published_at": "2026-12-14T12:02:02Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
+          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+          "published_at": "2026-12-14T14:21:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump-created panel says no active criminal probe of Lisa Cook",
+          "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
+          "published_at": "2026-12-14T14:45:44Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Administration Didn\u2019t Invite Zelensky, Ukraine\u2019s President, to G20 Summit",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+          "published_at": "2026-12-14T16:30:24Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+          "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud",
+          "published_at": "2026-12-14T17:01:45Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+          "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+          "published_at": "2026-12-14T17:21:14Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her",
+          "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
+          "published_at": "2026-12-14T18:54:44Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "White House says there is no active criminal investigation of the Fed\u2019s Lisa Cook on day of hearing",
+          "url": "https://www.bostonglobe.com/2026/12/14/business/lisa-cook-federal-reserve-hearing/",
+          "published_at": "2026-12-14T20:09:45Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump faces criticism over \u2018absurd\u2019 decision to host G20 summit at his own resorts",
+          "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
+          "published_at": "2026-12-14T20:56:03Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Greedy\u2019 Trump attacked for making journalists pay for this at G20 summit",
+          "url": "https://www.masslive.com/politics/2026/12/greedy-trump-attacked-for-making-journalists-pay-for-this-at-g20-summit.html",
+          "published_at": "2026-12-14T21:20:56Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Jeffries, Dems have new Trump White House impeachment target",
+          "url": "https://www.masslive.com/politics/2026/12/jeffries-dems-have-new-trump-white-house-impeachment-target.html",
+          "published_at": "2026-12-14T21:26:13Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T21:38:18Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
+          "url": "https://www.bostonglobe.com/2026/12/14/nation/g20-summit/",
+          "published_at": "2026-12-14T21:59:23Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Divisions over war in Ukraine show as Putin addresses G20 summit",
+          "url": "https://www.bostonglobe.com/2026/12/14/business/divisions-over-war-ukraine-show-putin-addresses-g20-summit/",
+          "published_at": "2026-12-14T22:20:41Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+          "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
+          "published_at": "2026-12-14T23:03:41Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+          "published_at": "2026-12-14T23:06:58Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Hosts G20 Summit at Florida Resort",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/balance-of-power-late-edition-12-14-2026-video",
+          "published_at": "2026-12-14T23:41:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to expect from Trump's meeting with China's Xi at G20 summit",
+          "url": "https://www.cbsnews.com/video/trump-sits-chinas-xi-g20-summit/",
+          "published_at": "2026-12-14T23:45:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+          "published_at": "2026-12-14T23:47:09Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+          "published_at": "2026-12-14T23:50:01Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ukraine dominates G20 discussions as Putin virtually joined in, Zelenskyy not invited",
+          "url": "https://www.cbsnews.com/video/ukraine-dominates-g20-discussions-putin-virtually-joined-zelenskyy-not-invited/",
+          "published_at": "2026-12-15T00:31:39Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+          "published_at": "2026-12-15T01:06:37Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "China Puts US Carmakers in Crosshairs Ahead of Xi-Trump Meeting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-puts-us-carmakers-in-crosshairs-ahead-of-xi-trump-meeting",
+          "published_at": "2026-12-15T01:06:45Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang, Nvidia\u2019s C.E.O., Won\u2019t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+          "published_at": "2026-12-15T01:18:39Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+          "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+          "published_at": "2026-12-15T02:29:27Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick won\u2019t share private conversations with Trump during Nvidia hearing: Report",
+          "url": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
+          "published_at": "2026-12-15T02:57:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "Judge tosses another Trump administration effort to charge James Comey",
+      "score": 160,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 1,
+        "front_pages": 7,
+        "boston_local": [
+          "rhode island"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T20:49:37Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge tosses another Trump administration effort to charge James Comey",
+          "url": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
+          "published_at": "2026-12-14T20:49:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.bostonglobe.com/2026/12/14/nation/james-comey-classified-leak-case-dismissed/",
+          "published_at": "2026-12-14T21:07:32Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses classified leak case against former FBI director James Comey",
+          "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+          "published_at": "2026-12-14T21:12:34Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge tosses charges against James Comey",
+          "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+          "published_at": "2026-12-14T21:23:58Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+          "url": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+          "published_at": "2026-12-14T22:02:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses Trump officials\u2019 classified leak charges against James Comey",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
+          "published_at": "2026-12-14T22:09:26Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
+          "url": "https://www.nbcnews.com/video/judge-dismisses-d-c-criminal-case-against-comey-alleging-he-helped-leak-classified-information-275255365682",
+          "published_at": "2026-12-14T22:27:33Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+          "published_at": "2026-12-14T22:42:01Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses criminal case accusing former James Comey of leaking classified information",
+          "url": "https://www.wcvb.com/article/judge-dismisses-case-james-comey-leaking-classified-information/74700661",
+          "published_at": "2026-12-14T23:08:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+          "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+          "published_at": "2026-12-14T23:12:38Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses DOJ's third attempt to charge former FBI Director Comey",
+          "url": "https://www.cbsnews.com/video/judge-dismisses-dojs-third-attempt-charge-former-fbi-director-comey/",
+          "published_at": "2026-12-14T23:52:02Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+          "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+          "published_at": "2026-12-15T01:51:16Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
+          "url": "https://www.wcvb.com/article/judge-orders-dhs-fema-to-drop-grant-immigration-conditions/74702812",
+          "published_at": "2026-12-15T02:51:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Supreme Court lets laws requiring Ten Commandments in public schools stand",
+      "score": 120,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "Los Angeles Times",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T11:24:07Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court lets laws requiring Ten Commandments in public schools stand",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-ten-commandments-public-schools/4063927/",
+          "published_at": "2026-12-14T11:24:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court rejects cases over Ten Commandments in schools",
+          "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+          "published_at": "2026-12-14T16:12:45Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court for now refuses to rule on Ten Commandments in schools",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-14/supreme-court-rebuffs-challenges-to-laws-in-2-states-requiring-ten-commandments-in-public-schools",
+          "published_at": "2026-12-14T16:24:09Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+          "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana",
+          "published_at": "2026-12-14T16:27:56Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+          "url": "https://www.bostonglobe.com/2026/12/14/nation/supreme-court-texas-ten-commandments/",
+          "published_at": "2026-12-14T18:14:54Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+          "published_at": "2026-12-14T19:18:57Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+          "url": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984",
+          "published_at": "2026-12-14T19:44:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "published_at": "2026-12-14T22:01:23Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T23:16:22Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+          "published_at": "2026-12-14T23:50:57Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018We are devastated\u2019: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+          "published_at": "2026-12-15T00:35:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "score": 94,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T12:42:40Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "published_at": "2026-12-14T12:42:40Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+          "published_at": "2026-12-14T14:07:45Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T16:03:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu\u2019s Actions Before",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "published_at": "2026-12-14T19:07:40Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel starts Oct. 7 inquiry, including into Netanyahu\u2019s actions before",
+          "url": "https://www.bostonglobe.com/2026/12/14/world/israel-starts-oct-7-inquiry-including-into-netanyahus-actions-before/",
+          "published_at": "2026-12-14T21:08:25Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+          "url": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack",
+          "published_at": "2026-12-14T23:24:03Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+          "url": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance",
+          "published_at": "2026-12-14T23:45:28Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+          "url": "https://www.wcvb.com/article/what-to-know-israel-commission-of-inquiry-into-oct-7-attack/74702070",
+          "published_at": "2026-12-15T00:03:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "17-year-old will be tried as an adult in Liang \u2018Jacky\u2019 Jie Cai\u2019s killing, judge rules as tears flow in court",
+      "score": 93,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T16:46:37Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "17-year-old will be tried as an adult in Liang \u2018Jacky\u2019 Jie Cai\u2019s killing, judge rules as tears flow in court",
+          "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+          "published_at": "2026-12-14T16:46:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
+          "url": "https://www.bostonglobe.com/2026/12/14/nation/brooklyn-subway-killing-jacky-liang/",
+          "published_at": "2026-12-14T20:04:23Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "New York to try 17-year-old as an adult for subway killing of Jacky Liang, judge rules",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult",
+          "published_at": "2026-12-14T20:29:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "New NYC subway video shows moments before Jacky Liang's beating death",
+          "url": "https://www.cbsnews.com/video/new-nyc-subway-video-shows-moments-before-jacky-liangs-beating-death/",
+          "published_at": "2026-12-15T00:34:31Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "New video shown in fatal NYC subway beating of Jacky Liang",
+          "url": "https://www.cbsnews.com/video/latest-on-court-proceedings-in-fatal-nyc-subway-beating-of-1/",
+          "published_at": "2026-12-15T00:51:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "NYC councilmember's Chinese takeout post to honor slain chef Jacky Liang accused of being 'performance art'",
+          "url": "https://www.foxnews.com/media/nyc-councilmember-chinese-takeout-post-honor-slain-chef-jacky-liang-accused-performance-art",
+          "published_at": "2026-12-15T00:51:01Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
+          "url": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
+          "published_at": "2026-12-15T00:58:07Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Guardian Angles' Curtis Sliwa criticizes NYC subway security strategy following fatal beating of Jacky Liang",
+          "url": "https://www.foxnews.com/us/guardian-angels-curtis-sliwa-criticizes-nyc-subway-security-strategy-following-fatal-beating-jacky-liang",
+          "published_at": "2026-12-15T01:27:47Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+          "url": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating",
+          "published_at": "2026-12-15T02:06:35Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang",
+          "url": "https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html",
+          "published_at": "2026-12-15T02:39:50Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
+          "url": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+          "published_at": "2026-12-15T02:54:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump, Putin and Xi: I fear the world\u2019s biggest nuclear powers are recklessly weaponising the cosmos | Simon Tisdall",
+      "score": 90,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "PBS NewsHour",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T05:00:23Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump, Putin and Xi: I fear the world\u2019s biggest nuclear powers are recklessly weaponising the cosmos | Simon Tisdall",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
+          "published_at": "2026-12-14T05:00:23Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "World leaders slam Putin's G20 remarks after Trump snubs Zelensky",
+          "url": "https://thehill.com/newsletters/defense-national-security/6280252-world-leaders-slam-putins-g20-remarks-after-trump-snubs-zelensky/",
+          "published_at": "2026-12-14T23:15:15Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA",
+          "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
+          "published_at": "2026-12-14T23:43:59Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin beams into G20 summit: 5 takeaways from Day 1 of Trump's global gathering",
+          "url": "https://thehill.com/homenews/administration/6280287-g20-summit-trump-putin-ukraine-takeaways/",
+          "published_at": "2026-12-14T23:45:43Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+          "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
+          "published_at": "2026-12-14T23:55:16Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "US and India announce trade deal at G20",
+          "url": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
+          "published_at": "2026-12-15T00:17:12Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+          "published_at": "2026-12-15T00:35:36Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T00:57:29Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: As G7 leaders meet at Trump's Florida resort, Putin joins via video",
+          "url": "https://abcnews.com/video/138922438/",
+          "published_at": "2026-12-15T02:03:41Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+          "published_at": "2026-12-15T02:36:43Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 live updates: world leaders gather at Trump\u2019s Mar-a-lago resort after Ukraine war tensions dominate summit\u2019s opening",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+          "published_at": "2026-12-15T02:42:13Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+          "published_at": "2026-12-15T02:59:58Z"
+        }
+      ]
+    },
+    {
+      "headline": "The state's highest court just blocked sports betting on Kalshi in Mass.",
+      "score": 77,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Bloomberg",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-14T12:11:16Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The state's highest court just blocked sports betting on Kalshi in Mass.",
+          "url": "https://www.nbcboston.com/news/local/the-states-highest-court-just-blocked-sports-betting-on-kalshi-in-mass/4063952/",
+          "published_at": "2026-12-14T12:11:16Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
+          "url": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306",
+          "published_at": "2026-12-14T19:57:38Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Sports betting on Kalshi is illegal in Massachusetts, state\u2019s highest court rules",
+          "url": "https://www.bostonglobe.com/2026/12/14/business/kalshi-sports-betting-massachusetts-court-ban/",
+          "published_at": "2026-12-14T21:44:32Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "CFTC Sued by 24 States in Fight for Control of Sports Betting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting",
+          "published_at": "2026-12-14T23:03:55Z"
+        }
+      ]
+    },
+    {
+      "headline": "Vietnam\u2019s Leader Courts Trump to Try to Head Off Steep Tariffs",
+      "score": 72,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "red sox"
+        ]
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "Boston.com",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T15:54:59Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Vietnam\u2019s Leader Courts Trump to Try to Head Off Steep Tariffs",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+          "published_at": "2026-12-14T15:54:59Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods",
+          "published_at": "2026-12-14T20:58:27Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://www.bostonglobe.com/2026/12/14/world/vietnam-trade-deal-trump-g20/",
+          "published_at": "2026-12-14T21:02:06Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods",
+          "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+          "published_at": "2026-12-14T21:38:58Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Red Sox reportedly sign former All-Star closer to minor league deal",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/14/boston-red-sox-alexis-diaz-closer-minor-league-contract-craig-breslow/",
+          "published_at": "2026-12-15T00:11:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "High wind warnings in effect tonight as potential record-warm storm arrives",
+      "score": 68,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "massachusetts",
+          "new england",
+          "rhode island"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T05:12:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "High wind warnings in effect tonight as potential record-warm storm arrives",
+          "url": "https://www.nbcboston.com/news/local/high-wind-warnings-storm-weather-forecast-potential-record-warm-storm/4063759/",
+          "published_at": "2026-12-14T05:12:51Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Damaging winds, power outages possible as powerful storm hits New England tonight",
+          "url": "https://www.nbcboston.com/news/local/damaging-winds-power-outages-possible-as-powerful-storm-hits-new-england-tonight/4063933/",
+          "published_at": "2026-12-14T11:40:14Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Weather alert: Storm will bring damaging winds and downpours",
+          "url": "https://www.wcvb.com/article/rain-wind-impact-weather-days-monday-tuesday-massachusetts-december-14-15/74654256",
+          "published_at": "2026-12-15T00:30:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Storm maps detail the damaging winds, soaking rain, and unusual December warmth",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/new-england-weather-forecast-storm-maps/",
+          "published_at": "2026-12-15T02:09:15Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Damaging winds to cause scattered outages as blustery, rain-drenched storm sweeps through New England",
+          "url": "https://www.bostonglobe.com/2026/12/11/metro/new-england-boston-storm-forecast/",
+          "published_at": "2026-12-15T02:10:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mariano announces he won't seek re-election as Mass. House Speaker in 2027",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-14T09:12:31Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Mariano announces he won't seek re-election as Mass. House Speaker in 2027",
+          "url": "https://www.nbcboston.com/news/local/mariano-announces-he-wont-seen-re-election-as-mass-house-speaker-in-2027/4063866/",
+          "published_at": "2026-12-14T09:12:31Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Speaker Ron Mariano won\u2019t seek another term as House leader",
+          "url": "https://www.wbur.org/news/2026/12/14/house-speaker-ron-mariano-steps-aside",
+          "published_at": "2026-12-14T14:08:18Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know about Aaron Michlewitz, the House budget chief and potential successor to Speaker Ron Mariano",
+          "url": "https://www.bostonglobe.com/2026/12/14/metro/aaron-michlewitz-massachusetts-house-budget-chief/",
+          "published_at": "2026-12-14T19:06:20Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Winds of change rip through Beacon Hill as House Speaker Ron Mariano says he will not seek another term as leader in January",
+          "url": "https://www.bostonglobe.com/2026/12/14/metro/ron-mariano-house-speaker-not-seeking-reeelction/",
+          "published_at": "2026-12-14T23:24:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "Karen Read settles with Canton in civil suit over murder investigation",
+      "score": 67,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T21:38:39Z",
+      "reports": [
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Karen Read settles with Canton in civil suit over murder investigation",
+          "url": "https://www.boston.com/news/local-news/2026/12/14/karen-read-settles-with-canton-lawsuit/",
+          "published_at": "2026-12-14T21:38:39Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Karen Read, Town of Canton settle lawsuit over police investigation",
+          "url": "https://www.masslive.com/news/2026/12/karen-read-reaches-settlement-deal-with-town-of-canton-in-civil-lawsuit.html",
+          "published_at": "2026-12-14T21:55:18Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Karen Read, town of Canton reach settlement in lawsuit alleging negligence in police hiring",
+          "url": "https://www.bostonglobe.com/2026/12/14/metro/karen-read-canton-lawsuit-settlement/",
+          "published_at": "2026-12-14T22:55:22Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Karen Read, Canton reach settlement deal in ongoing lawsuit",
+          "url": "https://www.wcvb.com/article/karen-read-canton-settlement-notice-dec-14-2026/74700239",
+          "published_at": "2026-12-15T01:44:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Officer stabbed during wellbeing check in Haverhill, police say",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T05:27:55Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Officer stabbed during wellbeing check in Haverhill, police say",
+          "url": "https://www.nbcboston.com/news/local/haverhill-2/4064079/",
+          "published_at": "2026-12-14T05:27:55Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Haverhill police officer stabbed while responding to well-being check",
+          "url": "https://www.masslive.com/news/2026/12/haverhill-police-officer-stabbed-during-well-being-check-suspect-in-custody.html",
+          "published_at": "2026-12-14T23:23:15Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Police officer stabbed during well-being check in Haverhill, Mass.",
+          "url": "https://www.wcvb.com/article/police-officer-stabbed-during-well-being-check-in-haverhill-mass/74701548",
+          "published_at": "2026-12-15T02:42:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "NPR",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T06:46:24Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "published_at": "2026-12-14T06:46:24Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "published_at": "2026-12-14T12:09:25Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Earthquake in Northwest China Kills at Least 62",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+          "published_at": "2026-12-14T13:28:09Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T15:03:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "More than 60 killed in China earthquake",
+          "url": "https://www.cbsnews.com/video/more-than-60-killed-china-earthquake/",
+          "published_at": "2026-12-15T00:40:25Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "At least 62 killed in strong earthquake in China",
+          "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+          "published_at": "2026-12-15T00:42:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+      "score": 56,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "NBC News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T14:04:20Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+          "published_at": "2026-12-14T14:04:20Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin\u2019s Defense of War on Ukraine Gets Heavy Pushback at G20",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/putin-s-defense-of-war-on-ukraine-sparks-heated-pushback-at-g20",
+          "published_at": "2026-12-14T19:39:19Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "European leaders \u2018obviously\u2019 critical of Putin as he virtually addressed G20: Foreign policy expert",
+          "url": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640",
+          "published_at": "2026-12-14T21:39:38Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
+          "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
+          "published_at": "2026-12-14T21:41:43Z"
+        }
+      ]
+    },
+    {
+      "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "score": 55,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "NPR",
+        "PBS NewsHour",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-14T19:04:49Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "published_at": "2026-12-14T19:04:49Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "published_at": "2026-12-14T20:12:46Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+          "url": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94",
+          "published_at": "2026-12-14T20:42:08Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+          "published_at": "2026-12-14T23:23:23Z"
+        }
+      ]
+    },
+    {
+      "headline": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+      "score": 53,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "mass."
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Fox News",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-14T14:20:27Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+          "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T14:20:27Z"
+        },
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass.-based Merriam-Webster declares 'agency' its word of the year",
+          "url": "https://www.wbur.org/news/2026/12/14/merriam-webster-2026-word-of-the-year-agency-ai",
+          "published_at": "2026-12-14T14:40:35Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Merriam-Webster crowns \u2018agency\u2019 word of the year as AI stirs fears over who\u2019s in control",
+          "url": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control",
+          "published_at": "2026-12-15T01:30:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "New details on Canton cop charged with breaking into home, assaulting couple",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-14T06:32:55Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "New details on Canton cop charged with breaking into home, assaulting couple",
+          "url": "https://www.nbcboston.com/news/local/canton-police-officer-arrested-break-in-assault-quincy/4063811/",
+          "published_at": "2026-12-14T06:32:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Canton officer who allegedly broke into Quincy home, assaulted man ordered to surrender firearms, stay away from couple",
+          "url": "https://www.bostonglobe.com/2026/12/14/metro/canton-police-officer-assault-charges-quincy/",
+          "published_at": "2026-12-14T22:37:25Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Off-duty Canton police officer allegedly broke into Quincy home, punched owner in the head",
+          "url": "https://www.boston.com/news/crime/2026/12/14/off-duty-canton-police-officer-michael-antonelli-arraigned-quincy/",
+          "published_at": "2026-12-15T02:44:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Asian American National Guard member and fianc\u00e9e assaulted at Ruggles Station",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "massachusetts",
+          "mbta"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-14T09:24:36Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Asian American National Guard member and fianc\u00e9e assaulted at Ruggles Station",
+          "url": "https://www.nbcboston.com/news/local/asian-american-assault-national-guard-member-and-fiancee-ruggles-station/4063871/",
+          "published_at": "2026-12-14T09:24:36Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Go back to your country\u2019: Asian American veteran says he was targeted in MBTA station attack",
+          "url": "https://www.boston.com/news/local-news/2026/12/14/go-back-to-your-country-asian-american-veteran-says-he-was-targeted-in-mbta-station-attack/",
+          "published_at": "2026-12-14T20:58:11Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Asian American veteran says he was targeted in altercation at MBTA station",
+          "url": "https://www.bostonglobe.com/2026/12/13/metro/anti-asian-altercation-ruggles-mbta-station/",
+          "published_at": "2026-12-14T22:36:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Wife of The Killers guitarist jumps out second-floor window with baby to escape home invasion",
+      "score": 50,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T15:09:15Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Wife of The Killers guitarist jumps out second-floor window with baby to escape home invasion",
+          "url": "https://www.cbsnews.com/video/wife-of-the-killers-guitarist-jumps-out-second-floor-window-with-baby-to-escape-home-invasion/",
+          "published_at": "2026-12-14T15:09:15Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Wife of Killers\u2019 guitarist jumps from window with baby to escape burglary",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/emilie-keuning-killers-wife-jumps-window-baby-robbery",
+          "published_at": "2026-12-14T20:55:16Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Wife of Killers\u2019 Guitarist Said She Jumped From Window to Escape Burglars",
+          "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
+          "published_at": "2026-12-14T22:24:03Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Wife of The Killers\u2019 guitarist says she jumped from window to escape burglars",
+          "url": "https://www.wcvb.com/article/dave-keuning-the-killers-wife/74700680",
+          "published_at": "2026-12-15T00:00:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Wife of Killers guitarist jumps from window with baby in arms during robbery",
+          "url": "https://www.cbsnews.com/video/wife-killers-guitarist-jumps-window-baby-in-arms-robbery/",
+          "published_at": "2026-12-15T00:42:08Z"
+        }
+      ]
+    },
+    {
+      "headline": "Judge denies Farwell's motion to delay sentencing in Sandra Birchmore case",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-14T10:06:44Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge denies Farwell's motion to delay sentencing in Sandra Birchmore case",
+          "url": "https://www.nbcboston.com/news/local/judge-denies-farwells-motion-to-delay-sentencing-in-sandra-birchmore-case/4063887/",
+          "published_at": "2026-12-14T10:06:44Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge denies Farwell motion to delay sentencing in death of Sandra Birchmore, records show",
+          "url": "https://www.bostonglobe.com/2026/12/14/metro/farwell-sentencing-delay-denied-in-birchmore-killing/",
+          "published_at": "2026-12-14T18:31:56Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ohio confirms teen measles death, its 1st fatal case in decades",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "PBS NewsHour",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-14T16:43:39Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio confirms teen measles death, its 1st fatal case in decades",
+          "url": "https://www.cbsnews.com/news/ohio-teen-dies-measles-complications-first-death-decades/",
+          "published_at": "2026-12-14T16:43:39Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio announces state\u2019s first measles death since 1982 amid US outbreak",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
+          "published_at": "2026-12-14T17:47:55Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio reports first measles death in decades in Wayne County",
+          "url": "https://www.pbs.org/newshour/health/ohio-reports-first-measles-death-in-decades-in-wayne-county",
+          "published_at": "2026-12-14T22:06:17Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+          "url": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+          "published_at": "2026-12-14T22:07:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump caught napping in public again, this time in front of the world",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-14T22:18:03Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump caught napping in public again, this time in front of the world",
+          "url": "https://www.masslive.com/politics/2026/12/trump-caught-napping-in-public-again-this-time-in-front-of-the-world.html",
+          "published_at": "2026-12-14T22:18:03Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+          "url": "https://www.wcvb.com/article/trumps-media-focus-nuclear-fusion-stock-market/74702810",
+          "published_at": "2026-12-15T02:04:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Billionaire Warren Buffett\u2019s will sets aside money for all the longtime employees at his HQ",
+      "score": 48,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Fox News",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-14T18:38:05Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Billionaire Warren Buffett\u2019s will sets aside money for all the longtime employees at his HQ",
+          "url": "https://www.bostonglobe.com/2026/12/14/business/warren-buffett-berkshire-hathaway-will/",
+          "published_at": "2026-12-14T18:38:05Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T23:27:58Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett\u2019s will sets aside millions for his longtime employees",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+          "published_at": "2026-12-15T00:34:43Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Warren Buffett\u2019s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
+          "url": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers",
+          "published_at": "2026-12-15T02:53:03Z"
+        }
+      ]
+    },
+    {
+      "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "score": 44,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-14T16:23:19Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T16:23:19Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia confirms Ukraine ceasefire over Christmas, New Year holidays",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+          "published_at": "2026-12-14T19:22:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
+          "published_at": "2026-12-14T19:24:59Z"
+        }
+      ]
+    },
+    {
+      "headline": "WATCH: Legal analyst on use of force in Oklahoma traffic stop",
+      "score": 42,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-14T18:51:04Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Legal analyst on use of force in Oklahoma traffic stop",
+          "url": "https://abcnews.com/video/138915015/",
+          "published_at": "2026-12-14T18:51:04Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T00:25:06Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Police footage shows officer pepper-spraying and tasing 70-year-old woman \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/14/howe-oklahoma-police-bodycam-video-pepper-spray-taser-woman",
+          "published_at": "2026-12-15T00:35:51Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Oklahoma officer repeatedly tases, pepper-sprays 70-year-old woman",
+          "url": "https://www.cbsnews.com/video/oklahoma-officer-repeatedly-tases-pepper-sprays-70-year-old-woman/",
+          "published_at": "2026-12-15T00:36:25Z"
+        }
+      ]
+    }
+  ]
+}
