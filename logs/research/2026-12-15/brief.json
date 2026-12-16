@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-15",
+ "mode": "live",
+ "prepared_at": "2026-12-16T02:15:00Z",
+ "candidates_considered": 25,
+ "rationale": "The close of the Trump-hosted G20 summit in Miami (ranker score 180, the top cluster) led coverage across 13 independent outlets, including NPR, CBS News, The New York Times, Bloomberg, PBS, Fox News and The Boston Globe. It is a completed, concrete event on the target date: the U.S. hosted the world's leading economies at the president's own Doral resort, and Trump closed it with a news conference defending his approach to Russia and Ukraine. Set aside: the judge's dismissal of the Comey case (score 145), a follow-up to a story weighed on Dec. 14, now centered on a grand jury's earlier refusal to indict; the murder charge against an immigration agent in the Alex Pretti shooting (score 126), serious and significant but harder to draw truthfully without depicting the shooting or a private individual; Kalshi's Supreme Court filing and Boston items (Michlewitz speaker votes, Haverhill officer) had lower coverage. One story only: the summit's closing scene is clearest alone.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Trump closes the G20 summit at his Doral resort",
+   "facts": [
+    "The G20 summit was hosted by President Trump this week at his Miami Doral golf resort in Florida, with a dinner at Mar-a-Lago; events ran Monday and Tuesday, Dec. 14-15 (NPR).",
+    "On Tuesday, Dec. 15, Trump held a news conference at the end of the summit, flanked by members of his Cabinet and advisers including Secretary of State Marco Rubio, Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick (CBS News; NPR).",
+    "Trump called it a historically successful G20 in Doral and said 106 countries were represented; Ukraine was not invited (CBS News).",
+    "At the news conference he defended his approach to the war in Ukraine, saying he was there to make peace and that he believes Putin, who addressed the summit by video, wants a deal while Zelenskyy does not; several European leaders had criticized Putin's address (CBS News; NPR).",
+    "Trump said he would discuss AI guardrails and trade with China's Xi Jinping at a dinner Tuesday night; he also defended Nvidia's Jensen Huang and answered questions about corruption concerns, saying he is not corrupt (CBS News; NPR)."
+   ],
+   "people": [
+    {
+     "name": "Donald Trump",
+     "public_figure": true,
+     "verified_action": "Speaking at a lectern at the closing news conference of the G20 summit in Doral, Florida, on Dec. 15, flanked by Cabinet members."
+    },
+    {
+     "name": "Cabinet members and advisers",
+     "public_figure": true,
+     "verified_action": "Standing beside Trump at the news conference (CBS names Rubio, Bessent and Lutnick); drawn as generic suited figures, not individual likenesses."
+    },
+    {
+     "name": "Reporters",
+     "public_figure": false,
+     "verified_action": "Generic, unidentifiable journalists with cameras asking questions at the news conference (CBS reports questions from CNN and Reuters reporters)."
+    }
+   ],
+   "visual_notes": "Visual idea: the host at the center of his own summit. Trump at a lectern, framed by a huge fan of member-country flags radiating behind him like a sunburst, with a blazing Florida sun at the hub and royal palms at the edges; Cabinet members flank him; in the foreground, silhouetted press with cameras and raised hands, flashes popping. The flag fan and sun are plainly symbolic of the G20 meeting at his resort. Not drawn: Putin, Xi, Zelenskyy, other leaders, legible text, logos, merchandise, signs.",
+   "confidence": "high: the news conference, its location at Doral, the Cabinet members beside Trump and his remarks on Russia, Ukraine and AI are reported independently by CBS News (staff live updates, no wire credit) and NPR (staff report), and match headlines from PBS, The Hill, Fox News, Bloomberg and the NYT. The Hill returned 403 and was not read.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+     "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+     "published_at": "2026-12-15T20:11:00Z",
+     "checked_at": "2026-12-16T02:14:00Z",
+     "checked": "article text (live updates); page shows updated Dec. 15, 2026, 6:36 PM EST; no wire credit"
+    },
+    {
+     "publisher": "NPR",
+     "group": "npr",
+     "kind": "news",
+     "title": "Takeaways from the Trump-hosted G20 summit",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+     "published_at": "2026-12-15T17:01:00Z",
+     "checked_at": "2026-12-16T02:14:00Z",
+     "checked": "article text; page metadata 2026-12-15T12:01:00-05:00; updated after the news conference; no wire credit"
+    }
+   ]
+  }
+ ]
+}

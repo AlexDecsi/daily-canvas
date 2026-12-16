@@ -1,0 +1,1896 @@
+{
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-16T02:13:02.446372Z",
+  "items_considered": 599,
+  "candidates": [
+    {
+      "headline": "'Some of them I do not like': Trump on G20 leaders",
+      "score": 180,
+      "signals": {
+        "us_outlets": 11,
+        "intl_outlets": 2,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "Bloomberg",
+        "CBS News",
+        "ESPN",
+        "Fox News",
+        "NBC Boston",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-15T07:42:28Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T07:42:28Z"
+        },
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 Day 2: Trump presses leaders for more energy production, discusses AI guardrails",
+          "url": "https://www.nbcboston.com/news/national-international/g20-miami-day-2-preview-trump-leaders-energy-production-brighter-pitch-ai/4064376/",
+          "published_at": "2026-12-15T08:04:21Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Takeaways from the Trump-hosted G20 summit",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "published_at": "2026-12-15T17:01:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
+          "url": "https://www.bostonglobe.com/2026/12/15/world/canada-us-trade-trump-carney/",
+          "published_at": "2026-12-15T18:50:51Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Rubio, Vance and Musk Party With Russia\u2019s Lavrov at G20 Dinner Hosted by Trump",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+          "published_at": "2026-12-15T19:56:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Trump holds news conference at G20 summit",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-holds-news-conference-at-g20-summit",
+          "published_at": "2026-12-15T20:52:37Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "World Leaders Look Past Trump at G20 That Put Him at Center",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/world-leaders-look-past-trump-at-g20-that-put-him-at-its-center",
+          "published_at": "2026-12-15T21:24:35Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Says US Will Probably Make Trade Deal With Canada",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-says-us-will-probably-make-trade-deal-with-canada-video",
+          "published_at": "2026-12-15T22:38:37Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump woos world leaders at his Miami hotel \u2013 Decoding America video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/16/trump-woos-world-leaders-at-his-miami-hotel-decoding-america-video",
+          "published_at": "2026-12-15T23:09:06Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Live updates: Trump wraps G20 with press conference; House pulls FISA vote, advances college sports bill, tanks NDAA",
+          "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/",
+          "published_at": "2026-12-15T23:28:09Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20",
+          "published_at": "2026-12-15T23:33:09Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+          "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+          "published_at": "2026-12-15T23:36:33Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says Putin wants to make a deal, Zelensky doesn't",
+          "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
+          "published_at": "2026-12-15T23:44:17Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What Trump's treatment of Russia at G20 signals to the world",
+          "url": "https://www.pbs.org/newshour/show/what-trumps-treatment-of-russia-at-g20-signals-to-the-world",
+          "published_at": "2026-12-15T23:50:45Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Takes Questions From Press at G20",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/balance-of-power-late-edition-12-15-2026-video",
+          "published_at": "2026-12-15T23:53:24Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Why This G20 Summit Is Unprecedented",
+          "url": "https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html",
+          "published_at": "2026-12-15T23:54:10Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s G20 Takeaways: China, Trade and Ukraine",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+          "published_at": "2026-12-16T00:03:17Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "House again fails to advance crucial defense spending bill",
+          "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
+          "published_at": "2026-12-16T00:14:05Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to expect as Trump dines with China's Xi Jinping after G20",
+          "url": "https://www.cbsnews.com/video/what-to-expect-as-trump-dines-with-chinas-xi-jinping-after-g20-to-talk-ai-more/",
+          "published_at": "2026-12-16T00:20:32Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+          "url": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/",
+          "published_at": "2026-12-16T00:23:44Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump, Xi Meet For Private Dinner as Leaders Wrap Up G20 Summit",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-xi-meet-for-private-dinner-as-leaders-wrap-up-g20-summit",
+          "published_at": "2026-12-16T00:28:40Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+          "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+          "published_at": "2026-12-16T00:35:55Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails \u2013 live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "published_at": "2026-12-16T01:12:37Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+          "published_at": "2026-12-16T01:30:52Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+          "published_at": "2026-12-16T01:43:47Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T01:44:27Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes sweeping college sports overhaul on 2nd try",
+          "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+          "published_at": "2026-12-16T01:47:23Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+          "published_at": "2026-12-16T01:49:03Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes Protect College Sports Act, sending bill back to Senate",
+          "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
+          "published_at": "2026-12-16T01:49:47Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes Protect College Sports Act in bid to 'restore stability'",
+          "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+          "published_at": "2026-12-16T02:11:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Judge dismisses classified leak case against ex-FBI director James Comey",
+      "score": 145,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 1,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "CBS News",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T08:38:01Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+          "published_at": "2026-12-15T08:38:01Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge tosses charges against James Comey",
+          "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+          "published_at": "2026-12-15T13:14:04Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+          "url": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+          "published_at": "2026-12-15T22:27:32Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+          "url": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
+          "published_at": "2026-12-15T22:32:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Grand jury refused to indict ex-FBI chief James Comey in classified leak case, prosecutor says",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/james-comey-grand-jury-case-dismissed/",
+          "published_at": "2026-12-15T22:33:49Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+          "published_at": "2026-12-15T22:39:43Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Grand jury rejects latest James Comey indictment",
+          "url": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/",
+          "published_at": "2026-12-15T22:57:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal grand jury declined to indict James Comey over alleged leak",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+          "published_at": "2026-12-15T23:40:41Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+          "url": "https://www.wcvb.com/article/comey-grand-jury-no-indictment-classified-leak/74713297",
+          "published_at": "2026-12-16T00:00:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Prosecutors failed to secure indictment of Comey before judge tossed charges",
+          "url": "https://abcnews.com/US/prosecutors-failed-secure-grand-jury-indictment-comey-judge/story?id=138954995",
+          "published_at": "2026-12-16T00:24:46Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+          "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+          "published_at": "2026-12-16T00:38:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis",
+      "score": 126,
+      "signals": {
+        "us_outlets": 8,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "BBC News",
+        "Boston.com",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T19:45:40Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis",
+          "url": "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis",
+          "published_at": "2026-12-15T19:45:40Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Two Agents Shot Alex Pretti. Why Has Only One Been Charged?",
+          "url": "https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html",
+          "published_at": "2026-12-15T19:54:00Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+          "url": "https://www.boston.com/news/national-news/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+          "published_at": "2026-12-15T20:00:59Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+          "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+          "published_at": "2026-12-15T20:05:05Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Prosecutors Say Jesus Ochoa, Agent Who Shot Alex Pretti, Fired First and Multiple Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html",
+          "published_at": "2026-12-15T20:05:57Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/alex-pretti-ice-shooting-minneapolis-charged/",
+          "published_at": "2026-12-15T22:08:01Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+          "published_at": "2026-12-15T22:18:24Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-immigration-officer-charged-in-death-of-alex-pretti",
+          "published_at": "2026-12-15T23:45:02Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+          "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
+          "published_at": "2026-12-15T23:45:58Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T00:07:01Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Why charges in Alex Pretti case came now, nearly a year after deadly shooting",
+          "url": "https://www.cbsnews.com/video/why-pressing-charges-in-alex-prettis-death-took-so-long/",
+          "published_at": "2026-12-16T00:16:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nationwide arrest warrant out for agent charged with Alex Pretti's murder",
+          "url": "https://www.cbsnews.com/video/nationwide-arrest-warrant-out-agent-charged-alex-prettis-murder/",
+          "published_at": "2026-12-16T00:20:46Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Attorney explains how Alex Pretti murder case could move to federal court",
+          "url": "https://www.cbsnews.com/video/attorney-explains-how-alex-prettis-murder-case-could-move-to-federal-court/",
+          "published_at": "2026-12-16T00:48:47Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesotans React to Murder Charges in Alex Pretti Shooting",
+          "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html",
+          "published_at": "2026-12-16T01:02:39Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+          "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+          "published_at": "2026-12-16T01:16:48Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+          "url": "https://www.wcvb.com/article/minnesota-prosecutor-charges-jesus-ochoa-alex-pretti-death/74711891",
+          "published_at": "2026-12-16T01:36:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Border Patrol agent charged with murder in Alex Pretti's death",
+          "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
+          "published_at": "2026-12-16T02:01:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+      "score": 107,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 0,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Hill",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T22:25:03Z",
+      "reports": [
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+          "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+          "published_at": "2026-12-15T22:25:03Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court rejects challenge to Washington state\u2019s transgender-inclusive sports policy",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
+          "published_at": "2026-12-15T23:35:52Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court refuses Washington wrestler's emergency request over state's transgender athletes policy",
+          "url": "https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/",
+          "published_at": "2026-12-15T23:57:12Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court won't intervene in fight over transgender athlete policy",
+          "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+          "published_at": "2026-12-16T00:42:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court declines to intervene in Washington state girl\u2019s lawsuit over trans athlete rules",
+          "url": "https://www.wcvb.com/article/seattle-trans-athlete-girls-wrestling-lawsuit/74713982",
+          "published_at": "2026-12-16T00:45:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+          "published_at": "2026-12-16T00:58:57Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "published_at": "2026-12-16T02:03:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "Boston\u2019s Rep. Michlewitz says he has enough votes for House speaker",
+      "score": 84,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "boston",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "The Boston Globe",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-15T16:41:03Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Boston\u2019s Rep. Michlewitz says he has enough votes for House speaker",
+          "url": "https://www.wbur.org/news/2026/12/15/aaron-michlewitz-massachusetts-housespeaker-votes",
+          "published_at": "2026-12-15T16:41:03Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "House Speaker Johnson says he has no regrets as he prepares to pass the gavel",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/house-speaker-mike-johnson-final-floor-speech/",
+          "published_at": "2026-12-15T18:30:01Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Johnson says he leaves with \"no regrets\" in final speech as speaker",
+          "url": "https://www.cbsnews.com/news/mike-johnson-no-regrets-final-speech-house-speaker/",
+          "published_at": "2026-12-15T19:26:01Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "In final speech as speaker, Mike Johnson reflects on his improbable path",
+          "url": "https://abcnews.com/Politics/mike-johnson-mulls-political-future-ahead-final-floor/story?id=138934823",
+          "published_at": "2026-12-15T20:04:51Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Aaron apparent: Boston\u2019s Michlewitz says he has the votes to be next Massachusetts House speaker",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/aaron-michlewitz-votes-house-speaker/",
+          "published_at": "2026-12-15T22:01:59Z"
+        }
+      ]
+    },
+    {
+      "headline": "Haverhill officer home from hospital after stabbing, suspect held without bail",
+      "score": 83,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T06:24:31Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Haverhill officer home from hospital after stabbing, suspect held without bail",
+          "url": "https://www.nbcboston.com/news/local/haverhill-police-officer-stabbed-suspect-update/4064283/",
+          "published_at": "2026-12-15T06:24:31Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man charged with stabbing Haverhill police officer ordered held without bail",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/haverhill-police-officer-stabbed/",
+          "published_at": "2026-12-15T19:24:50Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Plymouth man charged with raping adopted son asks judge for freedom after violating bail",
+          "url": "https://www.masslive.com/news/2026/12/plymouth-man-charged-with-raping-adopted-son-asks-judge-for-freedom-after-violating-bail.html",
+          "published_at": "2026-12-15T20:52:56Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Man faces charges after police officer stabbed during well-being check in Mass.",
+          "url": "https://www.wcvb.com/article/police-officer-stabbed-during-well-being-check-in-haverhill-mass-arraignment/74708842",
+          "published_at": "2026-12-15T22:50:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "score": 78,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-15T10:16:20Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "published_at": "2026-12-15T10:16:20Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T10:24:52Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s hosting the G20 at his own resort. We now take his corruption for granted | Robert Reich",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/trump-resort-g20-miami-host",
+          "published_at": "2026-12-15T11:00:07Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+          "published_at": "2026-12-15T12:36:44Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s \u2018friendship\u2019 with Putin blocking Ukraine progress, UK ambassador told Burnham",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
+          "published_at": "2026-12-15T17:00:36Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+          "published_at": "2026-12-15T21:00:08Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.K. investigates leaked memo saying Trump\u2019s \u2018friendship\u2019 with Putin is blocking Ukraine peace",
+          "url": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
+          "published_at": "2026-12-15T21:35:20Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "published_at": "2026-12-15T23:55:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "A.J. Brown\u2019s regular season is over after TreVeyon Henderson takes Patriots\u2019 final IR return spot",
+      "score": 78,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "ESPN",
+        "Fox News",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T21:27:06Z",
+      "reports": [
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A.J. Brown\u2019s regular season is over after TreVeyon Henderson takes Patriots\u2019 final IR return spot",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/15/new-england-patriots-injury-update-a-j-brown-ir-injured-reserve-treveyon-henderson/",
+          "published_at": "2026-12-15T21:27:06Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots receiver A.J. Brown out for 2026 regular season",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-receiver-aj-brown-out-for-rest-of-2026-regular-season.html",
+          "published_at": "2026-12-15T22:28:12Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
+          "url": "https://www.foxnews.com/outkick-sports/patriots-aj-brown-ineligible-return-regular-season-ending-disappointing-first-season-new-england",
+          "published_at": "2026-12-15T23:43:48Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Running back TreVeyon Henderson back at practice, but will Patriots choose to add him to active roster off injured reserve?",
+          "url": "https://www.bostonglobe.com/2026/12/15/sports/treveyon-henderson-patriots-injured-reserve/",
+          "published_at": "2026-12-16T01:37:08Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "A.J. Brown's regular season over as Pats use last IR-return move on Henderson",
+          "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
+          "published_at": "2026-12-16T02:11:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Gov. Healey is getting closer to a decision on a key education tax credit",
+      "score": 77,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "healey"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "NBC News",
+        "The Hill",
+        "WBUR"
+      ],
+      "first_seen": "2026-12-15T11:46:21Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Gov. Healey is getting closer to a decision on a key education tax credit",
+          "url": "https://www.wbur.org/news/2026/12/15/healey-education-freedom-mariano-legislature",
+          "published_at": "2026-12-15T11:46:21Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
+          "url": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770",
+          "published_at": "2026-12-15T20:47:54Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Shapiro opts Pennsylvania into Trump-backed federal scholarship program",
+          "url": "https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/",
+          "published_at": "2026-12-16T00:10:43Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
+          "url": "https://www.foxnews.com/media/josh-shapiro-breaks-from-democratic-party-joins-trumps-education-tax-credit-program",
+          "published_at": "2026-12-16T00:21:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "FDA approves blood test to detect multiple cancers",
+      "score": 70,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "The Boston Globe",
+        "The Guardian",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T18:03:50Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "FDA approves blood test to detect multiple cancers",
+          "url": "https://www.bostonglobe.com/2026/12/15/business/cancer-detection-blood-test/",
+          "published_at": "2026-12-15T18:03:50Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Local doctor weighs risks of new cancer blood test: Here's what to know",
+          "url": "https://www.wcvb.com/article/risks-benefits-new-fda-approved-blood-test-cancer/74713419",
+          "published_at": "2026-12-15T22:51:00Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+          "published_at": "2026-12-15T23:03:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "FDA approves blood test that can look for cancer in healthy people",
+          "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+          "published_at": "2026-12-16T00:46:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "4-month-old mauled to death by pet raccoon at Florida daycare: \u2018Unthinkable tragedy'",
+      "score": 68,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T12:55:02Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "4-month-old mauled to death by pet raccoon at Florida daycare: \u2018Unthinkable tragedy'",
+          "url": "https://www.nbcboston.com/news/national-international/4-month-old-mauled-to-death-by-pet-raccoon-at-florida-daycare/4064498/",
+          "published_at": "2026-12-15T12:55:02Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/florida-daycare-raccoon-attack/",
+          "published_at": "2026-12-15T20:42:20Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Couple arrested after pet raccoon kills 4-month-old baby girl at home daycare",
+          "url": "https://www.cbsnews.com/video/daycare-owner-husband-arrested-after-pet-raccoon-kills-4-month-old-baby-girl/",
+          "published_at": "2026-12-16T00:29:06Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Raccoon mauls baby at unlicensed Florida daycare, police say",
+          "url": "https://www.cbsnews.com/video/raccoon-mauls-baby-unlicensed-florida-daycare-police-say/",
+          "published_at": "2026-12-16T00:37:24Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+          "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+          "published_at": "2026-12-16T00:41:36Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump Says Nvidia's Board Was Right to Bring Back Huang as CEO",
+      "score": 68,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CNBC",
+        "The Boston Globe",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-15T23:07:43Z",
+      "reports": [
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Says Nvidia's Board Was Right to Bring Back Huang as CEO",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-says-board-was-right-to-bring-back-huang-video",
+          "published_at": "2026-12-15T23:07:43Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "published_at": "2026-12-16T00:12:24Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Jensen Huang Admitted to Sex With More Foreign Women, NYT Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-admitted-to-sex-with-more-foreign-women-nyt-says",
+          "published_at": "2026-12-16T00:31:30Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+          "published_at": "2026-12-16T01:14:13Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang admitted sex with more foreign women, prompting concerns",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
+          "published_at": "2026-12-16T01:26:44Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang admitted to sex with more foreign women: Report",
+          "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+          "published_at": "2026-12-16T02:09:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Video shows vehicle striking delivery worker in Reading; police seek driver",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T12:48:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Video shows vehicle striking delivery worker in Reading; police seek driver",
+          "url": "https://www.nbcboston.com/news/local/video-shows-vehicle-striking-delivery-worker-in-reading-police-seek-driver/4064473/",
+          "published_at": "2026-12-15T12:48:51Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Dramatic video shows driver striking delivery worker in Reading, sending packages flying",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/reading-delivery-driver-crash-video/",
+          "published_at": "2026-12-15T19:36:48Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Police seek to ID N.H. vehicle in hit-and-run that injured Mass. delivery driver",
+          "url": "https://www.masslive.com/news/2026/12/reading-police-seek-to-identify-nh-vehicle-in-hit-and-run-that-injured-delivery-driver.html",
+          "published_at": "2026-12-15T22:44:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "PBS NewsHour",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T21:49:30Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+          "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
+          "published_at": "2026-12-15T21:49:30Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+          "url": "https://www.bostonglobe.com/2026/12/15/business/mackenzie-scott-billion-dollar-gift/",
+          "published_at": "2026-12-15T22:55:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+          "url": "https://www.wcvb.com/article/mackenzie-scott-donates-1-billion-feeding-america/74714733",
+          "published_at": "2026-12-16T02:05:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T01:21:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
+          "url": "https://www.wcvb.com/article/2-laguardia-controllers-fired-leaving-early-night-jet-struck-truck/74714578",
+          "published_at": "2026-12-16T01:21:00Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
+          "url": "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html",
+          "published_at": "2026-12-16T01:34:07Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/laguardia-controllers-air-canada-crash/",
+          "published_at": "2026-12-16T01:54:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "DOJ argues if Trump's arch isn't built, the public is at risk of \u2018harm and death'",
+      "score": 63,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T12:06:20Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ argues if Trump's arch isn't built, the public is at risk of \u2018harm and death'",
+          "url": "https://www.nbcboston.com/news/national-international/doj-argues-trump-arch-public-risk-harm-death/4064452/",
+          "published_at": "2026-12-15T12:06:20Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ argues if Trump\u2019s arch isn\u2019t built, the public is at risk of \u2018harm and death\u2019",
+          "url": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
+          "published_at": "2026-12-15T16:35:50Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "DOJ channels Trump to warn court of \"harm and death\" without arch",
+          "url": "https://www.cbsnews.com/news/trump-justice-department-arch-construction-appeals-court/",
+          "published_at": "2026-12-15T16:45:55Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration cites national security in asking an appeals court to lift blocks on arch",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/trump-arch-national-security-appeal/",
+          "published_at": "2026-12-15T20:22:31Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration cites national security in asking an appeals court to allow arch construction to begin",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-cites-national-security-in-asking-an-appeals-court-to-allow-arch-construction-to-begin",
+          "published_at": "2026-12-15T20:40:55Z"
+        }
+      ]
+    },
+    {
+      "headline": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "ESPN",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T22:57:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami",
+          "url": "https://www.wcvb.com/article/court-ruling-texas-tech-qb-thomas-castellanos-cfp-game/74713587",
+          "published_at": "2026-12-15T22:57:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami",
+          "url": "https://www.bostonglobe.com/2026/12/15/sports/thomas-castellanos-ncaa-college-football/",
+          "published_at": "2026-12-16T01:53:46Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+          "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+          "published_at": "2026-12-16T02:11:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "score": 57,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-15T17:42:03Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T17:42:03Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
+          "published_at": "2026-12-15T21:13:50Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T21:32:38Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine say they\u2019ve exchanged 500 prisoners from each side in the first stage of a swap",
+          "url": "https://www.bostonglobe.com/2026/12/15/world/russia-ukraine-war/",
+          "published_at": "2026-12-15T21:33:46Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine exchange 500 prisoners from each side in the first stage of a swap",
+          "url": "https://www.bostonglobe.com/2026/12/15/world/russia-ukraine-exchange-500-prisoners-each-side-first-stage-swap/",
+          "published_at": "2026-12-15T21:42:18Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine Swap Record Number of POWs",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "published_at": "2026-12-15T21:50:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "San Francisco police release video of educator shot dead by off-duty CBP officer",
+      "score": 55,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NBC News",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-15T22:52:38Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "San Francisco police release video of educator shot dead by off-duty CBP officer",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/san-francisco-cbp-shooting-educator-killed",
+          "published_at": "2026-12-15T22:52:38Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
+          "url": "https://www.nbcnews.com/news/us-news/san-francisco-teacher-threatened-kill-federal-officer-fatal-road-rage-rcna614773",
+          "published_at": "2026-12-15T23:15:14Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "San Francisco road rage confrontation turns deadly",
+          "url": "https://www.cbsnews.com/video/san-francisco-road-rage-confrontation-turns-deadly/",
+          "published_at": "2026-12-16T00:24:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Chilling video shows deadly road rage confrontation in San Francisco",
+          "url": "https://abcnews.com/video/138958150/",
+          "published_at": "2026-12-16T00:55:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots takeaways: Tommy DeVito sits out practice with rib injury",
+      "score": 51,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T20:42:42Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots takeaways: Tommy DeVito sits out practice with rib injury",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-takeaways-tommy-devito-misses-practice-with-injury-behren-morton-ready-to-step-up.html",
+          "published_at": "2026-12-15T20:42:42Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Tommy DeVito provides injury update and status for Chiefs game",
+          "url": "https://www.masslive.com/patriots/2026/12/tommy-devito-discusses-his-injury-and-status-for-monday-nights-game.html",
+          "published_at": "2026-12-15T22:03:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots quarterback Tommy DeVito, managing an injury to his ribs, sits out Tuesday\u2019s practice",
+          "url": "https://www.bostonglobe.com/2026/12/15/sports/tommy-devito-patriots-quarterback-injured-ribs/",
+          "published_at": "2026-12-16T00:08:04Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Tommy DeVito held out of practice on Tuesday while battling rib injury",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/15/tommy-devito-injury-practice-update-new-england-patriots-rib-chiefs/",
+          "published_at": "2026-12-16T00:30:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots mailbag: What\u2019s with all the ex-Titans? Does releasing Christian Barmore mean they\u2019re giving up?",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "new england",
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T10:00:00Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots mailbag: What\u2019s with all the ex-Titans? Does releasing Christian Barmore mean they\u2019re giving up?",
+          "url": "https://www.bostonglobe.com/2026/12/15/sports/patriots-mailbag-vrabel-barmore/",
+          "published_at": "2026-12-15T10:00:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Christian Barmore claimed by Houston Texans after Patriots release",
+          "url": "https://www.masslive.com/patriots/2026/12/christian-barmore-claimed-by-houston-texans-after-patriots-release.html",
+          "published_at": "2026-12-15T21:56:49Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Texans claim DT Christian Barmore off waivers from Patriots",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/15/texans-claim-dt-christian-barmore-off-waivers-from-patriots/",
+          "published_at": "2026-12-15T23:23:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "6 people found dead after house fire in southern Maine",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "maine",
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T11:40:19Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "6 people found dead after house fire in southern Maine",
+          "url": "https://www.nbcboston.com/news/local/6-people-unaccounted-for-after-house-fire-in-southern-maine/4064429/",
+          "published_at": "2026-12-15T11:40:19Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Six people dead following house fire in Maine, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/maine-fire-six-people-unaccounted-for/",
+          "published_at": "2026-12-15T21:46:21Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "6 people are dead in a house fire on the border between Maine and New Hampshire",
+          "url": "https://www.boston.com/news/local-news/2026/12/15/6-people-are-dead-in-a-house-fire-on-the-border-between-maine-and-new-hampshire/",
+          "published_at": "2026-12-15T22:46:21Z"
+        }
+      ]
+    },
+    {
+      "headline": "Former Brockton basketball coach indicted on 35 charges tied to child sexual exploitation, trafficking",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T17:23:49Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Brockton basketball coach indicted on 35 charges tied to child sexual exploitation, trafficking",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/man-who-worked-for-brockton-public-school-indicted-on-child-sex-trafficking-charges/",
+          "published_at": "2026-12-15T17:23:49Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Prosecutors refile child sexual abuse charges against Timothy Busfield",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/new-mexico-charges-timothy-busfield/",
+          "published_at": "2026-12-16T00:31:41Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child",
+          "url": "https://www.wcvb.com/article/new-mexico-refiles-charges-timothy-busfield-criminal-sexual-contact/74714251",
+          "published_at": "2026-12-16T00:38:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-15T22:40:00Z",
+      "reports": [
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency",
+          "url": "https://www.wcvb.com/article/trump-ai-regulation-openai-pushes-new-federal-agency/74713153",
+          "published_at": "2026-12-15T22:40:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he's open to AI guardrail talks but rejects establishing broad global regulation",
+          "url": "https://www.wcvb.com/article/trump-g20-summit-december-15-2026/74707698",
+          "published_at": "2026-12-15T22:51:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he\u2019s open to AI guardrail talks but rejects establishing broad global regulation",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/g20-summit/",
+          "published_at": "2026-12-15T23:15:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "Construction worker seriously injured in Attleboro after being struck by falling materials, officials say",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass.",
+          "rhode island"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-15T17:52:02Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Construction worker seriously injured in Attleboro after being struck by falling materials, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/attleboro-construction-accident-worker-injured/",
+          "published_at": "2026-12-15T17:52:02Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Worker found unresponsive after being struck by falling planks at Mass. construction site",
+          "url": "https://www.masslive.com/news/2026/12/worker-found-unresponsive-after-being-struck-by-falling-planks-at-attleboro-construction-site.html",
+          "published_at": "2026-12-15T21:57:24Z"
+        }
+      ]
+    }
+  ]
+}

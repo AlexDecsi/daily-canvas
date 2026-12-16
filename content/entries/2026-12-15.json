@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "published_at": "2026-12-16T02:17:25.194309Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Trump closes the G20 at his Doral resort",
+  "caption": "On Tuesday, President Trump closed the G20 summit he hosted at his Miami Doral resort with a news conference, flanked by Cabinet members. He called the summit a historic success and defended including Putin, who addressed it by video, saying he believes Putin wants a peace deal and Zelenskyy does not. Ukraine was not invited. Trump said he would discuss AI guardrails with China's Xi Jinping at dinner.",
+  "stories": [
+    {
+      "name": "Trump closes the G20 summit at his Doral resort",
+      "role": "focal",
+      "facts": [
+        "The G20 summit was hosted by President Trump this week at his Miami Doral golf resort in Florida, with a dinner at Mar-a-Lago; events ran Monday and Tuesday, Dec. 14-15 (NPR).",
+        "On Tuesday, Dec. 15, Trump held a news conference at the end of the summit, flanked by members of his Cabinet and advisers including Secretary of State Marco Rubio, Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick (CBS News; NPR).",
+        "Trump called it a historically successful G20 in Doral and said 106 countries were represented; Ukraine was not invited (CBS News).",
+        "At the news conference he defended his approach to the war in Ukraine, saying he was there to make peace and that he believes Putin, who addressed the summit by video, wants a deal while Zelenskyy does not; several European leaders had criticized Putin's address (CBS News; NPR).",
+        "Trump said he would discuss AI guardrails and trade with China's Xi Jinping at a dinner Tuesday night; he also defended Nvidia's Jensen Huang and answered questions about corruption concerns, saying he is not corrupt (CBS News; NPR)."
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+          "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+          "published_at": "2026-12-15T20:11:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Takeaways from the Trump-hosted G20 summit",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "published_at": "2026-12-15T17:01:00Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-15.svg",
+    "format": "svg",
+    "alt": "Illustration of President Trump, with swept blond hair, a dark suit and a long red tie, speaking at a cream lectern on a pink stage at the close of the G20 summit he hosted at his Doral resort in Florida. Behind him, a fan of G20 member flags radiates like a sunburst from a bright yellow sun, framed by palm trees; suited Cabinet members stand on either side. In the foreground, reporters raise cameras and hands, flashes pop, and a TV camera points at the stage.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

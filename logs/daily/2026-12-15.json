@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "runs": [
+    {
+      "started_at": "2026-12-16T02:12:57.673245Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-16T02:12:57.673249Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-16T02:13:02.471086Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-16T02:13:02.602532Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-16T02:17:25.459145Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-16T02:17:25.458947Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Trump closes the G20 summit at his Doral resort"
+      ],
+      "usage": {
+        "article_reads": 3,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 6
+      }
+    }
+  ]
+}
