@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-16",
+ "runs": [
+  {
+   "started_at": "2026-12-17T02:12:54.946642Z",
+   "outcome": "published",
+   "steps": [
+    {
+     "at": "2026-12-17T02:12:54.946646Z",
+     "step": "prepare: lock acquired (live)"
+    },
+    {
+     "at": "2026-12-17T02:13:00.170093Z",
+     "step": "prepare: ran src/news/feeds.py"
+    },
+    {
+     "at": "2026-12-17T02:13:00.301360Z",
+     "step": "prepare: ran src/news/cluster.py"
+    },
+    {
+     "at": "2026-12-17T02:18:13.637271Z",
+     "step": "finalize: published to local site"
+    }
+   ],
+   "_new_run": true,
+   "mode": "live",
+   "prelaunch": false,
+   "finished_at": "2026-12-17T02:18:13.637205Z",
+   "link_checks": [
+    {
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+     "ok": true,
+     "note": "HTTP 200"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+     "ok": true,
+     "note": "HTTP 200"
+    },
+    {
+     "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+     "ok": true,
+     "note": "HTTP 200"
+    }
+   ],
+   "samples_removed": [],
+   "stories_shown": [
+    "Russia and Ukraine hold the war's biggest prisoner swap as US envoys watch"
+   ],
+   "usage": {
+    "article_reads": 3,
+    "web_searches": 0,
+    "render_rounds": 5,
+    "minutes": 6
+   },
+   "notes": [
+    "Focal story chosen over the top-ranked Carroll cert grant (procedural; Supreme Court already drawn 7 times); rationale in brief.json.",
+    "Article reads: 3 read in full (PBS/AP, CBS, ABC); a 4th fetch (BBC) was refused by the fetch tool and not read.",
+    "Render rounds: 4 design rounds (composition, greeting/convoy fixes, spacing/phone fixes, creativity pass: clouds, headlight haze, long cast shadows). The creativity pass also added a pine-bough frame that rendered badly; a 5th render only removed it and verified the result, exceeding art_render_rounds (4) by one verification render. Entry revision kept as r4.",
+    "Ambulances are in the convoy but hidden behind the lead bus, so the desc and alt text mention buses only.",
+    "Minutes corrected from the draft's estimate (32) to the logged wall-clock time (~6)."
+   ]
+  }
+ ]
+}

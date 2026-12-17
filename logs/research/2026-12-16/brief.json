@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-16",
+ "mode": "live",
+ "prepared_at": "2026-12-17T02:25:00Z",
+ "candidates_considered": 25,
+ "rationale": "The Supreme Court's agreement to hear Trump's appeal of the E. Jean Carroll verdict was the top-ranked cluster (score 148), but it is a procedural order with arguments months away, and the Court has been the subject of seven earlier entries, including Dec. 14. The largest Russia-Ukraine prisoner swap of the war (score 96), conducted over Dec. 15-16 at the Belarus-Ukraine border with Trump's envoys Witkoff and Kushner present, was led by US outlets (PBS/AP, CBS, ABC, NYT, Boston Globe), directly involves US diplomacy, and is a completed human event that can be drawn truthfully. Set aside: the Nvidia/Jensen Huang testimony reports (sensitive personal allegations, not drawable); the four-state AI lawsuit (NH, RI; lower coverage); the murder charge in the Alex Pretti case (hard to draw without depicting violence). One story only.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Russia and Ukraine hold the war's biggest prisoner swap as US envoys watch",
+   "facts": [
+    "On Wednesday, Dec. 16, the second day of the exchange, Russia and Ukraine each released 502 prisoners at the Novaya Guta (Nova Huta) crossing on the Belarus-Ukraine border; just over 2,000 were freed over the two days (PBS/AP; CBS).",
+    "It is the largest prisoner swap of the war. Trump said 3,404 in total were arranged after a Dec. 11 call with Putin; Kushner said about 3,400 are expected (PBS/AP; CBS; ABC).",
+    "Ukrainian prisoners were flown to Gomel (Homel) airport in Belarus, then taken by buses and ambulances to the snowy border crossing (PBS/AP; CBS).",
+    "US envoys Steve Witkoff and Jared Kushner landed at Gomel, went to the snowy crossing to witness the exchange, and met briefly with Ukrainian and Russian negotiators (PBS/AP; CBS; ABC).",
+    "Freed Ukrainian soldiers, some held since 2022, were greeted by soldiers; many were wrapped in Ukrainian flags and called loved ones on phones (PBS/AP; ABC)."
+   ],
+   "people": [
+    {
+     "name": "Steve Witkoff and Jared Kushner",
+     "public_figure": true,
+     "verified_action": "Standing at the snowy Novaya Guta border crossing on Dec. 16 watching the prisoner exchange; drawn as two generic men in dark winter overcoats, not likenesses."
+    },
+    {
+     "name": "Freed Ukrainian prisoners of war",
+     "public_figure": false,
+     "verified_action": "Generic, unidentifiable men stepping off buses in the snow, some wrapped in blue-and-yellow Ukrainian flags, one on a phone, greeted by soldiers."
+    },
+    {
+     "name": "Ukrainian soldiers and ambulance crews",
+     "public_figure": false,
+     "verified_action": "Generic figures greeting the freed men; ambulances in the convoy."
+    }
+   ],
+   "visual_notes": "Visual idea: a road home through the snow. A high, diagonal view down a long snowy border road at dusk: a convoy of buses and ambulances with headlights glowing comes through a raised striped checkpoint barrier; in the foreground, freed men wrapped in blue-and-yellow flags step into the light and are embraced by soldiers, one with a phone to his ear; two small dark-coated envoys watch from beside the checkpoint hut. Cold blue-violet palette with the warm yellow of the flags and headlights as the accent. Not drawn: Russian flags, the negotiators' meeting, faces of envoys, legible text, injuries, weapons.",
+   "confidence": "high: the date, location, numbers, transport and the envoys' presence are reported independently by AP (via PBS) and CBS News staff (no wire credit), and are consistent with ABC News staff reporting. Minor discrepancy: sources differ on which side of the border the envoys' meeting took place; the art shows them only at the crossing. BBC could not be fetched.",
+   "sources": [
+    {
+     "publisher": "PBS NewsHour",
+     "group": "pbs",
+     "kind": "news",
+     "wire": "AP",
+     "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+     "published_at": "2026-12-16T22:19:44Z",
+     "checked_at": "2026-12-17T02:20:00Z",
+     "checked": "article text; AP byline; page shows Dec 16, 2026 5:19 PM EST"
+    },
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass prisoner swap",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+     "published_at": "2026-12-17T00:37:15Z",
+     "checked_at": "2026-12-17T02:20:00Z",
+     "checked": "article text; staff byline, no wire credit; page shows updated Dec 16, 2026 7:37 PM EST"
+    },
+    {
+     "publisher": "ABC News",
+     "group": "abc",
+     "kind": "news",
+     "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+     "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+     "published_at": "2026-12-16T16:47:44Z",
+     "checked_at": "2026-12-17T02:20:00Z",
+     "checked": "article text; staff byline, no wire credit; page shows December 16, 2026, 10:20 AM"
+    }
+   ]
+  }
+ ]
+}

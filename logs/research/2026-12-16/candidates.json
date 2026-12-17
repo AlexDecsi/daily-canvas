@@ -1,0 +1,1755 @@
+{
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-17T02:13:00.146107Z",
+  "items_considered": 614,
+  "candidates": [
+    {
+      "headline": "Supreme Court agrees to hear Trump's bid to toss $83 million E. Jean Carroll verdict",
+      "score": 148,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 2,
+        "front_pages": 7,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "Los Angeles Times",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T09:54:33Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court agrees to hear Trump's bid to toss $83 million E. Jean Carroll verdict",
+          "url": "https://www.nbcboston.com/news/national-international/supreme-court-to-hear-trump-bid-to-toss-e-jean-carroll-verdict/4064933/",
+          "published_at": "2026-12-16T09:54:33Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court will hear Trump's appeal of Jean Carroll's $83-million defamation verdict",
+          "url": "https://www.latimes.com/politics/story/2026-12-16/supreme-court-will-hear-trumps-appeal-of-jean-carrolls-83-million-defamation-verdict",
+          "published_at": "2026-12-16T14:56:39Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to take up E. Jean Carroll case",
+          "url": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
+          "published_at": "2026-12-16T15:06:36Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court will weigh state bans on large-capacity magazines in the latest major gun case",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/supreme-court-large-capacity-magazines/",
+          "published_at": "2026-12-16T16:52:30Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "published_at": "2026-12-16T16:57:20Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court will hear appeal of $83 million defamation verdict won by writer E. Jean Carroll against Trump",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/supreme-court-hear-appeal-e-jean-carroll-verdict-trump/",
+          "published_at": "2026-12-16T17:03:31Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+          "published_at": "2026-12-16T17:13:29Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+          "published_at": "2026-12-16T17:32:11Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court will decide if states may bar extra ammunition for AR-15 rifles",
+          "url": "https://www.latimes.com/politics/story/2026-12-16/supreme-court-will-decide-if-states-may-bar-extra-ammunition-for-ar-15-rifles",
+          "published_at": "2026-12-16T18:42:05Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "SCOTUS will hear Trump administration's appeal of E. Jean Carroll defamation suit",
+          "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069",
+          "published_at": "2026-12-16T20:13:20Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+          "url": "https://www.pbs.org/newshour/politics/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc",
+          "published_at": "2026-12-16T20:29:41Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T21:50:42Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+          "published_at": "2026-12-16T21:52:47Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Conservative launches last-minute Wisconsin Supreme Court bid",
+          "url": "https://www.nbcnews.com/politics/elections/conservative-launches-last-minute-wisconsin-supreme-court-bid-rcna615052",
+          "published_at": "2026-12-16T22:31:22Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+          "published_at": "2026-12-16T23:07:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Justices to hear appeal of verdict against Trump for defaming E. Jean Carroll",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/justices-hear-appeal-verdict-against-trump-defaming-e-jean-carroll/",
+          "published_at": "2026-12-16T23:18:51Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court will weigh state bans on large-capacity magazines in the latest major gun case",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/supreme-court-will-weigh-state-bans-large-capacity-magazines-latest-major-gun-case/",
+          "published_at": "2026-12-16T23:24:49Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
+          "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
+          "published_at": "2026-12-16T23:27:39Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+          "published_at": "2026-12-16T23:50:12Z"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+      "score": 100,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 1,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CNBC",
+        "NBC Boston",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T12:33:53Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+          "url": "https://www.nbcboston.com/news/tech/jensen-huang-sex-foreign-nationals-closed-testimony/4065013/",
+          "published_at": "2026-12-16T12:33:53Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "published_at": "2026-12-16T12:55:28Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia's Jensen Huang under investigation by NY attorney general: Sources",
+          "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119",
+          "published_at": "2026-12-16T18:43:43Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "The New York attorney general is investigating Nvidia, a source tells AP",
+          "url": "https://www.bostonglobe.com/2026/12/16/business/nvidia-new-york-attorney-general/",
+          "published_at": "2026-12-16T20:28:14Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "AP report: New York attorney general is investigating Nvidia",
+          "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
+          "published_at": "2026-12-16T20:48:01Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+          "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+          "published_at": "2026-12-16T21:30:46Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T00:18:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "score": 96,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 2,
+        "front_pages": 5,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "CBS News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T14:22:58Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T14:22:58Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+          "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+          "published_at": "2026-12-16T16:47:44Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "url": "https://www.bostonglobe.com/2026/12/16/world/russia-ukraine-war/",
+          "published_at": "2026-12-16T17:13:03Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Witkoff and Kushner, Trump\u2019s envoys for peace, won\u2019t say if Russia invaded Ukraine",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/trump-witkoff-kushner-ukraine-war/",
+          "published_at": "2026-12-16T17:44:55Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Is Trump\u2019s friendship with Putin preventing peace in Ukraine? - The Latest",
+          "url": "https://www.theguardian.com/news/video/2026/dec/16/is-trumps-friendship-with-putin-preventing-peace-in-ukraine-the-latest",
+          "published_at": "2026-12-16T18:22:36Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+          "published_at": "2026-12-16T22:19:44Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+          "published_at": "2026-12-16T23:18:03Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+          "published_at": "2026-12-16T23:36:22Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Kushner, Witkoff meet with Russian and Ukrainian officials on second day of prisoner swap",
+          "url": "https://www.cbsnews.com/video/kushner-witkoff-meet-with-russian-and-ukrainian-officials-on-second-day-of-prisoner-swap/",
+          "published_at": "2026-12-16T23:39:05Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Inside largest Ukraine-Russia prisoner swap since war began",
+          "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
+          "published_at": "2026-12-17T00:32:31Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+          "published_at": "2026-12-17T00:37:15Z"
+        }
+      ]
+    },
+    {
+      "headline": "NH, RI among 4 states suing major AI companies over \u2018high-risk' technology",
+      "score": 92,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "new hampshire",
+          "rhode island"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CBS News",
+        "Los Angeles Times",
+        "NBC Boston",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T09:07:58Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "NH, RI among 4 states suing major AI companies over \u2018high-risk' technology",
+          "url": "https://www.nbcboston.com/news/local/nh-ri-among-4-states-suing-major-ai-companies-over-high-risk-technology/4064873/",
+          "published_at": "2026-12-16T09:07:58Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "R.I., N.H. among four states suing AI companies over lack of safety measures",
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/",
+          "published_at": "2026-12-16T16:52:56Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "More U.S. states sue AI companies, citing 'threat to humanity' from 'high-risk' technology",
+          "url": "https://www.latimes.com/politics/story/2026-12-16/more-u-s-states-sue-ai-companies-citing-threat-to-humanity-from-high-risk-technology",
+          "published_at": "2026-12-16T20:40:09Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "4 states sue AI companies to halt \"high-risk AI models\"",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+          "published_at": "2026-12-16T20:44:29Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
+          "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+          "published_at": "2026-12-16T21:10:09Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T01:19:32Z"
+        }
+      ]
+    },
+    {
+      "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "score": 85,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T12:21:39Z",
+      "reports": [
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "published_at": "2026-12-16T12:21:39Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+          "url": "https://www.pbs.org/newshour/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in",
+          "published_at": "2026-12-16T18:53:28Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T19:26:16Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Murder Charges in Alex Pretti Shooting Signal Democrats\u2019 New Fight on Immigration",
+          "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+          "published_at": "2026-12-16T20:39:23Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Why the Agent Who Shot Alex Pretti Was Charged With Murder",
+          "url": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html",
+          "published_at": "2026-12-16T21:26:03Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesota urges immigration agent charged in Alex Pretti\u2019s death to turn himself in",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/immigration-officer-alex-pretti-murder-charges/",
+          "published_at": "2026-12-16T21:46:59Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
+          "url": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556",
+          "published_at": "2026-12-16T23:39:49Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+          "url": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
+          "published_at": "2026-12-16T23:55:52Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man shot in Dorchester, Boston police say",
+      "score": 84,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T05:05:31Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Man shot in Dorchester, Boston police say",
+          "url": "https://www.nbcboston.com/news/local/person-shot-on-dunbar-avenue-in-dorchester/4065167/",
+          "published_at": "2026-12-16T05:05:31Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man injured in shooting at Dorchester event space, police say",
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/dorchester-shooting-man-injured/",
+          "published_at": "2026-12-16T22:58:29Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Man shot near Boston playground Wednesday afternoon",
+          "url": "https://www.masslive.com/boston/2026/12/man-shot-near-boston-playground-wednesday-afternoon.html",
+          "published_at": "2026-12-16T22:59:17Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Two men facing charges after man was shot sitting in car in Everett, police say",
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/everett-shooting-two-men-facing-charges/",
+          "published_at": "2026-12-16T23:52:02Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Man shot inside Dorchester banquet hall",
+          "url": "https://www.wcvb.com/article/boston-dorchester-shooting-dunbar-avenue/74725498",
+          "published_at": "2026-12-17T00:12:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Charges being brought in Fall River's deadly Gabriel House fire",
+      "score": 83,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T07:40:40Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Charges being brought in Fall River's deadly Gabriel House fire",
+          "url": "https://www.nbcboston.com/news/local/charges-fall-river-ma-gabriel-house-fire/4065227/",
+          "published_at": "2026-12-16T07:40:40Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Gabriel House owners indicted on manslaughter charges in deadly Fall River fire",
+          "url": "https://www.masslive.com/news/2026/12/gabriel-house-owners-indicted-on-manslaughter-charges-in-deadly-fall-river-fire.html",
+          "published_at": "2026-12-17T00:26:42Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Gabriel House owner, son indicted on manslaughter charges in connection with deadly fire",
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/gabriel-house-dennis-etzkorn/",
+          "published_at": "2026-12-17T01:14:48Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Criminal charges filed against Gabriel House owners in deadly Fall River fire",
+          "url": "https://www.wcvb.com/article/gabriel-house-owners-indicted-fall-river-fire/74725366",
+          "published_at": "2026-12-17T01:25:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+      "score": 80,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-16T19:07:25Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+          "url": "https://abcnews.com/Politics/wireStory/alaska-officials-close-investigation-us-senate-race-find-138982429",
+          "published_at": "2026-12-16T19:07:25Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/alaska-senate-mary-peltola-dan-sullivan/",
+          "published_at": "2026-12-16T19:50:53Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaska authorities end probe into Senate race finding no criminal wrongdoing",
+          "url": "https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013",
+          "published_at": "2026-12-16T21:35:18Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+          "url": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+          "published_at": "2026-12-16T21:52:28Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaska closes probe into 2 Dan Sullivans, finding no evidence of crime",
+          "url": "https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/",
+          "published_at": "2026-12-16T22:44:28Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/alaska-officials-close-investigation-into-us-senate-race-find-no-criminal-laws-broken/",
+          "published_at": "2026-12-16T23:08:30Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "score": 73,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC News",
+        "The Boston Globe",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T10:02:36Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T10:02:36Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+          "published_at": "2026-12-16T22:41:31Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
+          "url": "https://www.nbcnews.com/politics/politics-news/g20-tipping-point-trump-world-stage-politics-desk-rcna615063",
+          "published_at": "2026-12-16T23:11:35Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Top Oversight Democrat claims Trump 'is profiting' from G20 summit",
+          "url": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/",
+          "published_at": "2026-12-16T23:30:56Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Carney, Back From G20 Summit, Says \u2018No One Can Tell Us What to Do\u2019",
+          "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+          "published_at": "2026-12-17T00:08:28Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018No one can tell us what to do,\u2019 Carney signals to the world",
+          "url": "https://www.bostonglobe.com/2026/12/16/world/canada-carney-world-voice/",
+          "published_at": "2026-12-17T01:57:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "score": 71,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": [
+          "mass.",
+          "massachusetts"
+        ]
+      },
+      "independent_outlets": [
+        "BBC News",
+        "Boston.com",
+        "MassLive",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T13:27:46Z",
+      "reports": [
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T13:27:46Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Mass. school librarian to plead guilty to sharing child sex abuse material",
+          "url": "https://www.boston.com/news/crime/2026/12/16/longmeadow-librarian-guilty-plea-child-sexual-abuse-materials/",
+          "published_at": "2026-12-16T20:27:29Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "151 suspects charged across Mass. in multi-agency child sex crime operation",
+          "url": "https://www.masslive.com/news/2026/12/151-suspects-charged-across-mass-in-multi-agency-child-sexual-exploitation-operation.html",
+          "published_at": "2026-12-16T22:47:47Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "143 suspects arrested in child porn, exploitation investigation across Mass.",
+          "url": "https://www.wcvb.com/article/operation-firewall-child-porn-exploitation-massachusetts-dec-16-2026/74722198",
+          "published_at": "2026-12-16T23:36:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "5 Investigates: An inside look at a disturbing child porn, exploitation crackdown in Mass.",
+          "url": "https://www.wcvb.com/article/5-investigates-operation-firewall-2-child-porn-crackdown-dec-16-2026/74721828",
+          "published_at": "2026-12-17T02:03:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "NBA schedules vote on Las Vegas expansion, Seattle deal moves closer, reports say",
+      "score": 67,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ESPN",
+        "Fox News",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-16T22:36:48Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA schedules vote on Las Vegas expansion, Seattle deal moves closer, reports say",
+          "url": "https://www.nbcnews.com/sports/nba/nba-vote-seattle-las-veags-expansion-teams-rcna615060",
+          "published_at": "2026-12-16T22:36:48Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA poised to expand to 32 teams with Las Vegas, Seattle franchises expected to be awarded franchises: report",
+          "url": "https://www.foxnews.com/outkick-sports/nba-poised-expand-32-teams-las-vegas-seattle-franchises-expected-awarded-report",
+          "published_at": "2026-12-16T23:56:16Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Report: NBA schedules vote on Las Vegas expansion, while Seattle deal moves closer as well",
+          "url": "https://www.bostonglobe.com/2026/12/16/sports/nba-expansion-vote-las-vegas-seattle/",
+          "published_at": "2026-12-17T00:20:19Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
+          "published_at": "2026-12-17T00:48:25Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
+          "url": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
+          "published_at": "2026-12-17T00:48:59Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
+          "published_at": "2026-12-17T01:50:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "FIRST ALERT: Snow and rain fall as wind knocks out power",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston",
+          "maine",
+          "mass.",
+          "massachusetts",
+          "new england",
+          "vermont"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T05:55:51Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "FIRST ALERT: Snow and rain fall as wind knocks out power",
+          "url": "https://www.nbcboston.com/news/local/weather-winter-storm-snow-wind/4064784/",
+          "published_at": "2026-12-16T05:55:51Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Rain, snow showers continue Wednesday evening in Mass., Northern New England amid bitter cold wind chills",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/new-england-boston-snow-wednesday-forecast/",
+          "published_at": "2026-12-16T23:15:14Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Wind gusts top 55 mph in parts of Massachusetts as snow falls",
+          "url": "https://www.wcvb.com/article/massachusetts-wind-gusts-snow-wednesday/74725750",
+          "published_at": "2026-12-17T01:33:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "House passes revised college sports bill with limits on international athletes",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T10:56:02Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "House passes revised college sports bill with limits on international athletes",
+          "url": "https://www.nbcboston.com/news/sports/ncaaf/house-passes-revised-protect-college-sports-act/4064958/",
+          "published_at": "2026-12-16T10:56:02Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "How the proposed 20 percent cap on international players might alter college sports",
+          "url": "https://www.bostonglobe.com/2026/12/16/sports/protect-college-sports-act-international-player-cap/",
+          "published_at": "2026-12-16T23:51:06Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Will Congress pass a college sports bill? It's complicated.",
+          "url": "https://www.wcvb.com/article/will-congress-pass-college-sports-bill/74725035",
+          "published_at": "2026-12-17T00:37:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Praising compromise, Susan Collins bids farewell to U.S. Senate",
+      "score": 66,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": [
+          "maine"
+        ]
+      },
+      "independent_outlets": [
+        "The New York Times",
+        "WBUR",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-16T14:40:57Z",
+      "reports": [
+        {
+          "publisher": "WBUR",
+          "group": "wbur",
+          "kind": "news",
+          "wire": false,
+          "title": "Praising compromise, Susan Collins bids farewell to U.S. Senate",
+          "url": "https://www.wbur.org/news/2026/12/16/susan-collins-farewell-address-senate-jackson",
+          "published_at": "2026-12-16T14:40:57Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
+          "published_at": "2026-12-16T23:37:16Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "McConnell's official portrait unveiled in a final Senate farewell",
+          "url": "https://www.wcvb.com/article/mcconnells-official-portrait-unveiled/74726740",
+          "published_at": "2026-12-17T01:51:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "WATCH: Texas Tech's Thomas Castellanos ruled ineligible to play",
+      "score": 63,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "ESPN",
+        "Fox News",
+        "NBC News"
+      ],
+      "first_seen": "2026-12-16T16:31:47Z",
+      "reports": [
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH: Texas Tech's Thomas Castellanos ruled ineligible to play",
+          "url": "https://abcnews.com/video/138968864/",
+          "published_at": "2026-12-16T16:31:47Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Texas Tech\u2019s QB will play vs. Miami even if CFP rules team must forfeit, board chair says",
+          "url": "https://www.nbcnews.com/sports/college-football/texas-tech-thomas-castellanos-miami-college-football-playoff-rcna614969",
+          "published_at": "2026-12-16T17:59:49Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Texas Tech could beat Miami and still lose, as CFP says playing QB Thomas Castellanos would trigger forfeit",
+          "url": "https://www.foxnews.com/outkick-sports/texas-tech-could-beat-miami-still-lose-cfp-committee-agrees-playing-castellanos-could-trigger-forfeit",
+          "published_at": "2026-12-16T23:04:39Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+          "url": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+          "published_at": "2026-12-17T01:50:44Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
+          "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play",
+          "published_at": "2026-12-17T01:50:44Z"
+        }
+      ]
+    },
+    {
+      "headline": "House Ethics recommends censuring pardoned Democrat Henry Cuellar",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "NPR",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T19:51:23Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "House Ethics recommends censuring pardoned Democrat Henry Cuellar",
+          "url": "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon",
+          "published_at": "2026-12-16T19:51:23Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
+          "url": "https://abcnews.com/Politics/wireStory/ethics-panel-recommends-censure-600k-fine-democratic-rep-138987242",
+          "published_at": "2026-12-16T22:14:13Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+          "published_at": "2026-12-16T22:52:15Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+          "published_at": "2026-12-16T23:14:06Z"
+        }
+      ]
+    },
+    {
+      "headline": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "PBS NewsHour",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-16T20:48:11Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+          "published_at": "2026-12-16T20:48:11Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Lutnick takes defiant tone as he prepares to face Senate",
+          "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+          "published_at": "2026-12-16T23:05:55Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What lawmakers might ask Howard Lutnick as he testifies about Nvidia chip scandal",
+          "url": "https://www.cbsnews.com/video/what-lawmakers-might-ask-howard-lutnick-as-he-testifies-about-nvidia-chip-scandal-thursday/",
+          "published_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+          "published_at": "2026-12-17T01:19:05Z"
+        }
+      ]
+    },
+    {
+      "headline": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+      "score": 60,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CNBC",
+        "NBC Boston",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T06:03:27Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+          "url": "https://www.nbcboston.com/news/national-international/stolen-nvidia-chips-worth-200-million-recovered-california/4064794/",
+          "published_at": "2026-12-16T06:03:27Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+          "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+          "published_at": "2026-12-16T11:35:24Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "published_at": "2026-12-16T18:58:28Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "California police chase uncovers more than $200m worth of stolen Nvidia chips",
+          "url": "https://www.bostonglobe.com/2026/12/16/business/stolen-nvidia-chips-california/",
+          "published_at": "2026-12-16T22:24:19Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+          "published_at": "2026-12-16T23:11:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Popular bread brands sold in New England states recalled over aluminum fears",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "connecticut",
+          "maine",
+          "massachusetts",
+          "new england",
+          "new hampshire",
+          "rhode island",
+          "vermont"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-16T10:47:37Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Popular bread brands sold in New England states recalled over aluminum fears",
+          "url": "https://www.nbcboston.com/news/local/country-kitchen-bread-recall/4064960/",
+          "published_at": "2026-12-16T10:47:37Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Aluminum fragments in loaves of bread trigger a recall in 12 states",
+          "url": "https://www.bostonglobe.com/2026/12/16/business/aluminum-fragments-loaves-bread-recall/",
+          "published_at": "2026-12-16T22:46:43Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Bread sold in 12 states recalled over possible aluminum contamination",
+          "url": "https://thehill.com/homenews/6286189-bread-recalled-over-possible-aluminum-contamination/",
+          "published_at": "2026-12-17T00:17:54Z"
+        }
+      ]
+    },
+    {
+      "headline": "National Park Service will allow guns in public areas",
+      "score": 60,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "The Boston Globe",
+        "The Guardian",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-16T20:20:00Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "National Park Service will allow guns in public areas",
+          "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
+          "published_at": "2026-12-16T20:20:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "National Park Service will now allow guns in visitor centers, other public building areas",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/guns-allowed-national-park-visitor-centers/",
+          "published_at": "2026-12-16T21:41:55Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "National park visitors can now carry firearms into sites\u2019 public facilities",
+          "url": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+          "published_at": "2026-12-16T23:09:11Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "NPS lets guns into park service facilities",
+          "url": "https://thehill.com/newsletters/energy-environment/6286369-nps-lets-guns-into-park-service-facilities/",
+          "published_at": "2026-12-16T23:19:56Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+          "published_at": "2026-12-16T23:20:51Z"
+        }
+      ]
+    },
+    {
+      "headline": "Pilot of missing N.H. plane believed to have left the country, state police say",
+      "score": 60,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-16T21:06:31Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Pilot of missing N.H. plane believed to have left the country, state police say",
+          "url": "https://www.masslive.com/news/2026/12/pilot-of-missing-nh-plane-believed-to-have-left-the-country-state-police-say.html",
+          "published_at": "2026-12-16T21:06:31Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Pilot of plane missing for days since takeoff in N.H. now believed to have left the country, officials say",
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/missing-nh-plane-pilot/",
+          "published_at": "2026-12-16T22:20:21Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Pilot of missing NH plane believed to have left country",
+          "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+          "published_at": "2026-12-16T22:48:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Woman fired over Charlie Kirk posts reaches $400K settlement",
+      "score": 56,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "Fox News",
+        "The Boston Globe",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-16T19:39:00Z",
+      "reports": [
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman fired over Charlie Kirk posts reaches $400K settlement",
+          "url": "https://www.cbsnews.com/news/tennessee-woman-fired-charlie-kirk-posts-settlement/",
+          "published_at": "2026-12-16T19:39:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
+          "url": "https://www.bostonglobe.com/2026/12/16/nation/tennessee-woman-charlie-kirk-settlement/",
+          "published_at": "2026-12-16T20:54:52Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Woman fired over Charlie Kirk posts reaches $400K settlement",
+          "url": "https://thehill.com/regulation/court-battles/6286306-tennessee-settlement-pam-owens-charlie-kirk-criticism/",
+          "published_at": "2026-12-16T23:04:49Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
+          "url": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts",
+          "published_at": "2026-12-16T23:09:54Z"
+        }
+      ]
+    },
+    {
+      "headline": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
+      "score": 52,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "celtics"
+        ]
+      },
+      "independent_outlets": [
+        "Fox News",
+        "MassLive"
+      ],
+      "first_seen": "2026-12-16T23:10:44Z",
+      "reports": [
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
+          "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-nba-bet-up-to-1500-tonight-celtics-wizards-lakers-timberwolves",
+          "published_at": "2026-12-16T23:10:44Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Betr Promo Code FOXNEWS: Claim $200 and 4x Free Picks for Tonight's NBA Slate, Starting With Celtics-Wizards",
+          "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-claim-200-4x-free-picks-tonights-nba-slate-starting-celtics-wizards",
+          "published_at": "2026-12-16T23:20:49Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for the NBA Including Celtics vs Wizards",
+          "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-nba-including-celtics-vs-wizards",
+          "published_at": "2026-12-16T23:27:31Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Polymarket enhances $25 promo code \u201cMASS\u201d for NBA Wednesday night",
+          "url": "https://www.masslive.com/betting/2026/12/polymarket-enhances-25-promo-code-mass-for-nba-wednesday-night.html-2",
+          "published_at": "2026-12-17T00:45:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi enhances $55 NBA promo code \u201cMASSLIVE1\u201d for Wizards-Celtics",
+          "url": "https://www.masslive.com/betting/2026/12/kalshi-enhances-55-nba-promo-code-masslive1-for-wizards-celtics.html",
+          "published_at": "2026-12-17T00:53:01Z"
+        }
+      ]
+    },
+    {
+      "headline": "Google backs down on forcing AI search on student devices",
+      "score": 51,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-16T17:42:15Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Google backs down on forcing AI search on student devices",
+          "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+          "published_at": "2026-12-16T17:42:15Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+          "published_at": "2026-12-16T20:56:02Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
+          "url": "https://www.cbsnews.com/video/google-agrees-to-pay-1-billion-allow-schools-to-turn-off-ai-search-features-in-ftc-settlement/",
+          "published_at": "2026-12-17T00:27:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Patriots takeaways: Drake Maye to travel for Chiefs game Monday",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "patriots"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-16T21:32:24Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Patriots takeaways: Drake Maye to travel for Chiefs game Monday",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-takeaways-drake-maye-to-travel-with-team-for-monday-night-game-in-kansas-city.html",
+          "published_at": "2026-12-16T21:32:24Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A healthier Drake Maye will start traveling with Patriots over final stretch of regular season",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/16/new-england-patriots-nfl-football-drake-maye-injury-update-devito-sideline-vrabel/",
+          "published_at": "2026-12-16T22:58:12Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "With Drake Maye watching from the Patriots sideline, Tommy DeVito set to start against Chiefs",
+          "url": "https://www.bostonglobe.com/2026/12/16/sports/patriots-drake-maye-tommy-devito/",
+          "published_at": "2026-12-16T23:25:25Z"
+        }
+      ]
+    }
+  ]
+}
