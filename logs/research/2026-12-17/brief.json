@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "mode": "live",
- "prepared_at": "2026-12-18T02:35:00Z",
+ "prepared_at": "2026-12-18T02:16:00Z",
  "candidates_considered": 25,
  "rationale": "The ranking merged several Congress stories into one large cluster, but by far the most-covered completed event of the day was Congress overriding Trump's veto of the Epstein Files Transparency Act II (House 415-5, Senate 98-1). It was led by nearly every US outlet in the feed (NYT, CBS, NBC, NPR, PBS, Axios, Boston Globe, WCVB, MassLive) and reported as the first override of a Trump veto in his second term. It is a finished, verifiable, drawable government action. Set aside: the Lutnick/Nvidia Senate testimony (top-ranked cluster, but centred on an alleged future indictment of a private person; testimony scenes were also covered Dec. 11 and the hearing is still developing); the air-traffic safety bill (lower coverage; would crowd one picture); the Connecticut juvenile case and the Gabriel House fire charges (private individuals, violence). The previous Congress entry (Dec. 11) was a low-angle Senate scene, so this one uses a bird's-eye view of the House. One story only.",
  "stories": [
@@ -37,7 +37,7 @@
      "title": "House and Senate override Trump's veto of bill to release more Epstein files",
      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
      "published_at": "2026-12-18T01:38:41Z",
-     "checked_at": "2026-12-18T02:20:00Z",
+     "checked_at": "2026-12-18T02:14:00Z",
      "checked": "article text; staff byline, no wire credit; page shows updated Dec 17, 2026 8:38 PM EST"
     },
     {
@@ -47,7 +47,7 @@
      "title": "Congress overrides President Trump's veto in fight over Epstein files",
      "url": "https://www.wcvb.com/article/congress-overrides-trump-veto-epstein-files/74736911",
      "published_at": "2026-12-17T23:10:00Z",
-     "checked_at": "2026-12-18T02:28:00Z",
+     "checked_at": "2026-12-18T02:15:00Z",
      "checked": "article text; Hearst Television byline, no wire credit; page shows updated 6:10 PM EST Dec 17, 2026"
     }
    ]
