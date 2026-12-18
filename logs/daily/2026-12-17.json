@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-17",
+  "runs": [
+    {
+      "started_at": "2026-12-18T02:12:27.534723Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-18T02:12:27.534727Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-18T02:12:32.563259Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-18T02:12:32.698715Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-18T02:17:47.622754Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-18T02:17:47.622706Z",
+      "link_checks": [
+        {
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.wcvb.com/article/congress-overrides-trump-veto-epstein-files/74736911",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Congress overrides Trump's veto of the Epstein files bill"
+      ],
+      "usage": {
+        "article_reads": 9,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 30
+      }
+    }
+  ]
+}

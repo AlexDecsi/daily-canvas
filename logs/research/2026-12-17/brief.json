@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-17",
+ "mode": "live",
+ "prepared_at": "2026-12-18T02:35:00Z",
+ "candidates_considered": 25,
+ "rationale": "The ranking merged several Congress stories into one large cluster, but by far the most-covered completed event of the day was Congress overriding Trump's veto of the Epstein Files Transparency Act II (House 415-5, Senate 98-1). It was led by nearly every US outlet in the feed (NYT, CBS, NBC, NPR, PBS, Axios, Boston Globe, WCVB, MassLive) and reported as the first override of a Trump veto in his second term. It is a finished, verifiable, drawable government action. Set aside: the Lutnick/Nvidia Senate testimony (top-ranked cluster, but centred on an alleged future indictment of a private person; testimony scenes were also covered Dec. 11 and the hearing is still developing); the air-traffic safety bill (lower coverage; would crowd one picture); the Connecticut juvenile case and the Gabriel House fire charges (private individuals, violence). The previous Congress entry (Dec. 11) was a low-angle Senate scene, so this one uses a bird's-eye view of the House. One story only.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Congress overrides Trump's veto of the Epstein files bill",
+   "facts": [
+    "On Thursday, Dec. 17, the House voted 415-5 and then the Senate voted 98-1 to override President Trump's veto of the Epstein Files Transparency Act II, both above the two-thirds needed (CBS News; WCVB).",
+    "All six no votes were Republicans: five in the House and Sen. Tommy Tuberville in the Senate (CBS News).",
+    "Trump vetoed the bill late Wednesday, Dec. 16, less than 24 hours before the override; it is the first override of one of his vetoes in his second term (CBS News; WCVB).",
+    "The law lets Epstein survivors, members of Congress and state attorneys general sue the Justice Department to force compliance with the 2025 Epstein files law, and gives state and local prosecutors access to unredacted records (CBS News; WCVB).",
+    "Trump called the bill unconstitutional; Attorney General Todd Blanche signaled the Justice Department will challenge parts of it in court (WCVB; CBS News)."
+   ],
+   "people": [
+    {
+     "name": "Members of the House of Representatives",
+     "public_figure": false,
+     "verified_action": "Generic, unidentified members seated at the curved rows of the House chamber during the override vote; no named lawmakers drawn."
+    },
+    {
+     "name": "Presiding officer at the House rostrum",
+     "public_figure": false,
+     "verified_action": "A generic, unidentified figure at the rostrum presiding over the vote; not drawn as any specific person."
+    }
+   ],
+   "visual_notes": "Visual idea: the veto broken from above. A bird's-eye view down from the gallery into the curved House chamber: hundreds of tiny seated members fill the arcs of desks; on the wall behind the rostrum and the large US flag, two plainly abstract vote panels glow with 415 green lights and 5 red; in the centre aisle lies a giant, obviously symbolic blank red wax seal cracked in two, lit by a cone of light from the skylight. Warm ivory and walnut chamber, deep navy carpet, gold light, with vermilion (seal) and emerald (yes lights) as accents. Not drawn: Trump, named lawmakers, Epstein, survivors in the gallery (not reported in the sources read), any text or legible numbers, released documents (no files have been released by this law yet).",
+   "confidence": "high: vote tallies, date, the six Republican no votes and the bill's provisions are reported consistently by CBS News staff (Walsh, Quinn, Hubbard; no wire credit) and WCVB/Hearst Television (Christopher Salas; no wire credit). NPR timed out; Axios returned 403; Guardian and BBC could not be fetched.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "group": "cbs",
+     "kind": "news",
+     "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+     "published_at": "2026-12-18T01:38:41Z",
+     "checked_at": "2026-12-18T02:20:00Z",
+     "checked": "article text; staff byline, no wire credit; page shows updated Dec 17, 2026 8:38 PM EST"
+    },
+    {
+     "publisher": "WCVB Boston",
+     "group": "wcvb",
+     "kind": "news",
+     "title": "Congress overrides President Trump's veto in fight over Epstein files",
+     "url": "https://www.wcvb.com/article/congress-overrides-trump-veto-epstein-files/74736911",
+     "published_at": "2026-12-17T23:10:00Z",
+     "checked_at": "2026-12-18T02:28:00Z",
+     "checked": "article text; Hearst Television byline, no wire credit; page shows updated 6:10 PM EST Dec 17, 2026"
+    }
+   ]
+  }
+ ]
+}

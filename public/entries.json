@@ -1,6 +1,52 @@
 {
   "entries": [
     {
+      "date": "2026-12-17",
+      "published_at": "2026-12-18T02:17:47.036748Z",
+      "status": "published",
+      "prelaunch": false,
+      "title": "Congress overrides the Epstein files veto",
+      "caption": "On Dec. 17 the House voted 415-5 and the Senate 98-1 to override President Trump's veto of the Epstein Files Transparency Act II, issued less than a day earlier. It is the first override of his second term. The law lets survivors, lawmakers and state attorneys general sue the Justice Department to enforce the 2025 Epstein files law. Trump calls it unconstitutional, and the department signals a court challenge.",
+      "stories": [
+        {
+          "name": "Congress overrides Trump's veto of the Epstein files bill",
+          "role": "focal",
+          "facts": [
+            "On Thursday, Dec. 17, the House voted 415-5 and then the Senate voted 98-1 to override President Trump's veto of the Epstein Files Transparency Act II, both above the two-thirds needed (CBS News; WCVB).",
+            "All six no votes were Republicans: five in the House and Sen. Tommy Tuberville in the Senate (CBS News).",
+            "Trump vetoed the bill late Wednesday, Dec. 16, less than 24 hours before the override; it is the first override of one of his vetoes in his second term (CBS News; WCVB).",
+            "The law lets Epstein survivors, members of Congress and state attorneys general sue the Justice Department to force compliance with the 2025 Epstein files law, and gives state and local prosecutors access to unredacted records (CBS News; WCVB).",
+            "Trump called the bill unconstitutional; Attorney General Todd Blanche signaled the Justice Department will challenge parts of it in court (WCVB; CBS News)."
+          ],
+          "sources": [
+            {
+              "publisher": "CBS News",
+              "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+              "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+              "published_at": "2026-12-18T01:38:41Z"
+            },
+            {
+              "publisher": "WCVB Boston",
+              "title": "Congress overrides President Trump's veto in fight over Epstein files",
+              "url": "https://www.wcvb.com/article/congress-overrides-trump-veto-epstein-files/74736911",
+              "published_at": "2026-12-17T23:10:00Z"
+            }
+          ]
+        }
+      ],
+      "artwork": {
+        "path": "artwork/2026-12-17.svg",
+        "format": "svg",
+        "alt": "Graphic poster illustration looking down from the gallery into the curved House chamber: hundreds of small, unidentified members sit at walnut desks in arcs on a navy carpet. Behind the rostrum, where a generic presiding officer stands, hang a large US flag and two abstract light panels with 415 green lights and 5 red. In the centre aisle, under a cone of gold light, lies a giant blank red wax seal cracked in two with its gold ribbon cut, a symbol of the overridden veto.",
+        "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+        "revision": "r3"
+      },
+      "backfill": {
+        "is_backfill": false,
+        "reason": null
+      }
+    },
+    {
       "date": "2026-12-16",
       "published_at": "2026-12-17T02:18:12.947992Z",
       "status": "published",
