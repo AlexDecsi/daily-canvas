@@ -1,0 +1,1736 @@
+{
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-19T02:12:48.061339Z",
+  "items_considered": 586,
+  "candidates": [
+    {
+      "headline": "Luigi Mangione sentenced to over 35 years in prison for killing of UnitedHealthcare CEO",
+      "score": 206,
+      "signals": {
+        "us_outlets": 13,
+        "intl_outlets": 2,
+        "front_pages": 10,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "Boston.com",
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "MassLive",
+        "NBC Boston",
+        "NBC News",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-18T09:56:10Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to over 35 years in prison for killing of UnitedHealthcare CEO",
+          "url": "https://www.nbcboston.com/news/national-international/luigi-mangione-sentence-today-time-life-prison/4066052/",
+          "published_at": "2026-12-18T09:56:10Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+          "published_at": "2026-12-18T10:00:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.masslive.com/news/2026/12/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo.html",
+          "published_at": "2026-12-18T21:29:55Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+          "published_at": "2026-12-18T21:34:54Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years and 4 months in UnitedHealthcare CEO\u2019s killing",
+          "url": "https://www.masslive.com/news/2026/12/luigi-mangione-sentenced-to-35-years-and-4-months-in-unitedhealthcare-ceos-killing.html",
+          "published_at": "2026-12-18T21:36:22Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+          "published_at": "2026-12-18T21:45:18Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Mangione Sentenced to 35 Years in Prison",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-sentenced-to-35-years-in-prison-video",
+          "published_at": "2026-12-18T21:47:09Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+          "published_at": "2026-12-18T22:00:36Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Mangione gets more than 35 years in prison in CEO\u2019s killing",
+          "url": "https://www.boston.com/news/crime/2026/12/18/mangione-gets-more-than-35-years-in-prison-in-ceos-killing/",
+          "published_at": "2026-12-18T22:14:58Z"
+        },
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+          "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+          "published_at": "2026-12-18T22:23:18Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+          "url": "https://www.wcvb.com/article/luigi-mangione-sentence-unitedhealthcare-ceo-killing/74741993",
+          "published_at": "2026-12-18T22:46:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare CEO",
+          "url": "https://www.bostonglobe.com/2026/12/18/business/luigi-mangione-gets-more-than-35-years-prison-killing-unitedhealthcare-ceo/",
+          "published_at": "2026-12-18T23:10:08Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+          "published_at": "2026-12-18T23:37:35Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+          "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+          "published_at": "2026-12-18T23:42:32Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione went off script in court and said \u2018evil line of reasoning\u2019 led him to kill insurance exec",
+          "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+          "published_at": "2026-12-18T23:44:29Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What to know after Luigi Mangione gets 35 years, 5 months in killing of Brian Thompson",
+          "url": "https://www.cbsnews.com/video/what-to-know-after-luigi-mangione-gets-35-years-5-months-in-killing-of/",
+          "published_at": "2026-12-18T23:49:00Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T23:54:54Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing",
+          "published_at": "2026-12-18T23:55:20Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "What happened in federal court as Luigi Mangione was sentenced",
+          "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
+          "published_at": "2026-12-18T23:55:44Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+          "published_at": "2026-12-19T00:54:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
+          "url": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders",
+          "published_at": "2026-12-19T00:55:07Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years on federal charges in Brian Thompson killing",
+          "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-on-federal-charges-in-brian-thompson-killing/",
+          "published_at": "2026-12-19T01:00:47Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare\u2019s Brian Thompson",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/luigi-mangione-sentencing/",
+          "published_at": "2026-12-19T01:01:12Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
+          "published_at": "2026-12-19T01:09:11Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+          "published_at": "2026-12-19T01:57:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "Soldier who bet on Maduro's capture is found guilty of wire fraud, acquitted of other charges",
+      "score": 157,
+      "signals": {
+        "us_outlets": 9,
+        "intl_outlets": 1,
+        "front_pages": 9,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "Boston.com",
+        "CBS News",
+        "CNBC",
+        "Fox News",
+        "NBC Boston",
+        "NBC News",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-18T07:23:09Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier who bet on Maduro's capture is found guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcboston.com/news/national-international/soldier-polymarket-maduro-capture-verdict/4066277/",
+          "published_at": "2026-12-18T07:23:09Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier who bet on Maduro\u2019s capture is found guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+          "published_at": "2026-12-18T22:43:27Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela",
+          "url": "https://www.wcvb.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
+          "published_at": "2026-12-18T22:51:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro\u2019s ouster in Venezuela",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/soldier-wire-fraud-polymarket-venezuela-maduro/",
+          "published_at": "2026-12-18T22:59:30Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+          "published_at": "2026-12-18T23:35:23Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+          "published_at": "2026-12-18T23:42:52Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier convicted of wire fraud after winning $400,000 betting on Maduro capture",
+          "url": "https://www.cbsnews.com/video/soldier-convicted-of-wire-fraud-after-winning-400000-betting-on-maduro-capture/",
+          "published_at": "2026-12-18T23:51:48Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+          "published_at": "2026-12-18T23:53:28Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier convicted of wire fraud in case involving bets on Maduro\u2019s ouster",
+          "url": "https://www.boston.com/news/national-news/2026/12/18/soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster/",
+          "published_at": "2026-12-19T00:07:03Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T00:12:39Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+          "published_at": "2026-12-19T00:13:48Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": true,
+          "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+          "published_at": "2026-12-19T01:30:32Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+          "published_at": "2026-12-19T01:34:20Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Soldier who bet on Maduro raid on Polymarket convicted of wire fraud in mixed verdict",
+          "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+          "published_at": "2026-12-19T01:40:39Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+          "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+          "published_at": "2026-12-19T02:01:31Z"
+        }
+      ]
+    },
+    {
+      "headline": "Congress passes farm bill that delays SNAP cuts, authorizes more ethanol in gasoline",
+      "score": 102,
+      "signals": {
+        "us_outlets": 7,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "CNBC",
+        "NBC Boston",
+        "NPR",
+        "The Boston Globe",
+        "The New York Times",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-18T11:37:36Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress passes farm bill that delays SNAP cuts, authorizes more ethanol in gasoline",
+          "url": "https://www.nbcboston.com/news/national-international/congress-passes-farm-bill-delays-snap-cuts/4066085/",
+          "published_at": "2026-12-18T11:37:36Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+          "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+          "published_at": "2026-12-18T15:08:54Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes first new farm bill since 2018, sending it to Trump",
+          "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/",
+          "published_at": "2026-12-18T15:46:58Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "published_at": "2026-12-18T15:53:15Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+          "url": "https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html",
+          "published_at": "2026-12-18T16:11:14Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+          "published_at": "2026-12-18T16:16:42Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Senate passes five-year farm bill to shore up food and agriculture support and Trump says he\u2019ll sign it",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/farm-bill-snap-support-trump/",
+          "published_at": "2026-12-18T19:57:47Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress passes farm bill with changes for gas, groceries and farmers",
+          "url": "https://www.wcvb.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+          "published_at": "2026-12-18T22:14:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "Donald Trump: you can\u2019t hide the Epstein files any more | Katie Phang",
+      "score": 100,
+      "signals": {
+        "us_outlets": 6,
+        "intl_outlets": 2,
+        "front_pages": 4,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "BBC News",
+        "Los Angeles Times",
+        "NPR",
+        "PBS NewsHour",
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-18T11:30:05Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Donald Trump: you can\u2019t hide the Epstein files any more | Katie Phang",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/donald-trump-epstein-files-congress",
+          "published_at": "2026-12-18T11:30:05Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "published_at": "2026-12-18T15:26:52Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s defeat over the Epstein files may signal a weakening grip on his own party",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/trump-epstein-veto-congress/",
+          "published_at": "2026-12-18T16:37:07Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T16:43:38Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "The Guardian view on the Epstein files: a defeat for Trump \u2013 but more importantly, a victory for survivors | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors",
+          "published_at": "2026-12-18T18:09:16Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+          "published_at": "2026-12-18T18:47:02Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018Embarrassingly dumb\u2019: Republicans rebuke Trump veto of Epstein files bill",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+          "published_at": "2026-12-18T21:35:59Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+          "published_at": "2026-12-18T23:35:14Z"
+        },
+        {
+          "publisher": "Los Angeles Times",
+          "group": "latimes",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
+          "url": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war",
+          "published_at": "2026-12-18T23:45:44Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+          "published_at": "2026-12-19T00:22:47Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump claims his Epstein bill veto was \u2018popular\u2019 with Republican lawmakers who called to thank him \u2013 live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+          "published_at": "2026-12-19T01:15:45Z"
+        }
+      ]
+    },
+    {
+      "headline": "Small plane found near Montreal amid international search for missing NH pilot",
+      "score": 84,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 4,
+        "boston_local": [
+          "new hampshire"
+        ]
+      },
+      "independent_outlets": [
+        "Boston.com",
+        "MassLive",
+        "NBC Boston",
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-18T12:26:12Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Small plane found near Montreal amid international search for missing NH pilot",
+          "url": "https://www.nbcboston.com/news/local/missing-nh-plane-pilot-quebec-canada/4065882/",
+          "published_at": "2026-12-18T12:26:12Z"
+        },
+        {
+          "publisher": "Boston.com",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Missing pilot\u2019s plane found in Canada; one report puts him in Russia",
+          "url": "https://www.boston.com/news/local-news/2026/12/18/missing-new-hampshire-plane-canada/",
+          "published_at": "2026-12-18T19:38:56Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "A plane vanished in N.H. Its pilot now claims he's in Russia. Here's what we know",
+          "url": "https://www.masslive.com/news/2026/12/ex-massport-employee-accused-of-stealing-nh-plane-resurfaces-claims-hes-in-russia.html",
+          "published_at": "2026-12-18T20:39:00Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Missing New Hampshire pilot may be in Russia, new report says",
+          "url": "https://www.wcvb.com/article/missing-new-hampshire-pilot-may-be-in-russia/74746654",
+          "published_at": "2026-12-19T00:03:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "A cyberattack, a fraud conviction, and a missing plane: How Andrew Mahn went from local wunderkind to international fugitive",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/andrew-mahn-new-hampshire-missing-plane-russia/",
+          "published_at": "2026-12-19T01:57:17Z"
+        }
+      ]
+    },
+    {
+      "headline": "Commerce Department adds dozens of foreign companies to blacklist",
+      "score": 68,
+      "signals": {
+        "us_outlets": 5,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Axios",
+        "CBS News",
+        "CNBC",
+        "The Hill",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-18T19:39:58Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "Commerce Department adds dozens of foreign companies to blacklist",
+          "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
+          "published_at": "2026-12-18T19:39:58Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "published_at": "2026-12-18T21:38:05Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+          "published_at": "2026-12-18T22:43:03Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+          "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+          "published_at": "2026-12-18T23:48:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+          "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+          "published_at": "2026-12-19T01:07:31Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Commerce Department adds more foreign companies to exports blacklist",
+          "url": "https://www.cbsnews.com/video/commerce-department-adds-more-foreign-companies-to-blacklist/",
+          "published_at": "2026-12-19T01:10:47Z"
+        }
+      ]
+    },
+    {
+      "headline": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "The Boston Globe",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-18T16:59:11Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/indiana-delphi-teen-murder-conviction-overturned/",
+          "published_at": "2026-12-18T16:59:11Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
+          "url": "https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html",
+          "published_at": "2026-12-18T21:34:45Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away",
+          "url": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424",
+          "published_at": "2026-12-18T23:02:40Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals court tosses Richard Allen's convictions in Delphi murders case",
+          "url": "https://www.cbsnews.com/video/appeals-court-tosses-richard-allens-convictions-in-delphi-murders-case/",
+          "published_at": "2026-12-19T01:10:11Z"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "CBS News",
+        "NBC News",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-18T20:11:03Z",
+      "reports": [
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "published_at": "2026-12-18T20:11:03Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+          "published_at": "2026-12-18T21:49:01Z"
+        },
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+          "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+          "published_at": "2026-12-19T00:56:54Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Nvidia board offers Congress new details on why Huang was rehired",
+          "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+          "published_at": "2026-12-19T01:42:28Z"
+        }
+      ]
+    },
+    {
+      "headline": "Epstein victims sue Justice Department to slow down release of more files",
+      "score": 62,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "CBS News",
+        "The Boston Globe",
+        "The Hill"
+      ],
+      "first_seen": "2026-12-18T20:16:39Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Epstein victims sue Justice Department to slow down release of more files",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/epstein-victims-lawsuit-trump-justice-department/",
+          "published_at": "2026-12-18T20:16:39Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "Epstein victims sue under new law; Rep. Garcia demands additional records",
+          "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+          "published_at": "2026-12-18T20:19:00Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "First lawsuits filed seeking more Epstein records under new law",
+          "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+          "published_at": "2026-12-18T20:48:00Z"
+        },
+        {
+          "publisher": "The Hill",
+          "group": "thehill",
+          "kind": "news",
+          "wire": false,
+          "title": "Oklahoma attorney general sues Blanche over Epstein files' release",
+          "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+          "published_at": "2026-12-18T23:23:13Z"
+        }
+      ]
+    },
+    {
+      "headline": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+      "score": 56,
+      "signals": {
+        "us_outlets": 4,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ABC News",
+        "Axios",
+        "CBS News",
+        "NPR"
+      ],
+      "first_seen": "2026-12-18T15:48:06Z",
+      "reports": [
+        {
+          "publisher": "Axios",
+          "group": "axios",
+          "kind": "news",
+          "wire": false,
+          "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+          "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
+          "published_at": "2026-12-18T15:48:06Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Ethics panel refers Rep. Cory Mills to DOJ over unexplained $450,000",
+          "url": "https://www.cbsnews.com/news/cory-mills-house-ethics-committee-justice-department-criminal-investigation/",
+          "published_at": "2026-12-18T16:10:28Z"
+        },
+        {
+          "publisher": "ABC News",
+          "group": "abc",
+          "kind": "news",
+          "wire": false,
+          "title": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
+          "url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242",
+          "published_at": "2026-12-18T22:25:19Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "published_at": "2026-12-18T23:47:40Z"
+        }
+      ]
+    },
+    {
+      "headline": "For Vancouver, MLS Cup is about a history honored \u2013 and hopefully continued",
+      "score": 54,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe",
+        "The Guardian"
+      ],
+      "first_seen": "2026-12-18T16:00:11Z",
+      "reports": [
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "For Vancouver, MLS Cup is about a history honored \u2013 and hopefully continued",
+          "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
+          "published_at": "2026-12-18T16:00:11Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "MLS Cup final preview: Can Matt Turner lead the Revolution past Vancouver?",
+          "url": "https://www.masslive.com/betting/2026/12/mls-cup-final-preview-can-matt-turner-lead-the-revolution-past-vancouver.html",
+          "published_at": "2026-12-18T21:18:52Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "You can watch Revolution vs. Whitecaps in the MLS Cup Final streaming live for free",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-new-england-revolution-vs-vancouver-whitecaps-in-the-2026-mls-cup-final-streaming-live-for-free-tonight.html",
+          "published_at": "2026-12-18T22:47:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Can the Revolution finally win the MLS Cup? Fans sure hope so.",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/new-england-revolution-major-soccer-league-finals-fans-watch/",
+          "published_at": "2026-12-19T01:52:24Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump administration loses appeal over Harvard international student ban as court rules case is moot",
+      "score": 54,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 1,
+        "boston_local": [
+          "boston",
+          "harvard"
+        ]
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "MassLive",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-18T23:16:38Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump administration loses appeal over Harvard international student ban as court rules case is moot",
+          "url": "https://www.masslive.com/education/2026/12/judges-dismiss-trump-administrations-appeal-on-harvard-lawsuit-over-foreign-students.html",
+          "published_at": "2026-12-18T23:16:38Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Appeals Court Dismisses Harvard International Students Case",
+          "url": "https://www.nytimes.com/2026/12/18/us/harvard-international-students.html",
+          "published_at": "2026-12-18T23:17:03Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump\u2019s Foreign Student Ban Sent Back to Judge for Fresh Review",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review",
+          "published_at": "2026-12-18T23:35:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Police seeking charges after MBTA station attack caught on video",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "mbta"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-18T08:13:00Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Police seeking charges after MBTA station attack caught on video",
+          "url": "https://www.nbcboston.com/news/local/mbta-ruggles-racist-attack-video-charges-suspect/4065929/",
+          "published_at": "2026-12-18T08:13:00Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Suspect identified in assault on Asian American veteran at MBTA station, Transit Police say",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/mbta-assault-suspect-identified-per-police/",
+          "published_at": "2026-12-18T13:24:30Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Swampscott police chief says he\u2019s stepping down to take job with MBTA Transit Police",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/swampscott-police-chief-quesda-steps-down/",
+          "published_at": "2026-12-18T16:10:58Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man sentenced for killing his girlfriend in their N.H. apartment last year",
+      "score": 50,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "massachusetts",
+          "worcester"
+        ]
+      },
+      "independent_outlets": [
+        "The Boston Globe",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-18T18:12:42Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man sentenced for killing his girlfriend in their N.H. apartment last year",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/stephen-field-sentenced-in-fatal-shooting-of-girlfriend/",
+          "published_at": "2026-12-18T18:12:42Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "East Bridgewater man charged with killing girlfriend who went missing in 2014",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/kevin-crozier-worcester-murder-hatheway/",
+          "published_at": "2026-12-18T18:25:32Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Worcester man charged in death of former girlfriend who disappeared 12 years ago",
+          "url": "https://www.wcvb.com/article/worcester-man-charged-in-death-of-former-girlfriend-who-disappeared-12-years-ago/74743561",
+          "published_at": "2026-12-18T22:12:00Z"
+        }
+      ]
+    },
+    {
+      "headline": "How to watch Indiana vs. BYU College Football Playoff game for free tonight",
+      "score": 50,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "ESPN",
+        "Fox News",
+        "MassLive"
+      ],
+      "first_seen": "2026-12-18T21:00:00Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "How to watch Indiana vs. BYU College Football Playoff game for free tonight",
+          "url": "https://www.masslive.com/tv/2026/12/how-to-watch-indiana-vs-byu-college-football-playoff-game-for-free-tonight.html",
+          "published_at": "2026-12-18T21:00:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Bonus + a Free Entry Ahead of Indiana vs BYU",
+          "url": "https://www.foxnews.com/outkick-betting/parlayplay-promo-code-foxnews-100-deposit-bonus-free-entry-ahead-indiana-vs-byu",
+          "published_at": "2026-12-18T22:30:06Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "How to Bet on the First Round of the College Football Playoff: Picks and Promos for CFP Round 1",
+          "url": "https://www.foxnews.com/outkick-betting/how-bet-first-round-college-football-playoff-picks-promos-cfp-round-1",
+          "published_at": "2026-12-18T22:37:48Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "All the top sights and sounds from the first round of the College Football Playoff",
+          "url": "https://www.espn.com/college-football/story/_/id/50819139/college-football-playoff-first-round-sights-sounds",
+          "published_at": "2026-12-19T00:13:04Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "College football Polymarket promo code \u201cMASS\u201d updates $25 Indiana-BYU deal",
+          "url": "https://www.masslive.com/betting/2026/12/college-football-polymarket-promo-code-mass-updates-25-indiana-byu-deal.html",
+          "published_at": "2026-12-19T00:45:00Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Kalshi updates $55 Promo Code \u201cMASSLIVE1\u201d for College Football Playoff first round",
+          "url": "https://www.masslive.com/betting/2026/12/kalshi-updates-55-promo-code-masslive1-for-college-football-playoff-first-round.html",
+          "published_at": "2026-12-19T00:45:00Z"
+        },
+        {
+          "publisher": "Fox News",
+          "group": "fox",
+          "kind": "news",
+          "wire": false,
+          "title": "Alabama holds off Cincinnati to cap College Football Playoff-less season with Gasparilla Bowl win",
+          "url": "https://www.foxnews.com/outkick-sports/alabama-holds-off-cincinnati-cap-college-football-playoff-less-season-gasparilla-bowl-win",
+          "published_at": "2026-12-19T01:40:09Z"
+        },
+        {
+          "publisher": "ESPN",
+          "group": "espn",
+          "kind": "news",
+          "wire": false,
+          "title": "Russell tosses 4 TDs as Tide puts bow on season with Gasparilla Bowl win",
+          "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
+          "published_at": "2026-12-19T01:59:42Z"
+        }
+      ]
+    },
+    {
+      "headline": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "CNBC",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-18T07:01:13Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+          "url": "https://www.nbcboston.com/news/national-international/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-evidence/4065950/",
+          "published_at": "2026-12-18T07:01:13Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T07:48:21Z"
+        },
+        {
+          "publisher": "CNBC",
+          "group": "cnbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+          "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+          "published_at": "2026-12-18T10:34:01Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Elizabeth Holmes seeks prison release by alleging the jury didn't see everything related to her case",
+          "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case",
+          "published_at": "2026-12-18T19:11:59Z"
+        }
+      ]
+    },
+    {
+      "headline": "Man arrested after allegedly threatening judge who revoked bail of \u2018Turtleboy'",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston"
+        ]
+      },
+      "independent_outlets": [
+        "NBC Boston",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-18T08:48:32Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Man arrested after allegedly threatening judge who revoked bail of \u2018Turtleboy'",
+          "url": "https://www.nbcboston.com/news/local/turtleboy-aidan-kearney-judge-threatened-man-arrested/4065969/",
+          "published_at": "2026-12-18T08:48:32Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Man threatened to shoot judge who sent \u2018Turtleboy\u2019 to jail, DA says",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/turtleboy-judge-threat/",
+          "published_at": "2026-12-18T19:43:22Z"
+        }
+      ]
+    },
+    {
+      "headline": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "new england"
+        ]
+      },
+      "independent_outlets": [
+        "CBS News",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-18T16:59:32Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel",
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
+          "published_at": "2026-12-18T16:59:32Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Airports prepare for holiday travel surge as severe weather threatens disruptions",
+          "url": "https://www.cbsnews.com/video/airports-prepare-for-holiday-travel-surge-as-severe-weather-threatens-disruptions/",
+          "published_at": "2026-12-19T01:13:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "Worcester Red Sox introduce Chad Epperson as new manager",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "boston",
+          "red sox",
+          "worcester"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-18T20:21:56Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Worcester Red Sox introduce Chad Epperson as new manager",
+          "url": "https://www.masslive.com/worcesterredsox/2026/12/worcester-red-sox-introduce-chad-epperson-as-new-manager.html",
+          "published_at": "2026-12-18T20:21:56Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Chad Epperson introduced as Triple-A Worcester manager, his relationship with Chad Tracy cited as a key",
+          "url": "https://www.bostonglobe.com/2026/12/18/sports/chad-epperson-triple-a-worcester-manager/",
+          "published_at": "2026-12-18T22:21:16Z"
+        }
+      ]
+    },
+    {
+      "headline": "Somerville man allegedly sold nearly $240,000 worth of fake World Cup tickets",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "mass.",
+          "patriots",
+          "somerville"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-18T21:12:43Z",
+      "reports": [
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "Somerville man allegedly sold nearly $240,000 worth of fake World Cup tickets",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/robert-whelan-charged-world-cup-ticket-scheme/",
+          "published_at": "2026-12-18T21:12:43Z"
+        },
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "Mass. man sold $238K in fake World Cup tickets to dozens of fans, prosecutors say",
+          "url": "https://www.masslive.com/news/2026/12/mass-man-sold-238k-in-fake-world-cup-tickets-to-dozens-of-fans-prosecutors-say.html",
+          "published_at": "2026-12-18T21:17:34Z"
+        }
+      ]
+    },
+    {
+      "headline": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+      "score": 49,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 1,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "Bloomberg",
+        "PBS NewsHour",
+        "The Guardian",
+        "WCVB Boston"
+      ],
+      "first_seen": "2026-12-18T22:33:47Z",
+      "reports": [
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+          "published_at": "2026-12-18T22:33:47Z"
+        },
+        {
+          "publisher": "WCVB Boston",
+          "group": "wcvb",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade",
+          "url": "https://www.wcvb.com/article/trump-threat-pull-troops-south-korea-unless-reach-deal-trade/74747390",
+          "published_at": "2026-12-18T22:37:00Z"
+        },
+        {
+          "publisher": "Bloomberg",
+          "group": "bloomberg",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+          "published_at": "2026-12-18T22:57:06Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published_at": "2026-12-19T01:17:07Z"
+        }
+      ]
+    },
+    {
+      "headline": "In caps and gowns, spacesuits and Gandalf hats, final Hampshire College class gets a bittersweet sendoff from alum Ken Burns",
+      "score": 49,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": [
+          "covered mainly by Boston outlets"
+        ]
+      },
+      "independent_outlets": [
+        "MassLive",
+        "The Boston Globe"
+      ],
+      "first_seen": "2026-12-18T23:23:01Z",
+      "reports": [
+        {
+          "publisher": "MassLive",
+          "group": "masslive",
+          "kind": "news",
+          "wire": false,
+          "title": "In caps and gowns, spacesuits and Gandalf hats, final Hampshire College class gets a bittersweet sendoff from alum Ken Burns",
+          "url": "https://www.masslive.com/westernmass/2026/12/in-caps-and-gowns-spacesuits-and-gandalf-hats-final-hampshire-college-class-gets-a-bittersweet-sendoff-from-alum-ken-burns.html",
+          "published_at": "2026-12-18T23:23:01Z"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "group": "globe",
+          "kind": "news",
+          "wire": false,
+          "title": "\u2018No Hampshire, no me\u2019: Ken Burns delivers Hampshire College\u2019s final commencement speech",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/hampshire-college-ken-burns-commencement/",
+          "published_at": "2026-12-18T23:40:49Z"
+        }
+      ]
+    },
+    {
+      "headline": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
+      "score": 48,
+      "signals": {
+        "us_outlets": 2,
+        "intl_outlets": 2,
+        "front_pages": 3,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "BBC News",
+        "NBC News",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "first_seen": "2026-12-18T16:48:30Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
+          "url": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
+          "published_at": "2026-12-18T16:48:30Z"
+        },
+        {
+          "publisher": "The Guardian",
+          "group": "guardian",
+          "kind": "news",
+          "wire": false,
+          "title": "New York officials pay tribute at funeral held for Jacky Liang \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/18/new-york-officials-pay-tribute-at-funeral-held-for-jacky-liang-video",
+          "published_at": "2026-12-18T19:03:27Z"
+        },
+        {
+          "publisher": "BBC News",
+          "group": "bbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T19:55:02Z"
+        },
+        {
+          "publisher": "The New York Times",
+          "group": "nyt",
+          "kind": "news",
+          "wire": false,
+          "title": "Mourners Gather at Jacky Liang\u2019s Funeral, Saying They See Themselves in Him",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+          "published_at": "2026-12-18T21:22:35Z"
+        }
+      ]
+    },
+    {
+      "headline": "Major retailers pull AI chatbot toys after tests yield sex talk, dangerous advice",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC Boston",
+        "PBS NewsHour"
+      ],
+      "first_seen": "2026-12-18T09:59:26Z",
+      "reports": [
+        {
+          "publisher": "NBC Boston",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "Major retailers pull AI chatbot toys after tests yield sex talk, dangerous advice",
+          "url": "https://www.nbcboston.com/news/national-international/major-retailers-pull-ai-chatbot-toys-consumer-tests-sex-talk-dangerous-advice/4066015/",
+          "published_at": "2026-12-18T09:59:26Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Retailers pull AI toys after tests find talk of sex and knives",
+          "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+          "published_at": "2026-12-18T17:00:37Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "group": "pbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+          "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+          "published_at": "2026-12-19T00:07:39Z"
+        }
+      ]
+    },
+    {
+      "headline": "The Trump administration can\u2019t escape Nvidia: From the Politics Desk",
+      "score": 45,
+      "signals": {
+        "us_outlets": 3,
+        "intl_outlets": 0,
+        "front_pages": 2,
+        "boston_local": []
+      },
+      "independent_outlets": [
+        "CBS News",
+        "NBC News",
+        "NPR"
+      ],
+      "first_seen": "2026-12-18T22:00:00Z",
+      "reports": [
+        {
+          "publisher": "NBC News",
+          "group": "nbc",
+          "kind": "news",
+          "wire": false,
+          "title": "The Trump administration can\u2019t escape Nvidia: From the Politics Desk",
+          "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
+          "published_at": "2026-12-18T22:00:00Z"
+        },
+        {
+          "publisher": "NPR",
+          "group": "npr",
+          "kind": "news",
+          "wire": false,
+          "title": "The Nvidia scandal is coming for the Trump administration",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+          "published_at": "2026-12-18T23:07:39Z"
+        },
+        {
+          "publisher": "CBS News",
+          "group": "cbs",
+          "kind": "news",
+          "wire": false,
+          "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+          "url": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/",
+          "published_at": "2026-12-19T01:06:18Z"
+        }
+      ]
+    }
+  ]
+}

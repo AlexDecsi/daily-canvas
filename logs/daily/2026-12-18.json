@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "runs": [
+    {
+      "started_at": "2026-12-19T02:12:19.703348Z",
+      "outcome": "published",
+      "steps": [
+        {
+          "at": "2026-12-19T02:12:19.703352Z",
+          "step": "prepare: lock acquired (live)"
+        },
+        {
+          "at": "2026-12-19T02:12:48.088054Z",
+          "step": "prepare: ran src/news/feeds.py"
+        },
+        {
+          "at": "2026-12-19T02:12:48.227429Z",
+          "step": "prepare: ran src/news/cluster.py"
+        },
+        {
+          "at": "2026-12-19T02:16:22.639841Z",
+          "step": "finalize: published to local site"
+        }
+      ],
+      "_new_run": true,
+      "mode": "live",
+      "prelaunch": false,
+      "finished_at": "2026-12-19T02:16:22.639598Z",
+      "link_checks": [
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+          "ok": true,
+          "note": "HTTP 200"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+          "ok": true,
+          "note": "HTTP 200"
+        }
+      ],
+      "samples_removed": [],
+      "stories_shown": [
+        "Luigi Mangione sentenced to 35 years in federal prison"
+      ],
+      "usage": {
+        "article_reads": 3,
+        "web_searches": 0,
+        "render_rounds": 3,
+        "minutes": 25
+      }
+    }
+  ]
+}

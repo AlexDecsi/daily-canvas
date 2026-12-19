@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "published_at": "2026-12-19T02:16:22.108735Z",
+  "status": "published",
+  "prelaunch": false,
+  "title": "Mangione sentenced to 35 years",
+  "caption": "On Dec. 18, Judge Margaret Garnett in Manhattan federal court sentenced Luigi Mangione to 35 years and four months for stalking and killing UnitedHealthcare CEO Brian Thompson in December 2024. Thompson's family and Mangione, who apologized, spoke at the hearing. Prosecutors sought life and the defense 25 years; the sentence exceeds federal guidelines. Mangione still faces a separate state murder trial.",
+  "stories": [
+    {
+      "name": "Luigi Mangione sentenced to 35 years in federal prison",
+      "role": "focal",
+      "facts": [
+        "On Friday, Dec. 18, U.S. District Judge Margaret Garnett in Manhattan federal court sentenced Luigi Mangione to 35 years and four months in prison (PBS/AP; NPR).",
+        "Mangione, 28, pleaded guilty in August to federal stalking charges, admitting he followed UnitedHealthcare CEO Brian Thompson, 50, and shot him outside a Manhattan hotel on Dec. 4, 2024 (PBS/AP; NPR).",
+        "Prosecutors and Thompson's family sought a life sentence; the defense asked for 25 years. The sentence exceeds federal guidelines of 24 to 30 years (PBS/AP; NPR).",
+        "Thompson's widow, Paulette Thompson, and other family members spoke to the court; Mangione also spoke and apologized to Thompson's family (PBS/AP; NPR).",
+        "Mangione still faces a separate state murder trial in New York (PBS/AP)."
+      ],
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+          "published_at": "2026-12-18T10:00:00Z"
+        },
+        {
+          "publisher": "PBS NewsHour",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+          "published_at": "2026-12-18T21:34:54Z"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "path": "artwork/2026-12-18.svg",
+    "format": "svg",
+    "alt": "Graphic poster illustration of a federal courtroom seen from behind the defense table. A dark-haired man in a dark jacket stands with his back to the viewer between two lawyers, facing a towering oak bench where a small, generic robed judge sits beneath a large blank gold roundel beside a US flag. Bars of window light fall across the oxblood floor and his back. Prosecutors sit at a table; unidentifiable people fill the gallery pews. Represents Luigi Mangione's federal sentencing.",
+    "method": "code-generated SVG (graphic-poster kit, src/art/daily/)",
+    "revision": "r3"
+  },
+  "backfill": {
+    "is_backfill": false,
+    "reason": null
+  }
+}

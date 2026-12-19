@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-18",
+ "mode": "live",
+ "prepared_at": "2026-12-19T02:25:00Z",
+ "candidates_considered": 25,
+ "rationale": "Luigi Mangione's federal sentencing was the top-ranked cluster by a wide margin (score 206; 13 US outlets, 10 front pages incl. NPR, PBS/AP, NYT, CBS, NBC, ABC, the Boston Globe and WCVB). It is a completed, verifiable court action in one of the most-followed US criminal cases of the past two years. Set aside: the soldier convicted of wire fraud over Polymarket bets on Maduro's capture (score 157; important but a narrower story, and a second courtroom would crowd one picture); Congress passing the farm bill (score 102; Congress was the Dec. 17 entry); the missing NH pilot search (still developing); Harvard student-ban appeal (lower coverage). One story only. The Dec. 5 entry (Nidal Hasan execution) and Dec. 14 (Supreme Court) are the most recent justice scenes; this one is staged inside a federal courtroom from behind the defendant, with a different palette.",
+ "stories": [
+  {
+   "role": "focal",
+   "name": "Luigi Mangione sentenced to 35 years in federal prison",
+   "facts": [
+    "On Friday, Dec. 18, U.S. District Judge Margaret Garnett in Manhattan federal court sentenced Luigi Mangione to 35 years and four months in prison (PBS/AP; NPR).",
+    "Mangione, 28, pleaded guilty in August to federal stalking charges, admitting he followed UnitedHealthcare CEO Brian Thompson, 50, and shot him outside a Manhattan hotel on Dec. 4, 2024 (PBS/AP; NPR).",
+    "Prosecutors and Thompson's family sought a life sentence; the defense asked for 25 years. The sentence exceeds federal guidelines of 24 to 30 years (PBS/AP; NPR).",
+    "Thompson's widow, Paulette Thompson, and other family members spoke to the court; Mangione also spoke and apologized to Thompson's family (PBS/AP; NPR).",
+    "Mangione still faces a separate state murder trial in New York (PBS/AP)."
+   ],
+   "people": [
+    {
+     "name": "Luigi Mangione",
+     "public_figure": true,
+     "verified_action": "Addressing the court at the defense table before sentence was passed (he spoke and apologized). Drawn only from behind as a small, generic dark-haired figure in a dark jacket; no face, no likeness, no restraints or clothing details claimed."
+    },
+    {
+     "name": "Judge Margaret Garnett",
+     "public_figure": true,
+     "verified_action": "Presiding from the bench and passing the sentence. Drawn as a small, generic robed judge high on the bench; no likeness."
+    },
+    {
+     "name": "Thompson family members and others in the courtroom gallery",
+     "public_figure": false,
+     "verified_action": "Generic, unidentifiable figures seated in the gallery benches; family members spoke at the hearing."
+    }
+   ],
+   "visual_notes": "Visual idea: the weight of the sentence, seen from behind the defendant. A low over-the-shoulder view from behind a small figure standing at the defense table, looking up at a towering wood-panelled federal bench where a tiny robed judge sits under a large blank gold roundel; tall courtroom windows throw long bars of light across the floor, so the window shadows fall over the defendant like prison bars (plainly illustrative); lawyers flank him, and the gallery benches at the side hold seated, unidentifiable figures. Palette: deep teal-green walls, honey oak, cream light, with oxblood as the accent. Not drawn: Thompson, the shooting, any weapon, a face or likeness of Mangione, handcuffs, protesters or 'Free Luigi' activists (not reported as present in the sources read), any text or numbers.",
+   "confidence": "high: sentence length, judge, date, guilty plea, the life-vs-25-years requests and the guideline range are consistent between NPR's own report and the AP story (Sisak, Neumeister) carried by PBS NewsHour. Two independent newsrooms.",
+   "sources": [
+    {
+     "publisher": "NPR",
+     "group": "npr",
+     "kind": "news",
+     "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+     "published_at": "2026-12-18T10:00:00Z",
+     "checked_at": "2026-12-19T02:20:00Z",
+     "checked": "article text; NPR's own report (photo credited to AP); page metadata modified 2026-12-18T16:37:49-05:00"
+    },
+    {
+     "publisher": "PBS NewsHour",
+     "group": "pbs",
+     "kind": "news",
+     "wire": "AP",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+     "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+     "published_at": "2026-12-18T21:34:54Z",
+     "checked_at": "2026-12-19T02:20:00Z",
+     "checked": "article text; Associated Press byline (Michael R. Sisak, Larry Neumeister)"
+    }
+   ]
+  }
+ ]
+}
