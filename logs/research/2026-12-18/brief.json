@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "mode": "live",
- "prepared_at": "2026-12-19T02:25:00Z",
+ "prepared_at": "2026-12-19T02:14:00Z",
  "candidates_considered": 25,
  "rationale": "Luigi Mangione's federal sentencing was the top-ranked cluster by a wide margin (score 206; 13 US outlets, 10 front pages incl. NPR, PBS/AP, NYT, CBS, NBC, ABC, the Boston Globe and WCVB). It is a completed, verifiable court action in one of the most-followed US criminal cases of the past two years. Set aside: the soldier convicted of wire fraud over Polymarket bets on Maduro's capture (score 157; important but a narrower story, and a second courtroom would crowd one picture); Congress passing the farm bill (score 102; Congress was the Dec. 17 entry); the missing NH pilot search (still developing); Harvard student-ban appeal (lower coverage). One story only. The Dec. 5 entry (Nidal Hasan execution) and Dec. 14 (Supreme Court) are the most recent justice scenes; this one is staged inside a federal courtroom from behind the defendant, with a different palette.",
  "stories": [
@@ -42,7 +42,7 @@
      "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
      "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
      "published_at": "2026-12-18T10:00:00Z",
-     "checked_at": "2026-12-19T02:20:00Z",
+     "checked_at": "2026-12-19T02:13:00Z",
      "checked": "article text; NPR's own report (photo credited to AP); page metadata modified 2026-12-18T16:37:49-05:00"
     },
     {
@@ -53,7 +53,7 @@
      "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
      "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
      "published_at": "2026-12-18T21:34:54Z",
-     "checked_at": "2026-12-19T02:20:00Z",
+     "checked_at": "2026-12-19T02:13:00Z",
      "checked": "article text; Associated Press byline (Michael R. Sisak, Larry Neumeister)"
     }
    ]
